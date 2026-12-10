@@ -129,7 +129,7 @@ function specRows(p){
     if (only && only !== p.fuel) continue;
     const i = src.findIndex(([k]) => re.test(k)); if (i >= 0) used.add(i);
     const cv = cd[key];
-    if (cv != null && cv !== '') out.push([label, fmt(cv)]);
+    if (cv != null && cv !== '') out.push([label, fmt(cv) + (id === 'power' && p.fuel === 'gas' ? ' (тепловая)' : '')]);
     else if (i >= 0) out.push([src[i][0], src[i][1]]);
     else out.push([label, 'уточняется', true]);
   }

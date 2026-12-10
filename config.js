@@ -22,49 +22,49 @@ window.SITE_CONFIG = {
   // Остаток на складе по модели, шт: { "ZH91": 3, "BGB-800": 2 }. Нет в списке / 0 → «Под заказ».
   stock: {},
   madeToOrderLead: "",                  // Срок поставки «под заказ», напр. "от 3 недель". Пусто → «срок сообщим при заказе»
-  // Фото товаров: { "ZH91": "images/products/zh91.jpg?v=202611230326" }. Пока пусто → схематичные рисунки из images/placeholders/
+  // Фото товаров: { "ZH91": "images/products/zh91.jpg?v=202612100321" }. Пока пусто → схематичные рисунки из images/placeholders/
   productPhotos: {
-    "ZH91": "images/products/kitchen/zh91-t.jpg?v=202611230326",
-    "BGB-800": "images/products/kitchen/bgb-800-t.jpg?v=202611230326",
-    "BGB-25A": "images/products/kitchen/bgb-25a-t.jpg?v=202611230326",
-    "BGB-950": "images/products/kitchen/bgb-950-t.jpg?v=202611230326",
-    "ZH92M": "images/products/kitchen/zh92m-t.jpg?v=202611230326",
-    "ZH90": "images/products/kitchen/zh90-t.jpg?v=202611230326",
-    "BGB-1050": "images/products/kitchen/bgb-1050-t.jpg?v=202611230326",
-    "ZH92": "images/products/kitchen/zh92-t.jpg?v=202611230326",
-    "ZH91A": "images/products/kitchen/zh91a-t.jpg?v=202611230326",
-    "BGB-1150": "images/products/kitchen/bgb-1150-t.jpg?v=202611230326",
-    "ZH95": "images/products/kitchen/zh95-t.jpg?v=202611230326",
-    "ZH96": "images/products/kitchen/zh96-t.jpg?v=202611230326",
-    "ZH890": "images/products/kitchen/zh890-t.jpg?v=202611230326",
-    "ZH891": "images/products/kitchen/zh891-t.jpg?v=202611230326",
-    "ZH884": "images/products/kitchen/zh884-t.jpg?v=202611230326",
-    "ZH894": "images/products/kitchen/zh894-t.jpg?v=202611230326",
-    "ZH885": "images/products/kitchen/zh885-t.jpg?v=202611230326",
-    "ZH895": "images/products/kitchen/zh895-t.jpg?v=202611230326",
-    "BEB-808": "images/products/kitchen/beb-808-t.jpg?v=202611230326"
+    "ZH91": "images/products/kitchen/zh91-t.jpg?v=202612100321",
+    "BGB-800": "images/products/kitchen/bgb-800-t.jpg?v=202612100321",
+    "BGB-25A": "images/products/kitchen/bgb-25a-t.jpg?v=202612100321",
+    "BGB-950": "images/products/kitchen/bgb-950-t.jpg?v=202612100321",
+    "ZH92M": "images/products/kitchen/zh92m-t.jpg?v=202612100321",
+    "ZH90": "images/products/kitchen/zh90-t.jpg?v=202612100321",
+    "BGB-1050": "images/products/kitchen/bgb-1050-t.jpg?v=202612100321",
+    "ZH92": "images/products/kitchen/zh92-t.jpg?v=202612100321",
+    "ZH91A": "images/products/kitchen/zh91a-t.jpg?v=202612100321",
+    "BGB-1150": "images/products/kitchen/bgb-1150-t.jpg?v=202612100321",
+    "ZH95": "images/products/kitchen/zh95-t.jpg?v=202612100321",
+    "ZH96": "images/products/kitchen/zh96-t.jpg?v=202612100321",
+    "ZH890": "images/products/kitchen/zh890-t.jpg?v=202612100321",
+    "ZH891": "images/products/kitchen/zh891-t.jpg?v=202612100321",
+    "ZH884": "images/products/kitchen/zh884-t.jpg?v=202612100321",
+    "ZH894": "images/products/kitchen/zh894-t.jpg?v=202612100321",
+    "ZH885": "images/products/kitchen/zh885-t.jpg?v=202612100321",
+    "ZH895": "images/products/kitchen/zh895-t.jpg?v=202612100321",
+    "BEB-808": "images/products/kitchen/beb-808-t.jpg?v=202612100321"
   },
   // Галерея в карточке товара: кухонные фото (ИИ-ретушь фото поставщика)
   productGallery: {
-    "ZH91": ["images/products/kitchen/zh91.jpg?v=202611230326"],
-    "BGB-800": ["images/products/kitchen/bgb-800.jpg?v=202611230326"],
-    "BGB-25A": ["images/products/kitchen/bgb-25a.jpg?v=202611230326"],
-    "BGB-950": ["images/products/kitchen/bgb-950.jpg?v=202611230326","images/products/bgb-950-in-action.jpg?v=202611230326"],
-    "ZH92M": ["images/products/kitchen/zh92m.jpg?v=202611230326"],
-    "ZH90": ["images/products/kitchen/zh90.jpg?v=202611230326"],
-    "BGB-1050": ["images/products/kitchen/bgb-1050.jpg?v=202611230326"],
-    "ZH92": ["images/products/kitchen/zh92.jpg?v=202611230326"],
-    "ZH91A": ["images/products/kitchen/zh91a.jpg?v=202611230326"],
-    "BGB-1150": ["images/products/kitchen/bgb-1150.jpg?v=202611230326"],
-    "ZH95": ["images/products/kitchen/zh95.jpg?v=202611230326"],
-    "ZH96": ["images/products/kitchen/zh96.jpg?v=202611230326"],
-    "ZH890": ["images/products/kitchen/zh890.jpg?v=202611230326"],
-    "ZH891": ["images/products/kitchen/zh891.jpg?v=202611230326"],
-    "ZH884": ["images/products/kitchen/zh884.jpg?v=202611230326"],
-    "ZH894": ["images/products/kitchen/zh894.jpg?v=202611230326"],
-    "ZH885": ["images/products/kitchen/zh885.jpg?v=202611230326"],
-    "ZH895": ["images/products/kitchen/zh895.jpg?v=202611230326"],
-    "BEB-808": ["images/products/kitchen/beb-808.jpg?v=202611230326"]
+    "ZH91": ["images/products/kitchen/zh91.jpg?v=202612100321"],
+    "BGB-800": ["images/products/kitchen/bgb-800.jpg?v=202612100321"],
+    "BGB-25A": ["images/products/kitchen/bgb-25a.jpg?v=202612100321"],
+    "BGB-950": ["images/products/kitchen/bgb-950.jpg?v=202612100321","images/products/bgb-950-in-action.jpg?v=202612100321"],
+    "ZH92M": ["images/products/kitchen/zh92m.jpg?v=202612100321"],
+    "ZH90": ["images/products/kitchen/zh90.jpg?v=202612100321"],
+    "BGB-1050": ["images/products/kitchen/bgb-1050.jpg?v=202612100321"],
+    "ZH92": ["images/products/kitchen/zh92.jpg?v=202612100321"],
+    "ZH91A": ["images/products/kitchen/zh91a.jpg?v=202612100321"],
+    "BGB-1150": ["images/products/kitchen/bgb-1150.jpg?v=202612100321"],
+    "ZH95": ["images/products/kitchen/zh95.jpg?v=202612100321"],
+    "ZH96": ["images/products/kitchen/zh96.jpg?v=202612100321"],
+    "ZH890": ["images/products/kitchen/zh890.jpg?v=202612100321"],
+    "ZH891": ["images/products/kitchen/zh891.jpg?v=202612100321"],
+    "ZH884": ["images/products/kitchen/zh884.jpg?v=202612100321"],
+    "ZH894": ["images/products/kitchen/zh894.jpg?v=202612100321"],
+    "ZH885": ["images/products/kitchen/zh885.jpg?v=202612100321"],
+    "ZH895": ["images/products/kitchen/zh895.jpg?v=202612100321"],
+    "BEB-808": ["images/products/kitchen/beb-808.jpg?v=202612100321"]
   },
 
   // ===== Бронь =====
@@ -121,36 +121,8 @@ window.SITE_CONFIG = {
       vatMode: 'included', vatRate: 0.05,
       markupRate: 0
     },
-    ooo: {
-      id: 'ooo', enabled: false,          // Никита решит: включать ли и как считать НДС 22%
-      label: 'Счёт на ООО (с НДС 22%)',
-      hint: 'Безналичная оплата по счёту ООО',
-      legalName: 'ООО «ВОЛОТЭК»',
-      fullName: 'Общество с ограниченной ответственностью «ВОЛОТЭК»',
-      inn: '7817143560',
-      kpp: '781701001',
-      account: '40702810917540000182',
-      bank: 'АО "АЛЬФА-БАНК"',
-      bankCity: 'г. Санкт-Петербург',
-      bik: '044525593',
-      corrAccount: '30101810200000000593',
-      address: '196620, г. Санкт-Петербург, улица Берёзовая, д. 25, корп./ст. ЛИТЕРА А, кв./оф. ПОМЕЩ. 2-Н ОФИС 13',
-      vatMode: 'added', vatRate: 0.22,
-      markupRate: 0
-    },
-    card: {
-      id: 'card', enabled: false,         // Никита решит: принимать ли оплату на карту физлица
-      label: 'Перевод на карту',
-      hint: 'Перевод по реквизитам',
-      legalName: 'Таран Никита Сергеевич',
-      account: '40817810207990152311',
-      bank: 'АО «Альфа-Банк», г. Москва',
-      bik: '044525593',
-      bankInn: '7728168971',
-      bankKpp: '770801001',
-      corrAccount: '30101810200000000593',
-      vatMode: 'none', vatRate: 0,
-      markupRate: 0
-    }
+    // ООО и карта отключены; реквизиты вынесены в tools/payment_methods_disabled.txt (не публикуются)
+    ooo: { id: 'ooo', enabled: false, label: 'Счёт на ООО (с НДС 22%)', hint: '', vatMode: 'added', vatRate: 0.22, markupRate: 0 },
+    card: { id: 'card', enabled: false, label: 'Перевод на карту', hint: '', vatMode: 'none', vatRate: 0, markupRate: 0 }
   }
 };
