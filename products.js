@@ -1,4 +1,4 @@
-// Сгенерировано tools/build_products.py — каталог грилей. Цены черновые (см. README).
+// Сгенерировано tools/build_products.py — каталог грилей. Поле price не используется: цены — в catalog-data.js.
 window.PRODUCTS = [
  {
   "id": "zh91",
@@ -13,7 +13,7 @@ window.PRODUCTS = [
   "grossKg": 35,
   "dims": "500×650×900",
   "dimsKind": "product",
-  "price": 39900,
+  "price": null,
   "warranty": null,
   "hit": true,
   "specs": [
@@ -63,7 +63,7 @@ window.PRODUCTS = [
   "grossKg": null,
   "dims": "520×640×950",
   "dimsKind": "product",
-  "price": 51900,
+  "price": null,
   "warranty": "1 год",
   "hit": true,
   "specs": [
@@ -108,7 +108,7 @@ window.PRODUCTS = [
   "grossKg": null,
   "dims": "400×290×500",
   "dimsKind": "product",
-  "price": 40900,
+  "price": null,
   "warranty": "1 год",
   "hit": false,
   "specs": [
@@ -154,7 +154,7 @@ window.PRODUCTS = [
   "grossKg": null,
   "dims": "520×640×780",
   "dimsKind": "product",
-  "price": 43900,
+  "price": null,
   "warranty": "1 год",
   "hit": false,
   "specs": [
@@ -195,7 +195,7 @@ window.PRODUCTS = [
   "grossKg": null,
   "dims": "520×640×1040",
   "dimsKind": "product",
-  "price": 57900,
+  "price": null,
   "warranty": "1 год",
   "hit": false,
   "specs": [
@@ -240,7 +240,7 @@ window.PRODUCTS = [
   "grossKg": 39,
   "dims": "550×650×990",
   "dimsKind": "product",
-  "price": 58900,
+  "price": null,
   "warranty": null,
   "hit": false,
   "specs": [
@@ -290,7 +290,7 @@ window.PRODUCTS = [
   "grossKg": 30,
   "dims": "500×650×900",
   "dimsKind": "product",
-  "price": 61900,
+  "price": null,
   "warranty": null,
   "hit": false,
   "specs": [
@@ -340,7 +340,7 @@ window.PRODUCTS = [
   "grossKg": null,
   "dims": "520×640×1200",
   "dimsKind": "product",
-  "price": 69900,
+  "price": null,
   "warranty": "1 год",
   "hit": false,
   "specs": [
@@ -385,7 +385,7 @@ window.PRODUCTS = [
   "grossKg": 45.5,
   "dims": "500×650×1080",
   "dimsKind": "product",
-  "price": 71900,
+  "price": null,
   "warranty": null,
   "hit": false,
   "specs": [
@@ -435,7 +435,7 @@ window.PRODUCTS = [
   "grossKg": 40,
   "dims": "500×650×1080",
   "dimsKind": "product",
-  "price": 76900,
+  "price": null,
   "warranty": null,
   "hit": false,
   "specs": [
@@ -485,7 +485,7 @@ window.PRODUCTS = [
   "grossKg": null,
   "dims": "520×640×1380",
   "dimsKind": "product",
-  "price": 82900,
+  "price": null,
   "warranty": "1 год",
   "hit": false,
   "specs": [
@@ -530,7 +530,7 @@ window.PRODUCTS = [
   "grossKg": 45,
   "dims": "500×650×1340",
   "dimsKind": "product",
-  "price": 85900,
+  "price": null,
   "warranty": null,
   "hit": false,
   "specs": [
@@ -580,7 +580,7 @@ window.PRODUCTS = [
   "grossKg": 48,
   "dims": "500×650×1430",
   "dimsKind": "product",
-  "price": 93900,
+  "price": null,
   "warranty": null,
   "hit": false,
   "specs": [
@@ -630,7 +630,7 @@ window.PRODUCTS = [
   "grossKg": 27,
   "dims": "500×650×900",
   "dimsKind": "product",
-  "price": 67900,
+  "price": null,
   "warranty": null,
   "hit": false,
   "specs": [
@@ -680,7 +680,7 @@ window.PRODUCTS = [
   "grossKg": 35,
   "dims": "500×650×1050",
   "dimsKind": "product",
-  "price": 78900,
+  "price": null,
   "warranty": null,
   "hit": false,
   "specs": [
@@ -730,7 +730,7 @@ window.PRODUCTS = [
   "grossKg": 43,
   "dims": "600×700×1085",
   "dimsKind": "product",
-  "price": 96900,
+  "price": null,
   "warranty": null,
   "hit": false,
   "specs": [
@@ -780,7 +780,7 @@ window.PRODUCTS = [
   "grossKg": 42,
   "dims": "570×635×1245",
   "dimsKind": "product",
-  "price": 98900,
+  "price": null,
   "warranty": null,
   "hit": false,
   "specs": [
@@ -830,7 +830,7 @@ window.PRODUCTS = [
   "grossKg": 45,
   "dims": "600×700×1350",
   "dimsKind": "product",
-  "price": 104900,
+  "price": null,
   "warranty": null,
   "hit": false,
   "specs": [
@@ -880,7 +880,7 @@ window.PRODUCTS = [
   "grossKg": 44,
   "dims": "570×635×1510",
   "dimsKind": "product",
-  "price": 109900,
+  "price": null,
   "warranty": null,
   "hit": false,
   "specs": [
