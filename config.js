@@ -14,7 +14,7 @@ window.SITE_CONFIG = {
   // priceMode: "list"    — показывать цены из products.js (поле price) с учётом priceOverrides;
   //            "request" — везде «Цена по запросу», корзина отправляет запрос КП без счёта.
   priceMode: "list",
-  pricesNote: "Цена включает НДС 5%",     // подпись под ценой (для ИП на УСН с НДС 5%)
+  pricesNote: "Цена указана на нашем складе в Санкт-Петербурге",  // подпись под ценой (НДС на сайте не указываем — только в счёте)
   // Ручная замена цены для модели: { "ZH91": 41900 } или null — «по запросу» только для этой модели
   priceOverrides: {},
 
@@ -22,49 +22,49 @@ window.SITE_CONFIG = {
   // Остаток на складе по модели, шт: { "ZH91": 3, "BGB-800": 2 }. Нет в списке / 0 → «Под заказ».
   stock: {},
   madeToOrderLead: "",                  // Срок поставки «под заказ», напр. "от 3 недель". Пусто → «срок сообщим при заказе»
-  // Фото товаров: { "ZH91": "images/products/zh91.jpg?v=202612100338" }. Пока пусто → схематичные рисунки из images/placeholders/
+  // Фото товаров: { "ZH91": "images/products/zh91.jpg?v=202612100341" }. Пока пусто → схематичные рисунки из images/placeholders/
   productPhotos: {
-    "ZH91": "images/products/kitchen/zh91-t.jpg?v=202612100338",
-    "BGB-800": "images/products/kitchen/bgb-800-t.jpg?v=202612100338",
-    "BGB-25A": "images/products/kitchen/bgb-25a-t.jpg?v=202612100338",
-    "BGB-950": "images/products/kitchen/bgb-950-t.jpg?v=202612100338",
-    "ZH92M": "images/products/kitchen/zh92m-t.jpg?v=202612100338",
-    "ZH90": "images/products/kitchen/zh90-t.jpg?v=202612100338",
-    "BGB-1050": "images/products/kitchen/bgb-1050-t.jpg?v=202612100338",
-    "ZH92": "images/products/kitchen/zh92-t.jpg?v=202612100338",
-    "ZH91A": "images/products/kitchen/zh91a-t.jpg?v=202612100338",
-    "BGB-1150": "images/products/kitchen/bgb-1150-t.jpg?v=202612100338",
-    "ZH95": "images/products/kitchen/zh95-t.jpg?v=202612100338",
-    "ZH96": "images/products/kitchen/zh96-t.jpg?v=202612100338",
-    "ZH890": "images/products/kitchen/zh890-t.jpg?v=202612100338",
-    "ZH891": "images/products/kitchen/zh891-t.jpg?v=202612100338",
-    "ZH884": "images/products/kitchen/zh884-t.jpg?v=202612100338",
-    "ZH894": "images/products/kitchen/zh894-t.jpg?v=202612100338",
-    "ZH885": "images/products/kitchen/zh885-t.jpg?v=202612100338",
-    "ZH895": "images/products/kitchen/zh895-t.jpg?v=202612100338",
-    "BEB-808": "images/products/kitchen/beb-808-t.jpg?v=202612100338"
+    "ZH91": "images/products/kitchen/zh91-t.jpg?v=202612100341",
+    "BGB-800": "images/products/kitchen/bgb-800-t.jpg?v=202612100341",
+    "BGB-25A": "images/products/kitchen/bgb-25a-t.jpg?v=202612100341",
+    "BGB-950": "images/products/kitchen/bgb-950-t.jpg?v=202612100341",
+    "ZH92M": "images/products/kitchen/zh92m-t.jpg?v=202612100341",
+    "ZH90": "images/products/kitchen/zh90-t.jpg?v=202612100341",
+    "BGB-1050": "images/products/kitchen/bgb-1050-t.jpg?v=202612100341",
+    "ZH92": "images/products/kitchen/zh92-t.jpg?v=202612100341",
+    "ZH91A": "images/products/kitchen/zh91a-t.jpg?v=202612100341",
+    "BGB-1150": "images/products/kitchen/bgb-1150-t.jpg?v=202612100341",
+    "ZH95": "images/products/kitchen/zh95-t.jpg?v=202612100341",
+    "ZH96": "images/products/kitchen/zh96-t.jpg?v=202612100341",
+    "ZH890": "images/products/kitchen/zh890-t.jpg?v=202612100341",
+    "ZH891": "images/products/kitchen/zh891-t.jpg?v=202612100341",
+    "ZH884": "images/products/kitchen/zh884-t.jpg?v=202612100341",
+    "ZH894": "images/products/kitchen/zh894-t.jpg?v=202612100341",
+    "ZH885": "images/products/kitchen/zh885-t.jpg?v=202612100341",
+    "ZH895": "images/products/kitchen/zh895-t.jpg?v=202612100341",
+    "BEB-808": "images/products/kitchen/beb-808-t.jpg?v=202612100341"
   },
   // Галерея в карточке товара: кухонные фото (ИИ-ретушь фото поставщика)
   productGallery: {
-    "ZH91": ["images/products/kitchen/zh91.jpg?v=202612100338"],
-    "BGB-800": ["images/products/kitchen/bgb-800.jpg?v=202612100338"],
-    "BGB-25A": ["images/products/kitchen/bgb-25a.jpg?v=202612100338"],
-    "BGB-950": ["images/products/kitchen/bgb-950.jpg?v=202612100338","images/products/bgb-950-in-action.jpg?v=202612100338"],
-    "ZH92M": ["images/products/kitchen/zh92m.jpg?v=202612100338"],
-    "ZH90": ["images/products/kitchen/zh90.jpg?v=202612100338"],
-    "BGB-1050": ["images/products/kitchen/bgb-1050.jpg?v=202612100338"],
-    "ZH92": ["images/products/kitchen/zh92.jpg?v=202612100338"],
-    "ZH91A": ["images/products/kitchen/zh91a.jpg?v=202612100338"],
-    "BGB-1150": ["images/products/kitchen/bgb-1150.jpg?v=202612100338"],
-    "ZH95": ["images/products/kitchen/zh95.jpg?v=202612100338"],
-    "ZH96": ["images/products/kitchen/zh96.jpg?v=202612100338"],
-    "ZH890": ["images/products/kitchen/zh890.jpg?v=202612100338"],
-    "ZH891": ["images/products/kitchen/zh891.jpg?v=202612100338"],
-    "ZH884": ["images/products/kitchen/zh884.jpg?v=202612100338"],
-    "ZH894": ["images/products/kitchen/zh894.jpg?v=202612100338"],
-    "ZH885": ["images/products/kitchen/zh885.jpg?v=202612100338"],
-    "ZH895": ["images/products/kitchen/zh895.jpg?v=202612100338"],
-    "BEB-808": ["images/products/kitchen/beb-808.jpg?v=202612100338"]
+    "ZH91": ["images/products/kitchen/zh91.jpg?v=202612100341"],
+    "BGB-800": ["images/products/kitchen/bgb-800.jpg?v=202612100341"],
+    "BGB-25A": ["images/products/kitchen/bgb-25a.jpg?v=202612100341"],
+    "BGB-950": ["images/products/kitchen/bgb-950.jpg?v=202612100341","images/products/bgb-950-in-action.jpg?v=202612100341"],
+    "ZH92M": ["images/products/kitchen/zh92m.jpg?v=202612100341"],
+    "ZH90": ["images/products/kitchen/zh90.jpg?v=202612100341"],
+    "BGB-1050": ["images/products/kitchen/bgb-1050.jpg?v=202612100341"],
+    "ZH92": ["images/products/kitchen/zh92.jpg?v=202612100341"],
+    "ZH91A": ["images/products/kitchen/zh91a.jpg?v=202612100341"],
+    "BGB-1150": ["images/products/kitchen/bgb-1150.jpg?v=202612100341"],
+    "ZH95": ["images/products/kitchen/zh95.jpg?v=202612100341"],
+    "ZH96": ["images/products/kitchen/zh96.jpg?v=202612100341"],
+    "ZH890": ["images/products/kitchen/zh890.jpg?v=202612100341"],
+    "ZH891": ["images/products/kitchen/zh891.jpg?v=202612100341"],
+    "ZH884": ["images/products/kitchen/zh884.jpg?v=202612100341"],
+    "ZH894": ["images/products/kitchen/zh894.jpg?v=202612100341"],
+    "ZH885": ["images/products/kitchen/zh885.jpg?v=202612100341"],
+    "ZH895": ["images/products/kitchen/zh895.jpg?v=202612100341"],
+    "BEB-808": ["images/products/kitchen/beb-808.jpg?v=202612100341"]
   },
 
   // ===== Бронь =====
@@ -86,11 +86,11 @@ window.SITE_CONFIG = {
 
   // ===== Доставка (без цифр — стоимость рассчитываем под город) =====
   shipFrom: "",                         // город склада — пусто, пока не определён
-  deliveryNotice: "Доставка по России не входит в счёт — стоимость рассчитаем под ваш город и сообщим до отправки.",
+  deliveryNotice: "Цена указана на нашем складе в Санкт-Петербурге. Самовывоз — бесплатно. Доставка по России — транспортной компанией за счёт покупателя, поможем рассчитать.",
   deliveryServices: [
     { id: "tk_terminal", name: "Транспортная компания — до терминала", short: "ТК (терминал)", kind: "city" },
     { id: "tk_door",     name: "Транспортная компания — до двери",     short: "ТК (до двери)", kind: "courier" },
-    { id: "pickup",      name: "Самовывоз со склада в СПб (после поступления)", short: "Самовывоз",     kind: "pickup", hint: "Адрес и время согласуем в мессенджере" },
+    { id: "pickup",      name: "Самовывоз со склада в СПб — бесплатно (после поступления)", short: "Самовывоз",     kind: "pickup", hint: "Адрес и время согласуем в мессенджере" },
     { id: "ask",         name: "Пока не знаю — подскажите",             short: "Подобрать доставку", kind: "city" }
   ],
 
@@ -105,8 +105,8 @@ window.SITE_CONFIG = {
   paymentMethods: {
     ip: {
       id: 'ip', enabled: true,
-      label: 'Счёт на ИП (с НДС 5%)',
-      hint: 'Безналичная оплата по счёту, цена уже включает НДС 5%',
+      label: 'Счёт на ИП',
+      hint: 'Безналичная оплата по счёту',
       legalName: 'Индивидуальный предприниматель Таран Никита Сергеевич',
       shortName: 'ИП Таран Никита Сергеевич',
       signer: 'Таран Н. С.',

@@ -243,9 +243,8 @@ function renderCheckoutSummary(){
   if (req) t = 'Цену и условия пришлём ответом на заявку. Счёт выставим после согласования.';
   else {
     t = `Итого к оплате: <b>${money(c.grand)}</b>`;
-    if (pm.vatMode === 'included') t += ` <span class="muted">(в т.ч. НДС ${Math.round(pm.vatRate * 100)}% — ${c.vat.toLocaleString('ru-RU', {minimumFractionDigits: 2})} ₽)</span>`;
     if (pm.vatMode === 'added') t += ` <span class="muted">(товары ${money(c.total)} + НДС ${Math.round(pm.vatRate * 100)}% ${money(c.vat)})</span>`;
-    t += '<br><span class="muted small">Доставка в счёт не входит — рассчитаем отдельно.</span>';
+    t += '<br><span class="muted small">Доставка в счёт не входит — оплачивается покупателем в транспортной компании, поможем рассчитать.</span>';
   }
   $('#coTotal').innerHTML = t;
   $('#orderSubmit').textContent = req ? 'Отправить запрос' : 'Отправить заявку и получить счёт';
@@ -282,7 +281,7 @@ function buildOrder(f){
     contact: { name: f.elements.name.value.trim(), phone: f.elements.phone.value.trim(), email: f.elements.email.value.trim(), company: f.elements.company.value.trim(),
       inn: req ? '' : f.elements.inn.value.trim(), requisites: req ? '' : f.elements.requisites.value.trim(), city: f.elements.dlvCity.value.trim() },
     comment: f.elements.comment.value.trim(),
-    delivery: { id: d.id, kind: d.kind, service: d.name, city: d.kind === 'pickup' ? '' : f.elements.dlvCity.value.trim(), address: d.kind === 'courier' ? f.elements.dlvAddress.value.trim() : '', payer: 'стоимость рассчитаем отдельно' },
+    delivery: { id: d.id, kind: d.kind, service: d.name, city: d.kind === 'pickup' ? '' : f.elements.dlvCity.value.trim(), address: d.kind === 'courier' ? f.elements.dlvAddress.value.trim() : '', payer: 'за счёт покупателя (ТК)' },
     consents: { pd: true, terms: true, at: now.toISOString(), version: CFG.legalDocs.version },
     items: c.lines.map(l => ({ id: l.p.id, model: l.p.model, name: l.p.name, category: 'grills', categoryName: l.p.fuel === 'gas' ? 'газовый гриль' : 'электрический гриль', unit: 'шт',
       qty: l.qty, unitPrice: l.unitPrice, sum: l.sum, inStockQty: l.inStockQty, madeToOrderQty: l.madeToOrderQty,
@@ -476,15 +475,15 @@ function renderFaq(){
   const faq = [
     ['Газ или электро — что выбрать?', 'Если на точке есть газ (магистраль или баллон) — обычно берут газовый гриль. Если газа нет — электрический. Не уверены — напишите нам, подскажем по вашей точке.'],
     ['Сколько горелок нужно?', 'Чем больше продаж в день и чем больше вертел мяса, тем больше горелок. Воспользуйтесь блоком «Подобрать гриль» — покажем подходящие модели.'],
-    ['Как оплатить?', ip ? 'По счёту на ИП, безналичным переводом. Цена на сайте уже включает НДС 5%. Счёт открывается сразу после заявки.' : 'Безналичным переводом по счёту.'],
-    ['Сколько стоит доставка?', 'Зависит от города и способа (до терминала транспортной компании или до двери). Рассчитаем и сообщим до отправки. Можно забрать самому.'],
+    ['Как оплатить?', ip ? 'По счёту на ИП, безналичным переводом. Счёт открывается сразу после заявки.' : 'Безналичным переводом по счёту.'],
+    ['Сколько стоит доставка?', 'Цена указана на нашем складе в Санкт-Петербурге. Самовывоз — бесплатно. Доставка по России — транспортной компанией за счёт покупателя, до терминала или до двери; поможем рассчитать стоимость.'],
     ['Что значит «под заказ»?', 'Грили поставляются под заказ — привозим под вашу заявку. ' + (CFG.madeToOrderLead ? `Срок поставки ${CFG.madeToOrderLead}.` : 'Срок поставки сообщим при заказе.')],
     ['Какая гарантия?', 'Гарантия 1 год на все модели.'],
     ['Есть фото и видео гриля?', 'Пришлём фото модели в WhatsApp или Telegram — напишите, какая модель интересует.'],
     ['Можно купить несколько грилей?', 'Да. Укажите нужное количество в заявке. Для нескольких точек — напишите, обсудим условия.']
   ];
   $('#faqList').innerHTML = faq.map(([q, a]) => `<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('');
-  $('#paymentInfo').textContent = ip ? 'По счёту на ИП, безналичный перевод. Цена на сайте уже включает НДС 5%.' : 'Безналичная оплата по счёту.';
+  $('#paymentInfo').textContent = ip ? 'По счёту на ИП, безналичный перевод.' : 'Безналичная оплата по счёту.';
 }
 
 // ---------- общие обработчики ----------
