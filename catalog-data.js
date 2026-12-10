@@ -30,7 +30,7 @@ window.CATALOG_DATA = {
    "voltage": "220–240 В, 50 Гц (привод вертела)",
    "dimensions": "500×650×900",
    "weight": "25 / 35 кг (нетто / брутто)",
-   "warranty": null
+   "warranty": "1 год"
   },
   "BGB-800": {
    "loadKg": "до 45 (заявл. поставщиком)",
@@ -66,7 +66,7 @@ window.CATALOG_DATA = {
    "voltage": null,
    "dimensions": "550×650×990",
    "weight": "20,25 / 39 кг (нетто / брутто)",
-   "warranty": null
+   "warranty": "1 год"
   },
   "ZH90": {
    "loadKg": "15 (макс. 20)",
@@ -75,7 +75,7 @@ window.CATALOG_DATA = {
    "voltage": "220–240 В, 50 Гц (привод вертела)",
    "dimensions": "500×650×900",
    "weight": "20 / 30 кг (нетто / брутто)",
-   "warranty": null
+   "warranty": "1 год"
   },
   "BGB-1050": {
    "loadKg": "до 70 (заявл. поставщиком)",
@@ -93,7 +93,7 @@ window.CATALOG_DATA = {
    "voltage": "220–240 В, 50 Гц (привод вертела)",
    "dimensions": "500×650×1080",
    "weight": "28,5 / 45,5 кг (нетто / брутто)",
-   "warranty": null
+   "warranty": "1 год"
   },
   "ZH91A": {
    "loadKg": "35 (макс. 45)",
@@ -102,7 +102,7 @@ window.CATALOG_DATA = {
    "voltage": "220–240 В, 50 Гц (привод вертела)",
    "dimensions": "500×650×1080",
    "weight": "30,5 / 40 кг (нетто / брутто)",
-   "warranty": null
+   "warranty": "1 год"
   },
   "BGB-1150": {
    "loadKg": "до 80 (заявл. поставщиком)",
@@ -120,7 +120,7 @@ window.CATALOG_DATA = {
    "voltage": "220–240 В, 50 Гц (привод вертела)",
    "dimensions": "500×650×1340",
    "weight": "35 / 45 кг (нетто / брутто)",
-   "warranty": null
+   "warranty": "1 год"
   },
   "ZH96": {
    "loadKg": "45 (макс. 55)",
@@ -129,7 +129,7 @@ window.CATALOG_DATA = {
    "voltage": "220–240 В, 50 Гц (привод вертела)",
    "dimensions": "500×650×1430",
    "weight": "37 / 48 кг (нетто / брутто)",
-   "warranty": null
+   "warranty": "1 год"
   },
   "ZH890": {
    "loadKg": "20 (макс. 25)",
@@ -138,7 +138,7 @@ window.CATALOG_DATA = {
    "voltage": "220–240 В, 50 Гц",
    "dimensions": "500×650×900",
    "weight": "25,5 / 27 кг (нетто / брутто)",
-   "warranty": null
+   "warranty": "1 год"
   },
   "ZH891": {
    "loadKg": "25 (макс. 35)",
@@ -147,7 +147,7 @@ window.CATALOG_DATA = {
    "voltage": "380 В, 50 Гц",
    "dimensions": "500×650×1050",
    "weight": "31,5 / 35 кг (нетто / брутто)",
-   "warranty": null
+   "warranty": "1 год"
   },
   "ZH884": {
    "loadKg": "35 (макс. 45)",
@@ -156,7 +156,7 @@ window.CATALOG_DATA = {
    "voltage": "380 В, 50 Гц",
    "dimensions": "600×700×1085",
    "weight": "32,4 / 43 кг (нетто / брутто)",
-   "warranty": null
+   "warranty": "1 год"
   },
   "ZH894": {
    "loadKg": "35 (макс. 45)",
@@ -165,7 +165,7 @@ window.CATALOG_DATA = {
    "voltage": "380 В, 50 Гц",
    "dimensions": "570×635×1245",
    "weight": "31,1 / 42 кг (нетто / брутто)",
-   "warranty": null
+   "warranty": "1 год"
   },
   "ZH885": {
    "loadKg": "40 (макс. 50)",
@@ -174,7 +174,7 @@ window.CATALOG_DATA = {
    "voltage": "380 В, 50 Гц",
    "dimensions": "600×700×1350",
    "weight": "35 / 45 кг (нетто / брутто)",
-   "warranty": null
+   "warranty": "1 год"
   },
   "ZH895": {
    "loadKg": "40 (макс. 50)",
@@ -183,7 +183,7 @@ window.CATALOG_DATA = {
    "voltage": "380 В, 50 Гц",
    "dimensions": "570×635×1510",
    "weight": "34 / 44 кг (нетто / брутто)",
-   "warranty": null
+   "warranty": "1 год"
   },
   "BEB-808": {
    "loadKg": null,
@@ -192,7 +192,7 @@ window.CATALOG_DATA = {
    "voltage": null,
    "dimensions": null,
    "weight": null,
-   "warranty": null
+   "warranty": "1 год"
   }
  }
 };
