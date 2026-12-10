@@ -115,9 +115,9 @@ function bindFilters(){
 
 // ---------- таблица характеристик: стандартные строки + то, что есть у поставщика; недостающее = «уточняется» ----------
 const SPEC_STD = [
-  ['load', 'Загрузка мяса, кг', /загрузк/i, 'loadKg', v => String(v).replace('.', ',')],
+  ['load', 'Загрузка мяса, кг', /загрузк/i, 'loadKg', v => typeof v === 'number' ? String(v).replace('.', ',') : String(v)],
   ['gas', 'Тип газа', /тип газа|топливо/i, 'gasType', v => String(v), 'gas'],
-  ['power', 'Мощность', /мощност/i, 'powerKw', v => String(v).replace('.', ',') + ' кВт'],
+  ['power', 'Мощность', /мощност/i, 'powerKw', v => (typeof v === 'number' ? String(v).replace('.', ',') : String(v)) + ' кВт'],
   ['volt', 'Напряжение, частота', /электропитан|напряжен/i, 'voltage', v => String(v)],
   ['dims', 'Габариты (Ш×Г×В)', /габарит/i, 'dimensions', v => String(v) + ' мм'],
   ['wt', 'Вес', /^вес/i, 'weight', v => String(v)],
@@ -140,6 +140,7 @@ function specRows(p){
 // ---------- карточка товара ----------
 function openProduct(id){
   const p = BY_ID[id]; if (!p) return;
+  try { history.replaceState(null, '', '#' + id); } catch(e){}
   const specs = specRows(p).map(([k, v, pend]) => `<tr${pend ? ' class="spec-pend"' : ''}><th>${esc(k)}</th><td>${esc(v)}</td></tr>`).join('') +
     `<tr${(((window.CATALOG_DATA||{}).specs||{})[p.model]||{}).warranty || p.warranty ? '' : ' class="spec-pend"'}><th>Гарантия</th><td>${esc(((((window.CATALOG_DATA||{}).specs||{})[p.model]||{}).warranty) || p.warranty || 'уточняется')}</td></tr>`;
   $('#productBody').innerHTML = `<div class="pm">
@@ -168,7 +169,7 @@ function openProduct(id){
 
 // ---------- модалки, тост ----------
 function openModal(id){ const m = $('#' + id); m.hidden = false; document.body.classList.add('noscroll'); const x = $('.modal-x', m); if (x) x.focus(); }
-function closeModal(id){ $('#' + id).hidden = true; if (!$$('.modal').some(m => !m.hidden)) document.body.classList.remove('noscroll'); }
+function closeModal(id){ $('#' + id).hidden = true; if (id === 'productModal' && BY_ID[location.hash.slice(1)]) { try { history.replaceState(null, '', location.pathname + location.search); } catch(e){} } if (!$$('.modal').some(m => !m.hidden)) document.body.classList.remove('noscroll'); }
 function toast(t){ const el = $('#toast'); el.textContent = t; el.classList.add('show'); clearTimeout(toast.t); toast.t = setTimeout(() => el.classList.remove('show'), 2200); }
 
 // ---------- корзина ----------
@@ -338,7 +339,7 @@ function bindOrderForm(){
     let invWin = null;
     if (o.invoice) invWin = openInvoice(o);
     closeModal('checkoutModal');
-    $('#doneBody').innerHTML = `<h2>${o.invoice ? 'Заявка принята, счёт готов' : 'Запрос отправлен'}</h2>
+    $('#doneBody').innerHTML = `<h2>${CFG.appsScriptUrl ? (o.invoice ? 'Заявка принята, счёт готов' : 'Запрос отправлен') : (o.invoice ? 'Заявка сформирована, счёт готов' : 'Запрос сформирован')}</h2>
       <p>${o.typeName} <b>№ ${esc(o.id)}</b>${o.invoice ? `, счёт <b>№ ${esc(o.invoice.number)}</b> на <b>${money(o.totals.grand)}</b>` : ''}.</p>
       ${o.invoice ? `<p>${o.reservation.lines.length ? `Товар из наличия забронирован до ${new Date(o.reservation.expiresAt).toLocaleString('ru-RU', {day:'2-digit', month:'2-digit', hour:'2-digit', minute:'2-digit'})}. ` : ''}Позиции «под заказ»: ${esc(leadText())}.</p>` : ''}
       <p><b>Чтобы мы точно увидели заявку — отправьте её в мессенджер:</b></p>
@@ -508,6 +509,9 @@ function init(){
 }
 window.addEventListener('i18n:change', () => { bindContacts(); renderHits(); renderCatalog(); refreshCart(); });
 init();
+// Прямая ссылка на модель (для Авито и мессенджеров): …/grill-site/#zh91
+if (BY_ID[decodeURIComponent(location.hash.slice(1)).toLowerCase()]) openProduct(decodeURIComponent(location.hash.slice(1)).toLowerCase());
+window.addEventListener('hashchange', () => { const h = decodeURIComponent(location.hash.slice(1)).toLowerCase(); if (BY_ID[h] && $('#productModal').hidden) openProduct(h); });
 
 document.addEventListener('click', e => {
   const b = e.target.closest('.cat-banner'); if (!b) return;
