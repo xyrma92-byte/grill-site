@@ -23,7 +23,7 @@ window.SITE_CONFIG = {
   // Остаток на складе по модели, шт: { "ZH91": 3, "BGB-800": 2 }. Нет в списке / 0 → «Под заказ».
   stock: {},
   madeToOrderLead: "",                  // Срок поставки «под заказ», напр. "от 3 недель". Пусто → «срок сообщим при заказе»
-  // Фото товаров: { "ZH91": "images/products/zh91.jpg?v=202612100341" }. Пока пусто → схематичные рисунки из images/placeholders/
+  // Фото товаров: { "ZH91": "images/products/kitchen/zh91.jpg?v=202612100341" }. Пока пусто → схематичные рисунки из images/placeholders/
   productPhotos: {
     "ZH91": "images/products/kitchen/zh91-t.jpg?v=202612100341",
     "BGB-800": "images/products/kitchen/bgb-800-t.jpg?v=202612100341",

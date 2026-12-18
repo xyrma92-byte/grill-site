@@ -47,7 +47,7 @@ window.PRODUCTS = [
    ]
   ],
   "placeholder": "images/placeholders/gas-3.svg",
-  "photoFile": "images/products/zh91.jpg",
+  "photoFile": "images/products/kitchen/zh91.jpg",
   "packageDims": "730×570×950"
  },
  {
@@ -93,7 +93,7 @@ window.PRODUCTS = [
    ]
   ],
   "placeholder": "images/placeholders/gas-3.svg",
-  "photoFile": "images/products/bgb-800.jpg"
+  "photoFile": "images/products/kitchen/bgb-800.jpg"
  },
  {
   "id": "bgb-25a",
@@ -138,7 +138,7 @@ window.PRODUCTS = [
    ]
   ],
   "placeholder": "images/placeholders/gas-2.svg",
-  "photoFile": "images/products/bgb-25a.jpg"
+  "photoFile": "images/products/kitchen/bgb-25a.jpg"
  },
  {
   "id": "gb-800a",
@@ -180,7 +180,7 @@ window.PRODUCTS = [
    ]
   ],
   "placeholder": "images/placeholders/gas-3.svg",
-  "photoFile": "images/products/gb-800a.jpg"
+  "photoFile": "images/placeholders/gas-3.svg"
  },
  {
   "id": "bgb-950",
@@ -225,7 +225,7 @@ window.PRODUCTS = [
    ]
   ],
   "placeholder": "images/placeholders/gas-4.svg",
-  "photoFile": "images/products/bgb-950.jpg"
+  "photoFile": "images/products/kitchen/bgb-950.jpg"
  },
  {
   "id": "zh92m",
@@ -274,7 +274,7 @@ window.PRODUCTS = [
    ]
   ],
   "placeholder": "images/placeholders/gas-4.svg",
-  "photoFile": "images/products/zh92m.jpg",
+  "photoFile": "images/products/kitchen/zh92m.jpg",
   "packageDims": "673×670×997"
  },
  {
@@ -324,7 +324,7 @@ window.PRODUCTS = [
    ]
   ],
   "placeholder": "images/placeholders/gas-2.svg",
-  "photoFile": "images/products/zh90.jpg",
+  "photoFile": "images/products/kitchen/zh90.jpg",
   "packageDims": "730×570×950"
  },
  {
@@ -370,7 +370,7 @@ window.PRODUCTS = [
    ]
   ],
   "placeholder": "images/placeholders/gas-5.svg",
-  "photoFile": "images/products/bgb-1050.jpg"
+  "photoFile": "images/products/kitchen/bgb-1050.jpg"
  },
  {
   "id": "zh92",
@@ -419,7 +419,7 @@ window.PRODUCTS = [
    ]
   ],
   "placeholder": "images/placeholders/gas-4.svg",
-  "photoFile": "images/products/zh92.jpg",
+  "photoFile": "images/products/kitchen/zh92.jpg",
   "packageDims": "730×570×1140"
  },
  {
@@ -469,7 +469,7 @@ window.PRODUCTS = [
    ]
   ],
   "placeholder": "images/placeholders/gas-4.svg",
-  "photoFile": "images/products/zh91a.jpg",
+  "photoFile": "images/products/kitchen/zh91a.jpg",
   "packageDims": "730×570×1140"
  },
  {
@@ -515,7 +515,7 @@ window.PRODUCTS = [
    ]
   ],
   "placeholder": "images/placeholders/gas-6.svg",
-  "photoFile": "images/products/bgb-1150.jpg"
+  "photoFile": "images/products/kitchen/bgb-1150.jpg"
  },
  {
   "id": "zh95",
@@ -564,7 +564,7 @@ window.PRODUCTS = [
    ]
   ],
   "placeholder": "images/placeholders/gas-5.svg",
-  "photoFile": "images/products/zh95.jpg",
+  "photoFile": "images/products/kitchen/zh95.jpg",
   "packageDims": "730×570×1400"
  },
  {
@@ -614,7 +614,7 @@ window.PRODUCTS = [
    ]
   ],
   "placeholder": "images/placeholders/gas-6.svg",
-  "photoFile": "images/products/zh96.jpg",
+  "photoFile": "images/products/kitchen/zh96.jpg",
   "packageDims": "730×570×1500"
  },
  {
@@ -664,7 +664,7 @@ window.PRODUCTS = [
    ]
   ],
   "placeholder": "images/placeholders/electric-0.svg",
-  "photoFile": "images/products/zh890.jpg",
+  "photoFile": "images/products/kitchen/zh890.jpg",
   "packageDims": "730×570×950"
  },
  {
@@ -714,7 +714,7 @@ window.PRODUCTS = [
    ]
   ],
   "placeholder": "images/placeholders/electric-0.svg",
-  "photoFile": "images/products/zh891.jpg",
+  "photoFile": "images/products/kitchen/zh891.jpg",
   "packageDims": "730×570×1150"
  },
  {
@@ -764,7 +764,7 @@ window.PRODUCTS = [
    ]
   ],
   "placeholder": "images/placeholders/electric-4.svg",
-  "photoFile": "images/products/zh884.jpg",
+  "photoFile": "images/products/kitchen/zh884.jpg",
   "packageDims": "670×780×1150"
  },
  {
@@ -814,7 +814,7 @@ window.PRODUCTS = [
    ]
   ],
   "placeholder": "images/placeholders/electric-4.svg",
-  "photoFile": "images/products/zh894.jpg",
+  "photoFile": "images/products/kitchen/zh894.jpg",
   "packageDims": "670×780×1305"
  },
  {
@@ -864,7 +864,7 @@ window.PRODUCTS = [
    ]
   ],
   "placeholder": "images/placeholders/electric-5.svg",
-  "photoFile": "images/products/zh885.jpg",
+  "photoFile": "images/products/kitchen/zh885.jpg",
   "packageDims": "670×780×1410"
  },
  {
@@ -914,7 +914,7 @@ window.PRODUCTS = [
    ]
   ],
   "placeholder": "images/placeholders/electric-5.svg",
-  "photoFile": "images/products/zh895.jpg",
+  "photoFile": "images/products/kitchen/zh895.jpg",
   "packageDims": "670×780×1570"
  },
  {
@@ -956,6 +956,6 @@ window.PRODUCTS = [
    ]
   ],
   "placeholder": "images/placeholders/electric-0.svg",
-  "photoFile": "images/products/beb-808.jpg"
+  "photoFile": "images/products/kitchen/beb-808.jpg"
  }
 ];

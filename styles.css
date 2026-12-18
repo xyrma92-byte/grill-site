@@ -99,7 +99,7 @@ legend{font-weight:800;margin-bottom:8px}
 
 .modal{position:fixed;inset:0;z-index:50;background:#000a;display:flex;align-items:flex-end;justify-content:center}
 .modal-box{position:relative;background:#fff;width:100%;max-height:92vh;overflow:auto;border-radius:18px 18px 0 0;padding:20px 16px 24px}
-.modal-x{position:absolute;right:10px;top:8px;width:44px;height:44px;border:0;border-radius:50%;background:#f1e8dc;font-size:1.6rem;cursor:pointer;line-height:1}
+.modal-x{position:absolute;right:10px;top:8px;width:44px;height:44px;border:0;border-radius:50%;background:#f1e8dc;font-size:1.6rem;cursor:pointer;line-height:1;z-index:10}
 .pm{display:grid;gap:16px}
 .pm-img img{margin:0 auto;max-height:320px;width:auto}
 .specs{width:100%;border-collapse:collapse;margin:10px 0}
@@ -139,7 +139,7 @@ input:focus,textarea:focus{outline:none;border-color:var(--accent)}
 .card-body h3{font-size:.98rem}
 @media (max-width:639px){
   .grid{grid-template-columns:1fr 1fr;gap:10px}
-  .card .badge.fuel,.card .model,.card .facts{display:none}
+  .card .badge.fuel{display:none}
   .card .badge.hit{top:6px;left:6px;font-size:.72rem}
   .card-body{padding:10px}
   .card-body h3{font-size:.82rem;line-height:1.25}
@@ -148,7 +148,6 @@ input:focus,textarea:focus{outline:none;border-color:var(--accent)}
   .card .btn{min-height:44px;padding:8px 10px;font-size:.9rem}
   .card .stock{font-size:.75rem}
 }
-@media (min-width:640px){.card .model,.card .facts{display:none}}
 @media (min-width:640px){
   .grid{grid-template-columns:repeat(2,1fr)}
   .hero-points{grid-template-columns:repeat(4,1fr)}
@@ -295,3 +294,13 @@ h2{font-size:1.75rem;margin-bottom:.7em}
 @media (min-width:700px){.calc-in{grid-template-columns:2fr 1fr 1fr 1fr 1fr}.calc-in .c-wide{grid-column:auto}.pc{grid-template-columns:1fr 1fr}}
 
 .specs .spec-pend td{color:var(--muted);font-style:italic}.specs .spec-pend th{color:var(--muted)}
+
+/* Модель и краткие характеристики на карточках каталога (десктоп и мобильный) */
+.card .model{display:block;font-size:.85rem;font-weight:700;color:var(--ink);letter-spacing:.02em;overflow-wrap:anywhere}
+.card .facts{display:flex;flex-wrap:wrap;gap:4px 6px;margin:4px 0}
+.card .facts li{max-width:100%;overflow-wrap:anywhere}
+@media (max-width:639px){
+  .card .model{font-size:.78rem}
+  .card .facts{gap:3px 4px;margin:3px 0}
+  .card .facts li{font-size:.72rem;padding:1px 6px}
+}
