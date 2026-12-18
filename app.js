@@ -295,6 +295,7 @@ function bindOrderForm(){
     $('#orderErr').innerHTML = errs.map(esc).join('<br>');
     if (errs.length) return;
     const o = buildOrder(f);
+    ymGoal('order_submit', { type: o.type });
     pushToSheet(o);
     const hist = load(LS_ORDERS, []); hist.unshift({ id: o.id, at: o.createdAt, total: o.totals.total }); save(LS_ORDERS, hist.slice(0, 30));
     window.__lastOrder = o;
@@ -376,7 +377,7 @@ function init(){
 }
 window.addEventListener('i18n:change', () => { bindContacts(); renderHits(); renderCatalog(); refreshCart(); });
 init();
-// Прямая ссылка на модель (для Авито и мессенджеров): …/grill-site/#zh91
+// Прямая ссылка на модель (для Авито и мессенджеров): …grillspb.ru/#zh91
 if (BY_ID[decodeURIComponent(location.hash.slice(1)).toLowerCase()]) openProduct(decodeURIComponent(location.hash.slice(1)).toLowerCase());
 window.addEventListener('hashchange', () => { const h = decodeURIComponent(location.hash.slice(1)).toLowerCase(); if (BY_ID[h] && $('#productModal').hidden) openProduct(h); });
 
@@ -419,3 +420,19 @@ document.addEventListener('click', e => {
   calc();
   window.addEventListener('i18n:change', calc);
 })();
+
+// ---------- Яндекс Метрика: цели ----------
+const YM_ID = 114317415;
+function ymGoal(name, params){ try { if (typeof ym === 'function') ym(YM_ID, 'reachGoal', name, params); } catch (e) {} }
+document.addEventListener('click', e => {
+  const a = e.target.closest('a, button'); if (!a) return;
+  const href = a.getAttribute('href') || '';
+  const card = a.closest('[data-open]');
+  if (card) { ymGoal('card_open', { model: card.dataset.open }); return; }
+  if (a.id === 'pmInv' || /Запросить счёт/.test(a.textContent)) { ymGoal('invoice_tg_click'); return; }
+  if (a.hasAttribute('data-phone-link') || href.startsWith('tel:')) { ymGoal('phone_click'); return; }
+  if (a.hasAttribute('data-tg') || /t\.me\//.test(href)) { ymGoal('tg_click'); return; }
+  if (a.hasAttribute('data-wa') || /wa\.me\//.test(href)) { ymGoal('wa_click'); return; }
+  if (a.hasAttribute('data-mail') || href.startsWith('mailto:')) { ymGoal('mail_click'); return; }
+  if (a.id === 'toCheckout') { ymGoal('checkout_open'); return; }
+}, true);
