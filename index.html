@@ -3,8 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>ГрильПро — вертикальные грили для шаурмы и донера</title>
-<meta name="description" content="Газовые и электрические вертикальные грили для шаурмы и донера. Под заказ, гарантия 1 год, цена на складе в Санкт-Петербурге.">
+<title>Купить гриль для шаурмы в СПб — вертикальные грили для шаурмы и донера | ГрильПро</title>
+<meta name="description" content="Купить гриль для шаурмы в СПб: вертикальные грили для шаурмы и донера, газовые и электрические аппараты для шаурмы. Оборудование для шаурмичной с доставкой по России. Гарантия 1 год.">
+<meta name="robots" content="index, follow, max-image-preview:large">
 <meta name="theme-color" content="#F6EAD3">
 <link rel="preload" href="fonts/elmessiri.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/manrope.woff2" as="font" type="font/woff2" crossorigin>
@@ -389,17 +390,576 @@ body.lock{overflow:hidden}
   .hcontact{gap:8px}
   header .wrap{gap:8px}
 }
+/* faq */
+.faq{background:var(--cream)}
+.faq-list{max-width:900px;margin:0 auto;display:grid;gap:14px}
+.fq{background:var(--sand);border:2px solid rgba(196,81,47,.25);border-radius:26px;overflow:hidden;transition:border-color .3s,box-shadow .3s}
+.fq[open]{border-color:var(--terra);box-shadow:0 22px 44px -30px rgba(120,50,20,.55);background:#FBF1DC}
+.fq summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:18px;padding:22px 24px 22px 28px;font-family:var(--disp);font-weight:700;font-size:clamp(19px,1.8vw,25px);line-height:1.25;color:var(--emer2)}
+.fq summary::-webkit-details-marker{display:none}
+.fq summary:focus-visible{outline:3px solid var(--saf);outline-offset:-3px;border-radius:24px}
+.fq-ic{flex:none;position:relative;width:42px;height:42px;border-radius:50%;background:var(--terra);transition:transform .35s var(--ease),background .3s}
+.fq-ic::before,.fq-ic::after{content:"";position:absolute;left:50%;top:50%;width:18px;height:3px;border-radius:2px;background:#FFF6E0;transform:translate(-50%,-50%)}
+.fq-ic::after{transform:translate(-50%,-50%) rotate(90deg)}
+.fq[open] .fq-ic{transform:rotate(45deg);background:var(--emer)}
+.fq-a{padding:0 28px 24px;color:var(--ink2);font-size:16.5px;line-height:1.6;max-width:780px}
+@media (max-width:600px){.fq{border-radius:20px}.fq summary{padding:18px 16px 18px 20px;gap:12px}.fq-ic{width:36px;height:36px}.fq-a{padding:0 20px 20px;font-size:15.5px}}
 </style>
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="ГрильПро">
-<meta property="og:title" content="ГрильПро — вертикальные грили для шаурмы и донера">
-<meta property="og:description" content="Газовые и электрические вертикальные грили для шаурмы и донера. Под заказ, гарантия 1 год, цена на складе в Санкт-Петербурге.">
+<meta property="og:title" content="Купить гриль для шаурмы в СПб — вертикальные грили для шаурмы и донера | ГрильПро">
+<meta property="og:description" content="Вертикальные грили для шаурмы и донера: газовые и электрические аппараты для шаурмы. Оборудование для шаурмичной со склада в Санкт-Петербурге, доставка по России. Гарантия 1 год.">
 <meta property="og:url" content="https://grillspb.ru/">
 <meta property="og:image" content="https://grillspb.ru/media/og-image.jpg">
 <meta property="og:locale" content="ru_RU">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="https://grillspb.ru/">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": [
+    "Organization",
+    "LocalBusiness"
+   ],
+   "@id": "https://grillspb.ru/#organization",
+   "name": "ГрильПро",
+   "url": "https://grillspb.ru/",
+   "logo": "https://grillspb.ru/favicon.svg",
+   "image": "https://grillspb.ru/media/og-image.jpg",
+   "description": "Продажа вертикальных грилей для шаурмы и донера: газовые и электрические аппараты для шаурмы. Склад в Санкт-Петербурге, доставка по России.",
+   "telephone": "+7 964 342-69-67",
+   "email": "iptns@mail.ru",
+   "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Санкт-Петербург",
+    "addressCountry": "RU"
+   },
+   "areaServed": {
+    "@type": "Country",
+    "name": "Россия"
+   },
+   "contactPoint": {
+    "@type": "ContactPoint",
+    "telephone": "+7 964 342-69-67",
+    "email": "iptns@mail.ru",
+    "contactType": "sales",
+    "availableLanguage": "Russian"
+   }
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://grillspb.ru/#website",
+   "url": "https://grillspb.ru/",
+   "name": "ГрильПро",
+   "inLanguage": "ru-RU",
+   "publisher": {
+    "@id": "https://grillspb.ru/#organization"
+   }
+  },
+  {
+   "@type": "ItemList",
+   "@id": "https://grillspb.ru/#catalog",
+   "name": "Каталог вертикальных грилей для шаурмы и донера",
+   "numberOfItems": 19,
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "item": {
+      "@type": "Product",
+      "name": "Газовый вертикальный гриль для шаурмы ZH91",
+      "sku": "ZH91",
+      "description": "Газовый гриль для шаурмы, 3 горелки, 13,5 кВт",
+      "image": "https://grillspb.ru/img/zh91.webp",
+      "category": "Оборудование для шаурмичной",
+      "offers": {
+       "@type": "Offer",
+       "url": "https://grillspb.ru/#catalog",
+       "price": "65900",
+       "priceCurrency": "RUB",
+       "availability": "https://schema.org/PreOrder",
+       "itemCondition": "https://schema.org/NewCondition",
+       "seller": {
+        "@id": "https://grillspb.ru/#organization"
+       }
+      }
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "item": {
+      "@type": "Product",
+      "name": "Газовый вертикальный гриль для шаурмы BGB-800",
+      "sku": "BGB-800",
+      "description": "Газовый гриль для шаурмы, 3 горелки, 11,5 кВт",
+      "image": "https://grillspb.ru/img/bgb-800.webp",
+      "category": "Оборудование для шаурмичной",
+      "offers": {
+       "@type": "Offer",
+       "url": "https://grillspb.ru/#catalog",
+       "price": "65900",
+       "priceCurrency": "RUB",
+       "availability": "https://schema.org/PreOrder",
+       "itemCondition": "https://schema.org/NewCondition",
+       "seller": {
+        "@id": "https://grillspb.ru/#organization"
+       }
+      }
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "item": {
+      "@type": "Product",
+      "name": "Газовый вертикальный гриль для шаурмы BGB-25A",
+      "sku": "BGB-25A",
+      "description": "Компактный газовый гриль для шаурмы, 2 горелки, 7,7 кВт",
+      "image": "https://grillspb.ru/img/bgb-25a.webp",
+      "category": "Оборудование для шаурмичной",
+      "offers": {
+       "@type": "Offer",
+       "url": "https://grillspb.ru/#catalog",
+       "price": "48900",
+       "priceCurrency": "RUB",
+       "availability": "https://schema.org/PreOrder",
+       "itemCondition": "https://schema.org/NewCondition",
+       "seller": {
+        "@id": "https://grillspb.ru/#organization"
+       }
+      }
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "item": {
+      "@type": "Product",
+      "name": "Газовый вертикальный гриль для шаурмы BGB-950",
+      "sku": "BGB-950",
+      "description": "Газовый гриль для шаурмы, 4 горелки, 15,4 кВт",
+      "image": "https://grillspb.ru/img/bgb-950.webp",
+      "category": "Оборудование для шаурмичной",
+      "offers": {
+       "@type": "Offer",
+       "url": "https://grillspb.ru/#catalog",
+       "price": "78900",
+       "priceCurrency": "RUB",
+       "availability": "https://schema.org/PreOrder",
+       "itemCondition": "https://schema.org/NewCondition",
+       "seller": {
+        "@id": "https://grillspb.ru/#organization"
+       }
+      }
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 5,
+     "item": {
+      "@type": "Product",
+      "name": "Газовый вертикальный гриль для шаурмы ZH92M",
+      "sku": "ZH92M",
+      "description": "Газовый гриль для шаурмы, 4 горелки, 18 кВт, ручной поворот вертела",
+      "image": "https://grillspb.ru/img/zh92m.webp",
+      "category": "Оборудование для шаурмичной",
+      "offers": {
+       "@type": "Offer",
+       "url": "https://grillspb.ru/#catalog",
+       "price": "78900",
+       "priceCurrency": "RUB",
+       "availability": "https://schema.org/PreOrder",
+       "itemCondition": "https://schema.org/NewCondition",
+       "seller": {
+        "@id": "https://grillspb.ru/#organization"
+       }
+      }
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 6,
+     "item": {
+      "@type": "Product",
+      "name": "Газовый вертикальный гриль для шаурмы ZH90",
+      "sku": "ZH90",
+      "description": "Газовый гриль для шаурмы, 2 горелки, 9 кВт",
+      "image": "https://grillspb.ru/img/zh90.webp",
+      "category": "Оборудование для шаурмичной",
+      "offers": {
+       "@type": "Offer",
+       "url": "https://grillspb.ru/#catalog",
+       "price": "69900",
+       "priceCurrency": "RUB",
+       "availability": "https://schema.org/PreOrder",
+       "itemCondition": "https://schema.org/NewCondition",
+       "seller": {
+        "@id": "https://grillspb.ru/#organization"
+       }
+      }
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 7,
+     "item": {
+      "@type": "Product",
+      "name": "Газовый вертикальный гриль для шаурмы BGB-1050",
+      "sku": "BGB-1050",
+      "description": "Газовый гриль для шаурмы, 5 горелок, 19,8 кВт",
+      "image": "https://grillspb.ru/img/bgb-1050.webp",
+      "category": "Оборудование для шаурмичной",
+      "offers": {
+       "@type": "Offer",
+       "url": "https://grillspb.ru/#catalog",
+       "price": "78900",
+       "priceCurrency": "RUB",
+       "availability": "https://schema.org/PreOrder",
+       "itemCondition": "https://schema.org/NewCondition",
+       "seller": {
+        "@id": "https://grillspb.ru/#organization"
+       }
+      }
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 8,
+     "item": {
+      "@type": "Product",
+      "name": "Газовый вертикальный гриль для шаурмы ZH92",
+      "sku": "ZH92",
+      "description": "Газовый гриль для шаурмы, 4 горелки, 18 кВт",
+      "image": "https://grillspb.ru/img/zh92.webp",
+      "category": "Оборудование для шаурмичной",
+      "offers": {
+       "@type": "Offer",
+       "url": "https://grillspb.ru/#catalog",
+       "price": "80900",
+       "priceCurrency": "RUB",
+       "availability": "https://schema.org/PreOrder",
+       "itemCondition": "https://schema.org/NewCondition",
+       "seller": {
+        "@id": "https://grillspb.ru/#organization"
+       }
+      }
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 9,
+     "item": {
+      "@type": "Product",
+      "name": "Газовый вертикальный гриль для шаурмы ZH91A",
+      "sku": "ZH91A",
+      "description": "Газовый гриль для шаурмы, 4 горелки, 18 кВт, с дверцей",
+      "image": "https://grillspb.ru/img/zh91a.webp",
+      "category": "Оборудование для шаурмичной",
+      "offers": {
+       "@type": "Offer",
+       "url": "https://grillspb.ru/#catalog",
+       "price": "84900",
+       "priceCurrency": "RUB",
+       "availability": "https://schema.org/PreOrder",
+       "itemCondition": "https://schema.org/NewCondition",
+       "seller": {
+        "@id": "https://grillspb.ru/#organization"
+       }
+      }
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 10,
+     "item": {
+      "@type": "Product",
+      "name": "Газовый вертикальный гриль для шаурмы BGB-1150",
+      "sku": "BGB-1150",
+      "description": "Газовый гриль для шаурмы, 6 горелок, 24 кВт",
+      "image": "https://grillspb.ru/img/bgb-1150.webp",
+      "category": "Оборудование для шаурмичной",
+      "offers": {
+       "@type": "Offer",
+       "url": "https://grillspb.ru/#catalog",
+       "price": "88900",
+       "priceCurrency": "RUB",
+       "availability": "https://schema.org/PreOrder",
+       "itemCondition": "https://schema.org/NewCondition",
+       "seller": {
+        "@id": "https://grillspb.ru/#organization"
+       }
+      }
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 11,
+     "item": {
+      "@type": "Product",
+      "name": "Газовый вертикальный гриль для шаурмы ZH95",
+      "sku": "ZH95",
+      "description": "Газовый гриль для шаурмы, 5 горелок, 22,5 кВт",
+      "image": "https://grillspb.ru/img/zh95.webp",
+      "category": "Оборудование для шаурмичной",
+      "offers": {
+       "@type": "Offer",
+       "url": "https://grillspb.ru/#catalog",
+       "price": "97900",
+       "priceCurrency": "RUB",
+       "availability": "https://schema.org/PreOrder",
+       "itemCondition": "https://schema.org/NewCondition",
+       "seller": {
+        "@id": "https://grillspb.ru/#organization"
+       }
+      }
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 12,
+     "item": {
+      "@type": "Product",
+      "name": "Газовый вертикальный гриль для шаурмы ZH96",
+      "sku": "ZH96",
+      "description": "Газовый гриль для шаурмы, 6 горелок, 27 кВт",
+      "image": "https://grillspb.ru/img/zh96.webp",
+      "category": "Оборудование для шаурмичной",
+      "offers": {
+       "@type": "Offer",
+       "url": "https://grillspb.ru/#catalog",
+       "price": "106900",
+       "priceCurrency": "RUB",
+       "availability": "https://schema.org/PreOrder",
+       "itemCondition": "https://schema.org/NewCondition",
+       "seller": {
+        "@id": "https://grillspb.ru/#organization"
+       }
+      }
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 13,
+     "item": {
+      "@type": "Product",
+      "name": "Электрический вертикальный гриль для шаурмы ZH890",
+      "sku": "ZH890",
+      "description": "Электрический гриль для шаурмы на ТЭНах, 8,1 кВт",
+      "image": "https://grillspb.ru/img/zh890.webp",
+      "category": "Оборудование для шаурмичной",
+      "offers": {
+       "@type": "Offer",
+       "url": "https://grillspb.ru/#catalog",
+       "price": "73900",
+       "priceCurrency": "RUB",
+       "availability": "https://schema.org/PreOrder",
+       "itemCondition": "https://schema.org/NewCondition",
+       "seller": {
+        "@id": "https://grillspb.ru/#organization"
+       }
+      }
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 14,
+     "item": {
+      "@type": "Product",
+      "name": "Электрический вертикальный гриль для шаурмы ZH891",
+      "sku": "ZH891",
+      "description": "Электрический гриль для шаурмы на ТЭНах, 10,8 кВт",
+      "image": "https://grillspb.ru/img/zh891.webp",
+      "category": "Оборудование для шаурмичной",
+      "offers": {
+       "@type": "Offer",
+       "url": "https://grillspb.ru/#catalog",
+       "price": "86900",
+       "priceCurrency": "RUB",
+       "availability": "https://schema.org/PreOrder",
+       "itemCondition": "https://schema.org/NewCondition",
+       "seller": {
+        "@id": "https://grillspb.ru/#organization"
+       }
+      }
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 15,
+     "item": {
+      "@type": "Product",
+      "name": "Электрический вертикальный гриль для шаурмы ZH884",
+      "sku": "ZH884",
+      "description": "Электрический гриль для шаурмы, 4 панели, 8 кВт",
+      "image": "https://grillspb.ru/img/zh884.webp",
+      "category": "Оборудование для шаурмичной",
+      "offers": {
+       "@type": "Offer",
+       "url": "https://grillspb.ru/#catalog",
+       "price": "107900",
+       "priceCurrency": "RUB",
+       "availability": "https://schema.org/PreOrder",
+       "itemCondition": "https://schema.org/NewCondition",
+       "seller": {
+        "@id": "https://grillspb.ru/#organization"
+       }
+      }
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 16,
+     "item": {
+      "@type": "Product",
+      "name": "Электрический вертикальный гриль для шаурмы ZH894",
+      "sku": "ZH894",
+      "description": "Электрический гриль для шаурмы, 4 панели, 8 кВт",
+      "image": "https://grillspb.ru/img/zh894.webp",
+      "category": "Оборудование для шаурмичной",
+      "offers": {
+       "@type": "Offer",
+       "url": "https://grillspb.ru/#catalog",
+       "price": "112900",
+       "priceCurrency": "RUB",
+       "availability": "https://schema.org/PreOrder",
+       "itemCondition": "https://schema.org/NewCondition",
+       "seller": {
+        "@id": "https://grillspb.ru/#organization"
+       }
+      }
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 17,
+     "item": {
+      "@type": "Product",
+      "name": "Электрический вертикальный гриль для шаурмы ZH885",
+      "sku": "ZH885",
+      "description": "Электрический гриль для шаурмы, 5 панелей, 10 кВт",
+      "image": "https://grillspb.ru/img/zh885.webp",
+      "category": "Оборудование для шаурмичной",
+      "offers": {
+       "@type": "Offer",
+       "url": "https://grillspb.ru/#catalog",
+       "price": "120900",
+       "priceCurrency": "RUB",
+       "availability": "https://schema.org/PreOrder",
+       "itemCondition": "https://schema.org/NewCondition",
+       "seller": {
+        "@id": "https://grillspb.ru/#organization"
+       }
+      }
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 18,
+     "item": {
+      "@type": "Product",
+      "name": "Электрический вертикальный гриль для шаурмы ZH895",
+      "sku": "ZH895",
+      "description": "Электрический гриль для шаурмы, 5 панелей, 10 кВт",
+      "image": "https://grillspb.ru/img/zh895.webp",
+      "category": "Оборудование для шаурмичной",
+      "offers": {
+       "@type": "Offer",
+       "url": "https://grillspb.ru/#catalog",
+       "price": "129900",
+       "priceCurrency": "RUB",
+       "availability": "https://schema.org/PreOrder",
+       "itemCondition": "https://schema.org/NewCondition",
+       "seller": {
+        "@id": "https://grillspb.ru/#organization"
+       }
+      }
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 19,
+     "item": {
+      "@type": "Product",
+      "name": "Электрический вертикальный гриль для шаурмы BEB-808",
+      "sku": "BEB-808",
+      "description": "Электрический гриль для шаурмы, 9 кВт",
+      "image": "https://grillspb.ru/img/beb-808.webp",
+      "category": "Оборудование для шаурмичной",
+      "offers": {
+       "@type": "Offer",
+       "url": "https://grillspb.ru/#catalog",
+       "priceCurrency": "RUB",
+       "availability": "https://schema.org/PreOrder",
+       "itemCondition": "https://schema.org/NewCondition",
+       "seller": {
+        "@id": "https://grillspb.ru/#organization"
+       }
+      }
+     }
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://grillspb.ru/#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Как заказать газовый или электрический гриль для шаурмы в Санкт-Петербурге?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Выберите модель в каталоге и напишите нам в Telegram @nikstaran или WhatsApp по номеру 8 (964) 342-69-67 — можно сразу отправить заявку с выбранными грилями с сайта. Мы поможем подобрать газовый или электрический аппарат для шаурмы, согласуем заказ и выставим счёт. Все грили поставляются под заказ, срок сообщим при заказе."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Доставляете ли вы грили для шаурмы по России?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Да. Оборудование для шаурмичной отправляем транспортной компанией по России — до терминала или до двери. Доставка оплачивается покупателем транспортной компании, мы поможем рассчитать её стоимость. Также можно бесплатно забрать гриль самому со склада в Санкт-Петербурге после поступления товара."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Какая гарантия на вертикальные грили?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Гарантия 1 год на все модели — и на газовые, и на электрические грили для шаурмы и донера."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Какой гриль выбрать для небольшой точки и для точки с высокой проходимостью?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Для небольшой шаурмичной обычно подходят компактные модели на 2–3 горелки, например BGB-25A, ZH90, ZH91 или BGB-800. Для точки с высокой проходимостью берут грили на 4–6 горелок: BGB-950, ZH92, BGB-1050, ZH95, BGB-1150 или ZH96, а также электрические модели на 4–5 нагревательных панелей. Напишите, сколько шаурмы планируете продавать и есть ли у вас газ или только электричество, — подскажем подходящую модель."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Чем отличается газовый гриль для шаурмы от электрического?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Газовый гриль нагревает мясо горелками и работает на сжиженном газе, поэтому для него нужно место под газовый баллон. Электрический гриль работает от сети на нагревательных элементах (ТЭНах или панелях) — его выбирают там, где газ использовать неудобно или нельзя."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Как оплатить гриль и получить счёт?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Счёт на оплату выставим по запросу в Telegram @nikstaran после согласования заказа; на сайте счёт автоматически не формируется. Оплата — по счёту, безналично, в том числе для ИП и ООО. Реквизиты для счёта предоставим по запросу."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
 <!-- Yandex.Metrika counter -->
 <script type="text/javascript">
 (function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
@@ -438,7 +998,7 @@ ym(114317415, "init", {clickmap:true, trackLinks:true, accurateTrackBounce:true,
       <div class="arch">
         <div class="sun" aria-hidden="true"></div>
         <div class="fill" aria-hidden="true"></div>
-        <video id="vid" muted loop playsinline autoplay preload="metadata" poster="media/grill-work-poster.jpg" aria-label="Вертикальный гриль в работе"><source src="media/grill-work.mp4" type="video/mp4"></video>
+        <video id="vid" muted loop playsinline autoplay preload="metadata" poster="media/grill-work-poster.jpg" aria-label="Вертикальный гриль для шаурмы в работе: мясо на вертеле"><source src="media/grill-work.mp4" type="video/mp4"></video>
         <div class="frame" aria-hidden="true"></div>
         <span class="vlabel">Гриль в работе</span>
         <button class="vbtn" id="vbtn" type="button" aria-label="Поставить видео на паузу"></button>
@@ -464,16 +1024,16 @@ ym(114317415, "init", {clickmap:true, trackLinks:true, accurateTrackBounce:true,
 
   <section class="sec fuel" id="fuel">
     <div class="wrap">
-      <div class="sh rv"><div class="ornline" aria-hidden="true"><i></i></div><h2>Газ или электро</h2><p>Выберите тип нагрева — покажем только подходящие модели.</p></div>
+      <div class="sh rv"><div class="ornline" aria-hidden="true"><i></i></div><h2>Газовые и электрические аппараты для шаурмы</h2><p>Выберите тип нагрева — покажем только подходящие модели.</p></div>
       <div class="fuel-grid">
         <button class="fl fl-gas rv" type="button" data-go="gas">
           <div class="top"><h3>Газовые грили</h3><span class="cnt" id="gasCnt">12 моделей</span><div class="from num" id="gasFrom"></div></div>
-          <div class="pic"><img data-img="zh91" alt="Газовый вертикальный гриль ZH91" loading="lazy"></div>
+          <div class="pic"><img data-img="zh91" alt="Газовый аппарат для шаурмы — вертикальный гриль ZH91 на 3 горелки" loading="lazy"></div>
           <span class="go">Показать газовые <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
         </button>
         <button class="fl fl-el rv" type="button" data-go="electric">
           <div class="top"><h3>Электрические грили</h3><span class="cnt" id="elCnt">7 моделей</span><div class="from num" id="elFrom"></div></div>
-          <div class="pic"><img data-img="zh891" alt="Электрический вертикальный гриль ZH891" loading="lazy"></div>
+          <div class="pic"><img data-img="zh891" alt="Электрический аппарат для шаурмы — вертикальный гриль ZH891" loading="lazy"></div>
           <span class="go">Показать электрические <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
         </button>
       </div>
@@ -483,7 +1043,7 @@ ym(114317415, "init", {clickmap:true, trackLinks:true, accurateTrackBounce:true,
   <section class="sec show" id="catalog">
     <div class="orn ornbg" aria-hidden="true"></div>
     <div class="wrap">
-      <div class="sh rv"><div class="ornline" aria-hidden="true"><i></i></div><h2>Каталог грилей</h2><p>Нажмите на фото или «Подробнее», чтобы увидеть все характеристики модели.</p></div>
+      <div class="sh rv"><div class="ornline" aria-hidden="true"><i></i></div><h2>Каталог вертикальных грилей для шаурмы и донера</h2><p>Нажмите на фото или «Подробнее», чтобы увидеть все характеристики модели.</p></div>
       <div class="filters rv">
         <div class="tabs" role="group" aria-label="Тип нагрева">
           <button class="tab" type="button" data-fuel="" aria-pressed="true">Все</button>
@@ -550,6 +1110,20 @@ ym(114317415, "init", {clickmap:true, trackLinks:true, accurateTrackBounce:true,
       <div class="req-box rv">
         <ul class="req-list" id="reqList"></ul>
         <div class="req-foot" id="reqFoot"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec faq" id="faq">
+    <div class="wrap">
+      <div class="sh rv"><div class="ornline" aria-hidden="true"><i></i></div><h2>Частые вопросы</h2><p>О заказе, доставке, гарантии и выборе гриля для шаурмы. Не нашли ответ — напишите в Telegram или WhatsApp.</p></div>
+      <div class="faq-list rv">
+        <details class="fq"><summary>Как заказать газовый или электрический гриль для шаурмы в Санкт-Петербурге?<span class="fq-ic" aria-hidden="true"></span></summary><div class="fq-a"><p>Выберите модель в каталоге и напишите нам в Telegram @nikstaran или WhatsApp по номеру 8 (964) 342-69-67 — можно сразу отправить заявку с выбранными грилями с сайта. Мы поможем подобрать газовый или электрический аппарат для шаурмы, согласуем заказ и выставим счёт. Все грили поставляются под заказ, срок сообщим при заказе.</p></div></details>
+        <details class="fq"><summary>Доставляете ли вы грили для шаурмы по России?<span class="fq-ic" aria-hidden="true"></span></summary><div class="fq-a"><p>Да. Оборудование для шаурмичной отправляем транспортной компанией по России — до терминала или до двери. Доставка оплачивается покупателем транспортной компании, мы поможем рассчитать её стоимость. Также можно бесплатно забрать гриль самому со склада в Санкт-Петербурге после поступления товара.</p></div></details>
+        <details class="fq"><summary>Какая гарантия на вертикальные грили?<span class="fq-ic" aria-hidden="true"></span></summary><div class="fq-a"><p>Гарантия 1 год на все модели — и на газовые, и на электрические грили для шаурмы и донера.</p></div></details>
+        <details class="fq"><summary>Какой гриль выбрать для небольшой точки и для точки с высокой проходимостью?<span class="fq-ic" aria-hidden="true"></span></summary><div class="fq-a"><p>Для небольшой шаурмичной обычно подходят компактные модели на 2–3 горелки, например BGB-25A, ZH90, ZH91 или BGB-800. Для точки с высокой проходимостью берут грили на 4–6 горелок: BGB-950, ZH92, BGB-1050, ZH95, BGB-1150 или ZH96, а также электрические модели на 4–5 нагревательных панелей. Напишите, сколько шаурмы планируете продавать и есть ли у вас газ или только электричество, — подскажем подходящую модель.</p></div></details>
+        <details class="fq"><summary>Чем отличается газовый гриль для шаурмы от электрического?<span class="fq-ic" aria-hidden="true"></span></summary><div class="fq-a"><p>Газовый гриль нагревает мясо горелками и работает на сжиженном газе, поэтому для него нужно место под газовый баллон. Электрический гриль работает от сети на нагревательных элементах (ТЭНах или панелях) — его выбирают там, где газ использовать неудобно или нельзя.</p></div></details>
+        <details class="fq"><summary>Как оплатить гриль и получить счёт?<span class="fq-ic" aria-hidden="true"></span></summary><div class="fq-a"><p>Счёт на оплату выставим по запросу в Telegram @nikstaran после согласования заказа; на сайте счёт автоматически не формируется. Оплата — по счёту, безналично, в том числе для ИП и ООО. Реквизиты для счёта предоставим по запросу.</p></div></details>
       </div>
     </div>
   </section>
@@ -674,7 +1248,7 @@ function card(p, i){
   return '<article class="p c' + (i % 3) + '" data-id="' + p.id + '">' +
     '<button class="ph" type="button" data-open="' + p.id + '" aria-label="Подробнее о модели ' + p.model + '">' +
       (p.hit ? '<span class="hit">Хит</span>' : '') +
-      '<img src="' + IMG[p.id] + '" alt="' + fuelName(p) + ' гриль для шаурмы ' + p.model + '" loading="lazy" decoding="async">' +
+      '<img src="' + IMG[p.id] + '" alt="' + fuelName(p) + ' вертикальный гриль для шаурмы и донера ' + p.model + '" loading="lazy" decoding="async">' +
       '<span class="fuel-tag">' + fuelName(p) + '</span>' +
     '</button>' +
     '<div class="body">' +
