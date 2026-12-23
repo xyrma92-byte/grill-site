@@ -3,20 +3,403 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Грили для шаурмы и донера — газ и электро | ГрильПро</title>
-<meta name="description" content="Профессиональные вертикальные грили для шаурмы и донера: газовые и электрические. Подбор, доставка по России, счёт по запросу.">
+<title>ГрильПро — вертикальные грили для шаурмы и донера</title>
+<meta name="description" content="Газовые и электрические вертикальные грили для шаурмы и донера. Под заказ, гарантия 1 год, цена на складе в Санкт-Петербурге.">
+<meta name="theme-color" content="#F6EAD3">
+<link rel="preload" href="fonts/elmessiri.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/manrope.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:"El Messiri";src:url("fonts/elmessiri.woff2") format("woff2");font-weight:400 700;font-style:normal;font-display:swap}
+@font-face{font-family:"Manrope";src:url("fonts/manrope.woff2") format("woff2");font-weight:200 800;font-style:normal;font-display:swap}
+
+:root{
+  --sand:#F6EAD3; --sand2:#EEDCBC; --cream:#FBF4E6;
+  --terra:#C4512F; --terra2:#A63E22; --emer:#0F6B5C; --emer2:#0A4E43; --saf:#E9A21B; --saf2:#F6C453;
+  --ink:#2E2118; --ink2:#5E4A3A; --tg:#229ED9; --tg2:#1B86BA; --wa:#1FAF54; --wa2:#178A42;
+  --disp:"El Messiri",Georgia,serif; --sans:"Manrope",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --pad:clamp(16px,4.5vw,72px); --ease:cubic-bezier(.16,1,.3,1);
+  --arch:999px 999px 28px 28px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--sand);color:var(--ink);font:500 17px/1.55 var(--sans);overflow-x:clip}
+img,video{display:block;max-width:100%}
+a{color:inherit}
+button{font:inherit;color:inherit}
+::selection{background:var(--saf2);color:var(--ink)}
+:focus-visible{outline:3px solid var(--terra);outline-offset:3px}
+h1,h2,h3{font-family:var(--disp);font-weight:700;margin:0;line-height:1.04}
+p{margin:0}
+.wrap{max-width:1440px;margin:0 auto;padding-left:var(--pad);padding-right:var(--pad)}
+.num{font-variant-numeric:tabular-nums lining-nums}
+.vh{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+.bar{background:var(--emer2);color:#FBEFD8;font-size:14px;font-weight:600}
+.bar .wrap{display:flex;align-items:center;gap:12px;min-height:36px;padding-top:6px;padding-bottom:6px}
+.bar span{flex:1;text-align:center}
+.bar button{background:none;border:0;color:#FBEFD8;cursor:pointer;font-size:20px;line-height:1;padding:2px 6px}
+
+header{position:sticky;top:0;z-index:40;background:rgba(246,234,211,.92);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid rgba(46,33,24,.14)}
+header .wrap{display:flex;align-items:center;gap:22px;height:78px}
+.logo{text-decoration:none;font-family:var(--disp);font-weight:700;font-size:28px;display:flex;align-items:center;gap:12px;color:var(--emer2)}
+.logo i{width:34px;height:34px;border-radius:50% 50% 8px 8px;background:var(--terra);display:block;position:relative;flex:none}
+.logo i::after{content:"";position:absolute;inset:7px 7px 0;border-radius:50% 50% 4px 4px;background:var(--saf)}
+.nav{display:flex;gap:26px;margin-left:auto}
+.nav a{text-decoration:none;font-size:15px;font-weight:700;color:var(--ink2);position:relative;padding:4px 0}
+.nav a::after{content:"";position:absolute;left:50%;right:50%;bottom:-2px;height:3px;border-radius:3px;background:var(--terra);transition:left .4s var(--ease),right .4s var(--ease)}
+.nav a:hover{color:var(--ink)}
+.nav a:hover::after{left:0;right:0}
+.hcontact{display:flex;align-items:center;gap:10px}
+.hphone{display:flex;flex-direction:column;align-items:flex-end;text-decoration:none;line-height:1.15;margin-right:4px}
+.hphone b{font-size:16px;color:var(--ink);white-space:nowrap}
+.hphone small{font-size:12px;color:var(--ink2);font-weight:600}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:56px;padding:0 26px;border-radius:18px;font-weight:800;font-size:17px;text-decoration:none;cursor:pointer;border:2px solid transparent;transition:background .25s,color .25s,border-color .25s,transform .3s var(--ease),box-shadow .3s var(--ease);white-space:nowrap}
+.btn svg{width:24px;height:24px;flex:none}
+.btn:hover{transform:translateY(-2px)}
+.btn-tg{background:var(--tg);color:#fff;box-shadow:0 12px 26px -14px rgba(34,158,217,.9)}
+.btn-tg:hover{background:var(--tg2)}
+.btn-wa{background:var(--wa);color:#fff;box-shadow:0 12px 26px -14px rgba(31,175,84,.9)}
+.btn-wa:hover{background:var(--wa2)}
+.btn-terra{background:var(--terra);color:#FFF6E8;box-shadow:0 14px 30px -14px rgba(166,62,34,.8)}
+.btn-terra:hover{background:var(--terra2)}
+.btn-ghost{border-color:var(--emer);color:var(--emer2);background:transparent}
+.btn-ghost:hover{background:var(--emer);color:#FFF6E8}
+.btn-sm{min-height:46px;padding:0 16px;font-size:15px;border-radius:14px;gap:8px}
+.btn-sm svg{width:20px;height:20px}
+.btn-call{border-color:rgba(46,33,24,.3);color:var(--ink);background:var(--cream)}
+.btn-call:hover{border-color:var(--ink)}
+
+.orn{background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='72' height='72' viewBox='0 0 72 72'><g fill='none' stroke='%230F6B5C' stroke-opacity='.22' stroke-width='1.4'><path d='M36 4 L68 36 L36 68 L4 36 Z'/><path d='M36 18 L54 36 L36 54 L18 36 Z'/><circle cx='36' cy='36' r='4'/><path d='M0 0 L8 0 M0 0 L0 8 M72 0 L64 0 M72 0 L72 8 M0 72 L8 72 M0 72 L0 64 M72 72 L64 72 M72 72 L72 64'/></g></svg>");background-size:72px 72px}
+
+/* HERO */
+.hero{position:relative;overflow:hidden;background:
+  radial-gradient(60% 50% at 50% 100%, rgba(233,162,27,.28), rgba(233,162,27,0) 70%),
+  linear-gradient(180deg,#F8EEDB 0%,#F4E5C9 100%)}
+.hero .ornbg{position:absolute;inset:0;opacity:.9;mask-image:radial-gradient(ellipse at 50% 40%,#000 30%,transparent 78%);-webkit-mask-image:radial-gradient(ellipse at 50% 40%,#000 30%,transparent 78%)}
+.hero .wrap{position:relative;min-height:min(820px,calc(100svh - 114px));display:grid;grid-template-columns:minmax(0,1.05fr) auto minmax(0,1fr);gap:clamp(20px,3vw,56px);align-items:center;padding-top:36px;padding-bottom:40px}
+.hero-left{position:relative;z-index:3;text-align:right;justify-self:end;max-width:480px}
+h1{font-size:clamp(54px,6.4vw,100px);line-height:.96;color:var(--emer2)}
+h1 .ln{display:block}
+h1 .acc{color:var(--terra)}
+.hero h1 .small{font-size:.6em;color:var(--ink);font-weight:600}
+.hero-sub{margin-top:22px;display:flex;flex-wrap:wrap;gap:8px;justify-content:flex-end}
+.chip{display:inline-flex;align-items:center;gap:8px;padding:6px 14px;border-radius:999px;background:var(--cream);border:1.5px solid rgba(15,107,92,.35);font-weight:700;font-size:14.5px;color:var(--emer2)}
+.hero-right{position:relative;z-index:3;justify-self:start;max-width:440px}
+.hero-lead{font-size:18px;color:var(--ink2)}
+.hero-cta{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:24px}
+.hero-cta .btn{min-height:64px;font-size:18px}
+.hero-cta .wide{grid-column:1/3}
+.hint{margin-top:12px;font-size:15px;color:var(--ink2);font-weight:600}
+.hint b{color:var(--ink)}
+.hero-call{margin-top:14px;display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.hero-call .btn{min-height:48px}
+.hero-call a.tel{font-weight:800;font-size:19px;text-decoration:none;color:var(--ink)}
+.facts{margin-top:26px;display:grid;gap:9px;font-size:15.5px;color:var(--ink2)}
+.facts div{display:flex;align-items:center;gap:12px}
+.facts b{font-family:var(--disp);font-size:20px;color:var(--ink);font-weight:700}
+.facts i{width:10px;height:10px;background:var(--saf);transform:rotate(45deg);flex:none;border:1px solid var(--terra)}
+
+.arch{position:relative;z-index:2;width:min(31vw,430px);aspect-ratio:430/680}
+.arch .sun{position:absolute;left:50%;top:-6%;width:32%;aspect-ratio:1;transform:translateX(-50%);border-radius:50%;background:var(--saf);z-index:1;box-shadow:0 0 0 10px var(--sand),0 0 0 12px rgba(196,81,47,.5)}
+.arch .sun::after{content:"";position:absolute;inset:-26px;border-radius:50%;background:repeating-conic-gradient(var(--terra) 0deg 6deg, transparent 6deg 18deg);mask-image:radial-gradient(circle,transparent 56%,#000 58%,#000 70%,transparent 72%);-webkit-mask-image:radial-gradient(circle,transparent 56%,#000 58%,#000 70%,transparent 72%);animation:spin 60s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.arch .fill{position:absolute;inset:0;border-radius:var(--arch);background:linear-gradient(180deg,var(--terra) 0%,#D9663F 55%,#E8894F 100%);box-shadow:0 40px 70px -30px rgba(120,50,20,.55);overflow:hidden}
+.arch video{position:absolute;inset:12px;width:calc(100% - 24px);height:calc(100% - 24px);object-fit:cover;border-radius:999px 999px 18px 18px;background:#3a2216}
+.arch .frame{position:absolute;inset:12px;border-radius:999px 999px 18px 18px;border:2px solid rgba(255,240,210,.8);pointer-events:none;z-index:3}
+.arch .frame::before{content:"";position:absolute;inset:7px;border-radius:999px 999px 12px 12px;border:1px dashed rgba(255,240,210,.55)}
+.arch .badge{position:absolute;z-index:4;right:-9%;bottom:10%;width:124px;height:124px;border-radius:50%;background:var(--emer);color:#FFF6E0;display:grid;place-content:center;text-align:center;border:3px solid var(--sand);box-shadow:0 14px 30px -12px rgba(10,50,40,.6);transform:rotate(8deg)}
+.arch .badge b{font-family:var(--disp);font-size:21px;line-height:1.05;display:block}
+.arch .badge small{display:block;font-size:12.5px;margin-top:4px;opacity:.92}
+.vbtn{position:absolute;left:50%;bottom:26px;transform:translateX(-50%);z-index:5;width:50px;height:50px;border-radius:50%;border:3px solid var(--cream);background:var(--terra);color:#fff;display:grid;place-items:center;cursor:pointer}
+.vbtn svg{width:20px;height:20px}
+.arch .vlabel{position:absolute;left:50%;top:15%;transform:translateX(-50%);z-index:5;font-size:13px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--ink);background:rgba(255,246,224,.9);padding:5px 14px;border-radius:999px;white-space:nowrap}
+
+/* sections */
+.sec{padding:clamp(64px,8vw,128px) 0;position:relative}
+.sh{margin-bottom:clamp(32px,4.5vw,56px);text-align:center}
+.sh h2{font-size:clamp(40px,5.2vw,78px);color:var(--emer2)}
+.sh p{margin:16px auto 0;color:var(--ink2);max-width:620px}
+.ornline{display:flex;align-items:center;justify-content:center;gap:14px;margin-bottom:18px}
+.ornline::before,.ornline::after{content:"";width:70px;height:2px;background:linear-gradient(90deg,transparent,var(--terra))}
+.ornline::after{background:linear-gradient(90deg,var(--terra),transparent)}
+.ornline i{width:12px;height:12px;background:var(--saf);transform:rotate(45deg);border:1px solid var(--terra)}
+
+/* fuel */
+.fuel{background:var(--cream)}
+.fuel-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(20px,3vw,48px);max-width:1180px;margin:0 auto}
+.fl{position:relative;display:grid;grid-template-rows:auto 1fr;text-decoration:none;padding:64px clamp(20px,3vw,52px) 0;min-height:580px;overflow:hidden;border-radius:999px 999px 32px 32px;transition:transform .5s var(--ease),box-shadow .5s var(--ease);border:0;cursor:pointer;text-align:inherit;width:100%}
+.fl-gas{background:linear-gradient(180deg,#F3C969 0%,#E9A21B 100%);color:var(--ink)}
+.fl-el{background:linear-gradient(180deg,#17806E 0%,#0A4E43 100%);color:#FBF1DE}
+.fl::before{content:"";position:absolute;inset:16px;border-radius:999px 999px 20px 20px;border:2px solid rgba(255,246,230,.6);pointer-events:none;z-index:3}
+.fl::after{content:"";position:absolute;inset:0;opacity:.25;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='56' height='56' viewBox='0 0 56 56'><g fill='none' stroke='%23FFFFFF' stroke-width='1.2'><path d='M28 2 L54 28 L28 54 L2 28 Z'/><circle cx='28' cy='28' r='6'/></g></svg>");background-size:56px 56px;mask-image:linear-gradient(180deg,#000,transparent 55%);-webkit-mask-image:linear-gradient(180deg,#000,transparent 55%)}
+.fl:hover{transform:translateY(-8px);box-shadow:0 40px 60px -30px rgba(60,30,10,.5)}
+.fl .top{position:relative;z-index:2;text-align:center}
+.fl h3{font-size:clamp(32px,3.4vw,52px)}
+.fl .cnt{display:inline-block;margin-top:8px;font-size:14px;font-weight:800;padding:4px 14px;border-radius:999px;background:rgba(255,246,230,.6);color:var(--ink)}
+.fl-el .cnt{background:rgba(255,246,230,.18);color:#FBF1DE}
+.fl .from{margin-top:10px;text-align:center;font-weight:800;font-size:20px;position:relative;z-index:2}
+.fl .pic{position:relative;z-index:2;display:flex;align-items:flex-end;justify-content:center;padding-top:26px;padding-bottom:64px}
+.fl .pic img{height:370px;width:auto;max-width:86%;object-fit:contain;filter:drop-shadow(0 24px 22px rgba(40,20,5,.35));transition:transform .7s var(--ease)}
+.fl:hover .pic img{transform:translateY(-12px) scale(1.02)}
+.fl .go{position:absolute;left:50%;bottom:14px;transform:translateX(-50%);z-index:4;height:50px;padding:0 22px;border-radius:999px;display:flex;align-items:center;gap:8px;background:var(--cream);color:var(--ink);font-weight:800;font-size:15px;transition:transform .4s var(--ease);white-space:nowrap}
+.fl:hover .go{transform:translateX(-50%) scale(1.05)}
+.fl .go svg{width:18px;height:18px}
+
+/* catalog */
+.show{background:var(--sand);overflow:hidden}
+.show .ornbg{position:absolute;inset:0;opacity:.7;mask-image:linear-gradient(180deg,transparent,#000 12%,#000 88%,transparent);-webkit-mask-image:linear-gradient(180deg,transparent,#000 12%,#000 88%,transparent)}
+.show .wrap{position:relative}
+.filters{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:12px 16px;margin-bottom:18px}
+.tabs{display:flex;gap:6px;padding:6px;border:2px solid rgba(15,107,92,.3);border-radius:999px;background:var(--cream)}
+.tab{border:0;background:transparent;border-radius:999px;padding:11px 22px;font-weight:800;font-size:16px;cursor:pointer;color:var(--ink2);transition:background .3s,color .3s;min-height:46px}
+.tab[aria-pressed="true"]{background:var(--emer);color:#FFF6E0}
+.chips{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;min-height:44px;margin-bottom:14px}
+.chips button{border:2px solid rgba(196,81,47,.45);background:var(--cream);border-radius:999px;padding:8px 16px;font-weight:700;font-size:15px;cursor:pointer;color:var(--ink);min-height:44px}
+.chips button[aria-pressed="true"]{background:var(--terra);border-color:var(--terra);color:#FFF6E8}
+.sortsel{display:flex;align-items:center;gap:8px;font-weight:700;font-size:15px;color:var(--ink2)}
+.sortsel select{font:inherit;font-weight:700;color:var(--ink);background:var(--cream);border:2px solid rgba(15,107,92,.3);border-radius:999px;padding:10px 16px;min-height:46px;cursor:pointer}
+.found{text-align:center;color:var(--ink2);font-size:15px;font-weight:600;margin-bottom:26px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(26px,2.6vw,44px) clamp(18px,2.2vw,34px)}
+.p{position:relative;display:flex;flex-direction:column;background:var(--cream);border-radius:999px 999px 26px 26px;border:2px solid rgba(46,33,24,.08);box-shadow:0 18px 40px -30px rgba(60,30,10,.5);overflow:hidden;transition:transform .45s var(--ease),box-shadow .45s var(--ease)}
+.p:hover{transform:translateY(-6px);box-shadow:0 30px 50px -28px rgba(60,30,10,.55)}
+.p .ph{position:relative;display:flex;align-items:flex-end;justify-content:center;padding:84px 22px 22px;height:420px;cursor:pointer;border:0;width:100%;overflow:hidden}
+.p.c0 .ph{background:linear-gradient(180deg,#D9663F,#C4512F)}
+.p.c1 .ph{background:linear-gradient(180deg,#17806E,#0F6B5C)}
+.p.c2 .ph{background:linear-gradient(180deg,#F3C969,#E9A21B)}
+.p .ph::before{content:"";position:absolute;inset:14px;border-radius:999px 999px 16px 16px;border:2px solid rgba(255,246,230,.6);pointer-events:none;z-index:2}
+.p .ph::after{content:"";position:absolute;inset:0;opacity:.22;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='48' height='48' viewBox='0 0 48 48'><g fill='none' stroke='%23FFFFFF' stroke-width='1.2'><path d='M24 2 L46 24 L24 46 L2 24 Z'/><circle cx='24' cy='24' r='5'/></g></svg>");background-size:48px 48px;mask-image:linear-gradient(180deg,#000,transparent 55%);-webkit-mask-image:linear-gradient(180deg,#000,transparent 55%)}
+.p .ph img{position:relative;z-index:1;height:100%;width:auto;max-width:86%;object-fit:contain;object-position:bottom;filter:drop-shadow(0 20px 18px rgba(40,20,5,.35));transition:transform .7s var(--ease)}
+.p:hover .ph img{transform:scale(1.04)}
+.p .hit{position:absolute;top:34px;left:50%;transform:translateX(-50%);z-index:3;font-size:13px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--ink);background:var(--saf2);padding:5px 14px;border-radius:999px;border:2px solid var(--cream)}
+.p .fuel-tag{position:absolute;bottom:20px;left:24px;z-index:3;font-size:13px;font-weight:800;color:var(--ink);background:rgba(255,246,230,.92);padding:4px 12px;border-radius:999px}
+.p .body{display:flex;flex-direction:column;gap:10px;padding:18px 20px 20px;flex:1}
+.p .row1{display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+.p .m{font-family:var(--disp);font-weight:700;font-size:32px;color:var(--emer2);line-height:1}
+.p .order-tag{font-size:12.5px;font-weight:800;color:var(--terra2);background:#F8E2CF;border-radius:999px;padding:3px 10px;white-space:nowrap}
+.p .s{font-size:15px;color:var(--ink2);font-weight:600}
+.p .specs{display:flex;flex-wrap:wrap;gap:6px;margin:2px 0 0;padding:0;list-style:none}
+.p .specs li{font-size:13.5px;font-weight:700;color:var(--ink);background:var(--sand);border-radius:10px;padding:4px 10px}
+.p .price{margin-top:4px;display:flex;flex-direction:column;gap:2px;padding:12px 16px;border-radius:16px;background:#FFF8EA;border:2px solid rgba(196,81,47,.28)}
+.p .price b{font-family:var(--sans);font-weight:800;font-size:34px;line-height:1.05;color:var(--terra2);letter-spacing:-.01em;white-space:nowrap}
+.p .price small{font-size:13px;color:var(--ink2);font-weight:600}
+.p .acts{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:auto;padding-top:6px}
+.p .acts .btn{min-height:50px;padding:0 10px;font-size:15.5px;border-radius:14px}
+.p .acts .more{grid-column:1/3;min-height:46px;font-size:15px}
+.show-note{margin-top:40px;color:var(--ink2);font-size:15px;text-align:center;display:grid;gap:6px}
+.show-note b{color:var(--ink)}
+
+/* work */
+.work{position:relative;overflow:hidden;background:linear-gradient(180deg,var(--emer) 0%,var(--emer2) 100%);color:#FBF1DE}
+.work .ornbg{position:absolute;inset:0;opacity:.5;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='72' height='72' viewBox='0 0 72 72'><g fill='none' stroke='%23F6C453' stroke-opacity='.35' stroke-width='1.4'><path d='M36 4 L68 36 L36 68 L4 36 Z'/><path d='M36 18 L54 36 L36 54 L18 36 Z'/><circle cx='36' cy='36' r='4'/></g></svg>");background-size:72px 72px}
+.work .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(32px,6vw,110px);align-items:center}
+.work h2{font-size:clamp(42px,5.6vw,88px)}
+.work h2 .acc{color:var(--saf2)}
+.work .lead{margin-top:22px;color:#E4D8C2;max-width:520px;font-size:18px}
+.wl{margin:36px 0 0;display:grid;max-width:560px}
+.wl div{display:grid;grid-template-columns:210px 1fr;gap:20px;padding:18px 0;border-top:1px solid rgba(246,196,83,.3)}
+.wl div:last-child{border-bottom:1px solid rgba(246,196,83,.3)}
+.wl b{font-family:var(--disp);font-size:22px;color:var(--saf2)}
+.wl span{color:#E4D8C2}
+.work .cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:32px}
+.why{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.why div{position:relative;padding:30px 22px 24px;border-radius:80px 80px 22px 22px;background:rgba(255,246,224,.08);border:2px solid rgba(246,196,83,.35);text-align:center}
+.why b{display:block;font-family:var(--disp);font-size:26px;color:var(--saf2);line-height:1.1}
+.why span{display:block;margin-top:8px;color:#E4D8C2;font-size:15px}
+
+/* order */
+.order{background:var(--cream)}
+.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(14px,1.8vw,28px)}
+.steps li{position:relative;text-align:center;padding:54px 22px 32px;border-radius:999px 999px 24px 24px;background:var(--sand);border:2px solid rgba(196,81,47,.25);transition:transform .4s var(--ease),border-color .3s}
+.steps li:hover{transform:translateY(-6px);border-color:var(--terra)}
+.steps li:nth-child(even){background:#F3E2BF}
+.steps .n{position:absolute;top:22px;left:50%;display:grid;place-items:center;width:52px;height:52px;background:var(--terra);color:#FFF6E8;font-family:var(--disp);font-weight:700;font-size:24px;transform:translateX(-50%) rotate(45deg);border-radius:12px}
+.steps .n span{transform:rotate(-45deg)}
+.steps b{display:block;font-family:var(--disp);font-weight:700;font-size:25px;margin-top:44px;color:var(--emer2)}
+.steps p{margin-top:8px;color:var(--ink2);font-size:15.5px}
+.terms{margin-top:44px;display:flex;flex-wrap:wrap;justify-content:center;gap:10px 14px;color:var(--ink);font-size:15px;font-weight:700}
+.terms span{display:inline-flex;align-items:center;gap:10px;padding:8px 16px;border-radius:999px;border:1.5px dashed rgba(15,107,92,.5)}
+.terms span::before{content:"";width:8px;height:8px;background:var(--saf);transform:rotate(45deg);border:1px solid var(--terra)}
+
+/* request list */
+.req{background:var(--sand)}
+.req-box{max-width:980px;margin:0 auto;background:var(--cream);border:2px solid rgba(15,107,92,.25);border-radius:36px;padding:clamp(22px,3vw,40px);box-shadow:0 30px 60px -40px rgba(60,30,10,.5)}
+.req-list{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.req-list li{display:grid;grid-template-columns:64px 1fr auto auto;align-items:center;gap:14px;padding:10px 12px;background:var(--sand);border-radius:18px}
+.req-list .th{width:64px;height:64px;border-radius:32px 32px 10px 10px;background:linear-gradient(180deg,#D9663F,#C4512F);display:flex;align-items:flex-end;justify-content:center;overflow:hidden}
+.req-list .th img{height:92%;width:auto;max-width:90%;object-fit:contain}
+.req-list .nm b{font-family:var(--disp);font-size:24px;color:var(--emer2)}
+.req-list .nm span{display:block;font-size:14px;color:var(--ink2);font-weight:600}
+.req-list .pr{font-weight:800;font-size:20px;color:var(--terra2);white-space:nowrap}
+.qty{display:flex;align-items:center;gap:6px}
+.qty button{width:40px;height:40px;border-radius:12px;border:2px solid rgba(15,107,92,.35);background:var(--cream);font-weight:800;font-size:20px;cursor:pointer}
+.qty b{min-width:24px;text-align:center}
+.qty .rm{border-color:rgba(196,81,47,.4);color:var(--terra2);font-size:18px}
+.req-empty{text-align:center;color:var(--ink2);padding:14px 0}
+.req-foot{margin-top:20px;display:grid;gap:14px}
+.req-total{display:flex;justify-content:space-between;align-items:baseline;gap:12px;font-weight:700;flex-wrap:wrap}
+.req-total b{font-size:28px;color:var(--terra2);font-weight:800}
+.req-actions{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.req-actions .btn{min-height:60px}
+.req .hint{text-align:center}
+
+/* contacts */
+.contact{position:relative;overflow:hidden;background:linear-gradient(160deg,#C4512F 0%,#A63E22 60%,#8E331B 100%);color:#FFF3E2}
+.contact .ornbg{position:absolute;inset:0;opacity:.45;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='72' height='72' viewBox='0 0 72 72'><g fill='none' stroke='%23FFE7B8' stroke-opacity='.4' stroke-width='1.4'><path d='M36 4 L68 36 L36 68 L4 36 Z'/><path d='M36 18 L54 36 L36 54 L18 36 Z'/><circle cx='36' cy='36' r='4'/></g></svg>");background-size:72px 72px;mask-image:linear-gradient(90deg,transparent 30%,#000);-webkit-mask-image:linear-gradient(90deg,transparent 30%,#000)}
+.contact .wrap{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.contact h2{font-size:clamp(42px,5.4vw,84px)}
+.contact h2 .acc{color:var(--saf2)}
+.contact p{margin-top:20px;color:#FBE3CF;max-width:480px;font-size:18px}
+.cl{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.cl a{display:flex;flex-direction:column;justify-content:space-between;gap:16px;min-height:150px;padding:30px 22px 20px;border-radius:64px 64px 22px 22px;background:var(--cream);color:var(--ink);text-decoration:none;transition:transform .4s var(--ease)}
+.cl a.tg{background:var(--tg);color:#fff}
+.cl a.wa{background:var(--wa);color:#fff}
+.cl a.tg small,.cl a.wa small{color:rgba(255,255,255,.88)}
+.cl a.tg b,.cl a.wa b{color:#fff}
+.cl a:hover{transform:translateY(-6px)}
+.cl small{display:block;color:var(--ink2);font-size:14px;font-weight:700}
+.cl b{font-family:var(--disp);font-weight:700;font-size:28px;color:var(--emer2)}
+.cl .ic{align-self:flex-end}
+.cl .ic svg{width:28px;height:28px}
+footer{background:#3A261A;color:#D8C4AE;font-size:14px;padding:26px 0 30px}
+footer .wrap{display:flex;justify-content:space-between;gap:12px 24px;flex-wrap:wrap}
+footer a{color:#EBD9C4}
+.mbar{display:none}
+
+/* modal */
+.modal{position:fixed;inset:0;z-index:80;display:flex;align-items:center;justify-content:center;padding:20px}
+.modal[hidden]{display:none}
+.modal .back{position:absolute;inset:0;background:rgba(42,26,18,.62);backdrop-filter:blur(4px)}
+.mbox{position:relative;background:var(--cream);border-radius:28px;max-width:1040px;width:100%;max-height:calc(100svh - 40px);overflow:auto;box-shadow:0 40px 80px -30px rgba(0,0,0,.6)}
+.mx{position:absolute;top:14px;right:14px;z-index:5;width:48px;height:48px;border-radius:50%;border:0;background:var(--sand);color:var(--ink);font-size:28px;line-height:1;cursor:pointer;display:grid;place-items:center}
+.mgrid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr)}
+.mph{position:relative;display:flex;align-items:flex-end;justify-content:center;padding:70px 26px 26px;min-height:520px;background:linear-gradient(180deg,#17806E,#0F6B5C)}
+.mph.gas{background:linear-gradient(180deg,#D9663F,#C4512F)}
+.mph::before{content:"";position:absolute;inset:14px;border-radius:999px 999px 16px 16px;border:2px solid rgba(255,246,230,.6);pointer-events:none}
+.mph img{position:relative;max-height:460px;width:auto;max-width:88%;object-fit:contain;filter:drop-shadow(0 20px 18px rgba(40,20,5,.35))}
+.minfo{padding:36px 36px 32px;display:flex;flex-direction:column;gap:14px}
+.minfo .tags{display:flex;gap:8px;flex-wrap:wrap}
+.minfo h3{font-size:46px;color:var(--emer2)}
+.minfo .nm{color:var(--ink2);font-weight:600}
+.mprice{display:flex;flex-direction:column;padding:14px 18px;border-radius:16px;background:#FFF8EA;border:2px solid rgba(196,81,47,.28)}
+.mprice b{font-weight:800;font-size:40px;line-height:1.05;color:var(--terra2)}
+.mprice small{font-size:13.5px;color:var(--ink2);font-weight:600}
+.stable{width:100%;border-collapse:collapse;font-size:15.5px}
+.stable th,.stable td{text-align:left;padding:9px 0;border-bottom:1px solid rgba(46,33,24,.12);vertical-align:top}
+.stable th{font-weight:600;color:var(--ink2);padding-right:16px;width:48%}
+.stable td{font-weight:700}
+.macts{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px}
+.macts .btn{min-width:0;padding:0 14px}
+.mbox{scrollbar-gutter:stable}
+.macts .btn{min-height:58px}
+.macts .add{grid-column:1/3}
+.mnote{font-size:14px;color:var(--ink2);font-weight:600}
+body.lock{overflow:hidden}
+
+@media (max-width:1180px){
+  .nav{display:none}
+  .hcontact{margin-left:auto}
+}
+@media (max-width:1100px){
+  .hero .wrap{grid-template-columns:1fr auto;gap:30px}
+  .hero-left{text-align:left;justify-self:start;grid-column:1;grid-row:1}
+  .hero-sub{justify-content:flex-start}
+  .hero-right{grid-column:1;grid-row:2;justify-self:start}
+  .arch{grid-column:2;grid-row:1/3;width:min(38vw,420px)}
+  .steps{grid-template-columns:repeat(2,1fr);row-gap:24px}
+  .grid{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:860px){
+  header .wrap{height:64px;gap:10px}
+  .logo{font-size:24px}
+  .logo i{width:30px;height:30px}
+  .hphone{display:none}
+  .hcontact .btn{min-height:44px;padding:0 12px;font-size:14.5px;border-radius:12px}
+  .hcontact .btn svg{width:20px;height:20px}
+  .hero .wrap{display:flex;flex-direction:column;align-items:stretch;padding-top:24px;padding-bottom:30px;min-height:0;gap:0}
+  .hero-left{text-align:center;max-width:none}
+  .hero-sub{justify-content:center;margin-top:16px}
+  h1{font-size:clamp(48px,13.5vw,76px)}
+  .arch{order:2;width:min(74vw,340px);margin:58px auto 0;align-self:center}
+  .hero-right{order:3;max-width:none;text-align:center;margin-top:24px}
+  .hero-cta{max-width:440px;margin-left:auto;margin-right:auto}
+  .hero-call{justify-content:center}
+  .facts{justify-items:start;max-width:360px;margin:22px auto 0;text-align:left}
+  .fuel-grid{grid-template-columns:1fr;max-width:460px}
+  .fl{min-height:520px}
+  .fl .pic img{height:320px}
+  .work .wrap{grid-template-columns:1fr}
+  .wl div{grid-template-columns:1fr;gap:4px}
+  .contact .wrap{grid-template-columns:1fr}
+  footer{padding-bottom:104px}
+  .mbar{display:grid;grid-template-columns:1.15fr 1.15fr .8fr;gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:50;padding:10px 10px calc(10px + env(safe-area-inset-bottom));background:rgba(246,234,211,.95);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-top:2px solid rgba(15,107,92,.25)}
+  .mbar a{display:flex;align-items:center;justify-content:center;gap:7px;min-height:54px;border-radius:14px;text-decoration:none;font-weight:800;font-size:15.5px}
+  .mbar svg{width:22px;height:22px}
+  .mbar .t{background:var(--tg);color:#fff}
+  .mbar .w{background:var(--wa);color:#fff}
+  .mbar .c{border:2px solid rgba(46,33,24,.35);color:var(--ink);background:var(--cream)}
+  .modal{padding:0;align-items:flex-end}
+  .mbox{border-radius:26px 26px 0 0;max-height:94svh}
+  .mgrid{grid-template-columns:1fr}
+  .mph{min-height:0;height:330px;padding:56px 20px 18px}
+  .mph img{max-height:260px}
+  .minfo{padding:22px 18px 28px}
+  .minfo h3{font-size:38px}
+  .mprice b{font-size:34px}
+  .req-list li{grid-template-columns:56px 1fr auto;gap:10px}
+  .req-list .pr{grid-column:2;font-size:18px}
+  .req-list .qty{grid-column:3;grid-row:1/3}
+}
+@media (max-width:600px){
+  .grid{grid-template-columns:1fr;gap:22px;max-width:440px;margin:0 auto}
+  .p .ph{height:360px}
+  .p .price b{font-size:36px}
+  .tabs{width:100%;justify-content:space-between}
+  .tab{flex:1;padding:10px 8px;font-size:15px}
+  .steps{grid-template-columns:1fr}
+  .arch .badge{width:96px;height:96px;right:-5%}
+  .arch .badge b{font-size:17px}
+  .arch .badge small{font-size:11.5px}
+  .cl b{font-size:24px}
+  .why{gap:10px}
+  .why b{font-size:21px}
+  .req-actions{grid-template-columns:1fr}
+  .hero-cta .btn{font-size:16.5px;padding:0 12px}
+}
+@media (max-width:380px){
+  .hcontact .btn span{display:none}
+  .hcontact .btn{padding:0 12px}
+  .p .acts .btn{font-size:14.5px}
+}
+.mph,.minfo{min-width:0}
+.mprice small,.minfo .nm,.mnote{overflow-wrap:anywhere}
+@media (min-width:861px){
+  .mph{min-height:0}
+  .mph img{max-height:min(460px,calc(100svh - 170px))}
+  .minfo{padding:30px 34px 28px;gap:12px}
+  .stable th,.stable td{padding:7px 0}
+}
+@media (max-width:860px){
+  .macts{grid-template-columns:1fr}
+  .macts .add{grid-column:auto}
+}
+@media (max-width:480px){
+  .hcontact .btn span{display:none}
+  .hcontact .btn{padding:0 13px;min-width:48px}
+  .hcontact{gap:8px}
+  header .wrap{gap:8px}
+}
+</style>
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="ГрильПро">
-<meta property="og:title" content="Грили для шаурмы и донера — газ и электро | ГрильПро">
-<meta property="og:description" content="Газовые и электрические грили для шаурмы и донера. Цена на складе в Санкт-Петербурге, счёт по запросу, доставка по России.">
+<meta property="og:title" content="ГрильПро — вертикальные грили для шаурмы и донера">
+<meta property="og:description" content="Газовые и электрические вертикальные грили для шаурмы и донера. Под заказ, гарантия 1 год, цена на складе в Санкт-Петербурге.">
 <meta property="og:url" content="https://grillspb.ru/">
-<meta property="og:image" content="https://grillspb.ru/images/site/hero.jpg?v=202612100341">
+<meta property="og:image" content="https://grillspb.ru/media/og-image.jpg">
 <meta property="og:locale" content="ru_RU">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="https://grillspb.ru/">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
-<meta name="theme-color" content="#fbf7f1">
-<link rel="stylesheet" href="styles.css?v=202612100341">
 <!-- Yandex.Metrika counter -->
 <script type="text/javascript">
 (function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
@@ -30,265 +413,414 @@ ym(114317415, "init", {clickmap:true, trackLinks:true, accurateTrackBounce:true,
 <!-- /Yandex.Metrika counter -->
 </head>
 <body>
-<header class="topbar">
-  <a href="#top" class="logo"><span class="logo-mark">🔥</span> <span data-brand>ГрильПро</span></a>
-  <nav class="nav">
-    <a href="#catalog">Каталог</a><a href="#picker">Подбор</a><a href="#delivery">Доставка</a><a href="#faq">Вопросы</a>
-  </nav>
-  <a class="hdr-phone" data-phone-link href="#">📞 <span data-phone></span></a>
-  <select id="langSel" class="lang-sel" aria-label="Language / Язык" translate="no"></select>
-  <button class="cart-btn" id="cartBtn" type="button" aria-label="Корзина">🛒 <span class="cart-label">Заявка</span> <b id="cartCount">0</b></button>
+<div class="bar" id="demoBar" role="note"><div class="wrap"><span>Цены текущие — обновляются под новую закупку из Китая. Все грили под заказ.</span><button type="button" id="demoClose" aria-label="Скрыть плашку">×</button></div></div>
+
+<header>
+  <div class="wrap">
+    <a class="logo" href="#top"><i aria-hidden="true"></i>ГрильПро</a>
+    <nav class="nav" aria-label="Разделы"><a href="#catalog">Каталог</a><a href="#why">Почему мы</a><a href="#order">Как заказать</a><a href="#request">Заявка</a><a href="#contacts">Контакты</a></nav>
+    <div class="hcontact">
+      <a class="hphone" href="tel:+79643426967" data-goal="phone_click"><small>Телефон</small><b class="num">8 (964) 342-69-67</b></a>
+      <a class="btn btn-sm btn-tg" aria-label="Написать в Telegram" data-tg="Здравствуйте! Хочу узнать про гриль для шаурмы." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M21.9 4.3 18.7 19.4c-.2 1.1-.9 1.3-1.8.8l-4.9-3.6-2.4 2.3c-.3.3-.5.5-1 .5l.3-5 9.1-8.2c.4-.4-.1-.6-.6-.2L6.2 13 1.4 11.5c-1-.3-1.1-1 .2-1.5L20.5 2.8c.9-.3 1.6.2 1.4 1.5z"/></svg><span>Telegram</span></a>
+      <a class="btn btn-sm btn-wa" aria-label="Написать в WhatsApp" data-wa="Здравствуйте! Хочу узнать про гриль для шаурмы." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-2.9-.4-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.4-3c-.3-.4 0-.5.2-.7l.4-.5c.1-.2.2-.3.3-.5s0-.4 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1.1 2.7c.1.2 1.9 2.9 4.6 4 .6.3 1.1.4 1.5.6.6.2 1.2.2 1.7.1.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.2-.2-.5-.3z"/></svg><span>WhatsApp</span></a>
+    </div>
+  </div>
 </header>
 
 <main id="top">
-  <section class="hero">
-    <div class="hero-text">
-      <h1>Грили для шаурмы и донера</h1>
-      <p class="lead">Газовые и электрические. Для шаурмячной, кафе и точки у дороги.<br>Поможем выбрать, выставим счёт, отправим по России.</p>
-      <div class="cta-row">
-        <a class="btn big wa" data-wa="Здравствуйте! Хочу купить гриль для шаурмы." target="_blank" rel="noopener">💬 WhatsApp</a>
-        <a class="btn big tg" data-tg target="_blank" rel="noopener">✈️ Telegram</a>
-        <a class="btn big call" data-phone-link>📞 Позвонить</a>
+  <section class="hero" id="hero">
+    <div class="orn ornbg" aria-hidden="true"></div>
+    <div class="wrap">
+      <div class="hero-left">
+        <h1><span class="ln">Грили</span><span class="ln acc">для шаурмы</span><span class="ln small">и донера</span></h1>
+        <div class="hero-sub"><span class="chip">Газовые · 2–6 горелок</span><span class="chip">Электрические</span><span class="chip">19 моделей</span></div>
       </div>
-      <div class="hero-links"><a class="btn ghost" href="#catalog">Смотреть каталог ↓</a><a class="btn ghost" href="#picker">Подобрать гриль</a></div>
-    </div>
-    <picture class="hero-media" aria-hidden="true"><source srcset="images/site/hero.webp?v=202612100341" type="image/webp"><img src="images/site/hero.jpg?v=202612100341" alt="" width="1600" height="900" fetchpriority="high"></picture>
-  </section>
-  <div class="hero-pts">
-    <ul class="hero-points">
-      <li><b>🔥 Газ</b> 2–6 горелок</li>
-      <li><b>⚡ Электро</b> 8–10,8 кВт</li>
-      <li><b>🧾 Счёт</b> по запросу</li>
-      <li><b>🚚 Доставка</b> по всей России</li>
-    </ul>
-  </div>
-
-  <section class="section" id="hits">
-    <h2>Хиты</h2>
-    <div class="grid" id="hitsGrid"></div>
-  </section>
-
-  <section class="section" id="catalog">
-    <h2>Каталог</h2>
-    <div class="cat-banners">
-      <button type="button" class="cat-banner" data-cat="gas"><img src="images/site/banner_gas.webp?v=202612100341" alt="" loading="lazy" width="960" height="540"><span><b>🔥 Газ</b> 2–6 горелок</span></button>
-      <button type="button" class="cat-banner" data-cat="electric"><img src="images/site/banner_el.webp?v=202612100341" alt="" loading="lazy" width="960" height="540"><span><b>⚡ Электро</b> 8–10,8 кВт</span></button>
-    </div>
-    <div class="filters" id="filters">
-      <div class="f-group" role="group" aria-label="Тип"><span class="f-label">Тип</span>
-        <button type="button" class="chip on" data-f="fuel" data-v="">Все</button>
-        <button type="button" class="chip" data-f="fuel" data-v="gas">🔥 Газ</button>
-        <button type="button" class="chip" data-f="fuel" data-v="electric">⚡ Электро</button>
+      <div class="arch">
+        <div class="sun" aria-hidden="true"></div>
+        <div class="fill" aria-hidden="true"></div>
+        <video id="vid" muted loop playsinline autoplay preload="metadata" poster="media/grill-work-poster.jpg" aria-label="Вертикальный гриль в работе"><source src="media/grill-work.mp4" type="video/mp4"></video>
+        <div class="frame" aria-hidden="true"></div>
+        <span class="vlabel">Гриль в работе</span>
+        <button class="vbtn" id="vbtn" type="button" aria-label="Поставить видео на паузу"></button>
+        <div class="badge"><div><b>Гарантия<br>1 год</b><small>на все модели</small></div></div>
       </div>
-      <div class="f-group" role="group" aria-label="Горелки / секции"><span class="f-label">Горелки / секции</span>
-        <button type="button" class="chip on" data-f="sec" data-v="">Любые</button>
-        <button type="button" class="chip" data-f="sec" data-v="2">2</button>
-        <button type="button" class="chip" data-f="sec" data-v="3">3</button>
-        <button type="button" class="chip" data-f="sec" data-v="4">4</button>
-        <button type="button" class="chip" data-f="sec" data-v="5">5–6</button>
-      </div>
-      <div class="f-group" role="group" aria-label="Мощность"><span class="f-label">Мощность</span>
-        <button type="button" class="chip on" data-f="kw" data-v="">Любая</button>
-        <button type="button" class="chip" data-f="kw" data-v="0-10">до 10 кВт</button>
-        <button type="button" class="chip" data-f="kw" data-v="10-15">10–15 кВт</button>
-        <button type="button" class="chip" data-f="kw" data-v="15-20">15–20 кВт</button>
-        <button type="button" class="chip" data-f="kw" data-v="20-99">20+ кВт</button>
-      </div>
-      <div class="f-group"><span class="f-label">Сортировка</span>
-        <select id="sortSel" aria-label="Сортировка">
-          <option value="hit">Сначала хиты</option><option value="priceAsc">Цена ↑</option><option value="priceDesc">Цена ↓</option><option value="kw">Мощность ↓</option>
-        </select>
-      </div>
-    </div>
-    <p class="muted" id="foundInfo"></p>
-    <div class="grid" id="catalogGrid"></div>
-  </section>
-
-  <section class="section picker" id="picker">
-    <h2>Подобрать гриль</h2>
-    <p>Ответьте на 3 вопроса — покажем подходящие модели. Это ориентир, точно подскажем в мессенджере.</p>
-    <form id="pickerForm" class="card-form">
-      <fieldset><legend>1. Сколько шаурмы в день вы продаёте (или планируете)?</legend>
-        <div class="opts" id="pickPerDay"></div>
-      </fieldset>
-      <fieldset><legend>2. Есть газ (магистраль или баллон)?</legend>
-        <div class="opts">
-          <label class="opt"><input type="radio" name="gas" value="yes" required> Да, есть газ</label>
-          <label class="opt"><input type="radio" name="gas" value="no"> Нет газа</label>
-          <label class="opt"><input type="radio" name="gas" value="unknown"> Не знаю</label>
+      <div class="hero-right">
+        <p class="hero-lead">Газовые и электрические вертикальные грили для шаурмичной, кафе и точки у дороги. Поможем выбрать, выставим счёт, отправим по России.</p>
+        <div class="hero-cta">
+          <a class="btn btn-tg" data-tg="Здравствуйте! Хочу подобрать гриль для шаурмы." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M21.9 4.3 18.7 19.4c-.2 1.1-.9 1.3-1.8.8l-4.9-3.6-2.4 2.3c-.3.3-.5.5-1 .5l.3-5 9.1-8.2c.4-.4-.1-.6-.6-.2L6.2 13 1.4 11.5c-1-.3-1.1-1 .2-1.5L20.5 2.8c.9-.3 1.6.2 1.4 1.5z"/></svg>Telegram</a>
+          <a class="btn btn-wa" data-wa="Здравствуйте! Хочу подобрать гриль для шаурмы." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-2.9-.4-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.4-3c-.3-.4 0-.5.2-.7l.4-.5c.1-.2.2-.3.3-.5s0-.4 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1.1 2.7c.1.2 1.9 2.9 4.6 4 .6.3 1.1.4 1.5.6.6.2 1.2.2 1.7.1.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.2-.2-.5-.3z"/></svg>WhatsApp</a>
+          <a class="btn btn-terra wide" href="#catalog">Смотреть каталог — 19 моделей</a>
         </div>
-      </fieldset>
-      <fieldset><legend>3. Есть электросеть 380 В (три фазы)?</legend>
-        <div class="opts">
-          <label class="opt"><input type="radio" name="v380" value="yes" required> Да, 380 В</label>
-          <label class="opt"><input type="radio" name="v380" value="no"> Нет, только 220 В</label>
-          <label class="opt"><input type="radio" name="v380" value="unknown"> Не знаю</label>
+        <p class="hint">Пишите или звоните в <b>Telegram</b> и <b>WhatsApp</b> — так отвечаем быстрее всего.</p>
+        <div class="hero-call"><span style="color:var(--ink2);font-weight:600">или по телефону:</span><a class="tel num" href="tel:+79643426967" data-goal="phone_click">8 (964) 342-69-67</a></div>
+        <div class="facts">
+          <div><i></i><span><b>Под заказ</b> · срок сообщим при заказе</span></div>
+          <div><i></i><span><b>Гарантия 1 год</b> на все модели</span></div>
+          <div><i></i><span><b>Склад в СПб</b> · доставка по России</span></div>
         </div>
-      </fieldset>
-      <button class="btn big primary" type="submit">Показать модели</button>
-    </form>
-    <div id="pickerResult" class="picker-result" hidden></div>
-  </section>
-
-  <section class="section compare" id="compare">
-    <h2>Газ или электро?</h2>
-    <p class="muted">Сравните расходы на энергию и срок окупаемости разницы в цене. Значения по умолчанию — для Санкт-Петербурга, их можно менять.</p>
-    <div class="calc">
-      <form class="calc-in" id="calcForm" onsubmit="return false">
-        <label class="c-wide"><span>Пара моделей</span><select id="cPair"></select></label>
-        <label><span>Часов работы в день</span><input id="cHours" type="number" min="1" max="24" step="1" value="12" inputmode="decimal"></label>
-        <label><span>Средняя загрузка, %</span><input id="cLoad" type="number" min="10" max="100" step="5" value="55" inputmode="decimal"></label>
-        <label><span>Электричество, ₽/кВт·ч</span><input id="cTariff" type="number" min="1" step="0.1" value="13.35" inputmode="decimal"></label>
-        <label><span>Пропан-бутан, ₽/кг</span><input id="cLpg" type="number" min="10" step="1" value="78" inputmode="decimal"></label>
-      </form>
-      <div class="calc-out">
-        <div class="c-card gas"><span class="c-t">🔥 Газ</span><b class="c-m" id="oGasM"></b><span class="c-s">₽ в месяц</span><span class="c-h" id="oGasModel"></span></div>
-        <div class="c-card el"><span class="c-t">⚡ Электро</span><b class="c-m" id="oElM"></b><span class="c-s">₽ в месяц</span><span class="c-h" id="oElModel"></span></div>
-      </div>
-      <div class="c-verdict" id="cVerdict" aria-live="polite">
-        <p id="vGas" hidden><span>Газ дешевле по энергии на</span> <b id="vSave"></b> <span>₽ в месяц.</span> <span id="vPayWrap"><span>Разница в цене окупится примерно за</span> <b id="vPay"></b> <span>мес.</span></span></p>
-        <p id="vEl" hidden><span>При этих данных электро не дороже по энергии — разница в цене газа и электро не окупается.</span></p>
-        <p class="muted small"><span>Мощность газовых моделей — тепловая (расход газа), электро — потребляемая; сравнение по паспортным кВт, реальную производительность мы не измеряли.</span></p>
       </div>
     </div>
-    <div class="pc">
-      <div class="pc-col"><h3>🔥 Газ</h3><ul>
-        <li>Дешевле в эксплуатации при текущих ценах на газ и электричество</li>
-        <li>Не нужна электрическая мощность 380 В</li>
-        <li>Можно работать там, где нет мощной электросети</li>
-        <li class="con">Нужны баллоны: хранение, заправка или обмен</li>
-        <li class="con">Нужна вентиляция; в ТЦ, подвалах и цоколях газ часто нельзя</li></ul></div>
-      <div class="pc-col"><h3>⚡ Электро</h3><ul>
-        <li>Нет баллонов и открытого пламени</li>
-        <li>Подходит там, где газ запрещён: фудкорты и ТЦ</li>
-        <li>Проще в обслуживании, чище</li>
-        <li class="con">Дороже в покупке и по энергии</li>
-        <li class="con">Нужна мощность 380 В; подключение дополнительной мощности для бизнеса может быть дорогим</li></ul></div>
-    </div>
-    <p class="muted small"><span>Требования к объекту и газу уточняйте у газовой службы и проектировщика.</span> <span>Источники:</span>
-      <a href="https://ess-energy.ru/tarify/sankt-peterburg" target="_blank" rel="noopener">тариф СПб</a> ·
-      <a href="https://mitex.ru/news/cena-gaz-agzs-240826.php" target="_blank" rel="noopener">цена газа</a> ·
-      <a href="https://www.consultant.ru/document/cons_doc_LAW_93648/f6918af5a222ad5f080221933dc3c6ee45e4159f/" target="_blank" rel="noopener">теплота сгорания</a> ·
-      <a href="https://pesc.ru/b2c/services/emr/" target="_blank" rel="noopener">техприсоединение</a></p>
   </section>
 
-  <section class="section steps">
-    <h2>Как купить</h2>
-    <ol class="steps-list">
-      <li><b>Выберите гриль</b> в каталоге или напишите нам — подберём.</li>
-      <li><b>Оставьте заявку</b> — счёт на оплату выставим по запросу в Telegram.</li>
-      <li><b>Оплатите по счёту</b> и пришлите чек в WhatsApp или Telegram.</li>
-      <li><b>Получите гриль</b> — отправим транспортной компанией или заберёте сами.</li>
-    </ol>
-  </section>
-
-  <section class="section info-cards">
-    <div class="info" id="delivery">
-      <img class="info-img" src="images/site/delivery.webp?v=202612100341" alt="" loading="lazy" width="960" height="540">
-      <h2>🚚 Доставка по России</h2>
-      <p>Цена указана на нашем складе в Санкт-Петербурге. Самовывоз со склада — бесплатно (после поступления товара).</p>
-      <p>Доставка по России — транспортной компанией за счёт покупателя, до терминала или до двери. Поможем рассчитать стоимость.</p>
-      <a class="btn wa" data-wa="Здравствуйте! Посчитайте доставку гриля в город: " target="_blank" rel="noopener">💬 Посчитать доставку</a>
-    </div>
-    <div class="info" id="warranty">
-      <h2>🛡 Гарантия</h2>
-      <p>На все модели — гарантия 1 год.</p>
-    </div>
-    <div class="info" id="payment">
-      <h2>🧾 Оплата</h2>
-      <p id="paymentInfo">Безналичная оплата по счёту (для ИП и ООО). Счёт выставляем по запросу в Telegram.</p>
-      <p>Все грили поставляются под заказ — срок поставки сообщим при оформлении.</p>
+  <section class="sec fuel" id="fuel">
+    <div class="wrap">
+      <div class="sh rv"><div class="ornline" aria-hidden="true"><i></i></div><h2>Газ или электро</h2><p>Выберите тип нагрева — покажем только подходящие модели.</p></div>
+      <div class="fuel-grid">
+        <button class="fl fl-gas rv" type="button" data-go="gas">
+          <div class="top"><h3>Газовые грили</h3><span class="cnt" id="gasCnt">12 моделей</span><div class="from num" id="gasFrom"></div></div>
+          <div class="pic"><img data-img="zh91" alt="Газовый вертикальный гриль ZH91" loading="lazy"></div>
+          <span class="go">Показать газовые <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        </button>
+        <button class="fl fl-el rv" type="button" data-go="electric">
+          <div class="top"><h3>Электрические грили</h3><span class="cnt" id="elCnt">7 моделей</span><div class="from num" id="elFrom"></div></div>
+          <div class="pic"><img data-img="zh891" alt="Электрический вертикальный гриль ZH891" loading="lazy"></div>
+          <span class="go">Показать электрические <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        </button>
+      </div>
     </div>
   </section>
 
-  <section class="section" id="faq">
-    <h2>Частые вопросы</h2>
-    <div class="faq" id="faqList"></div>
+  <section class="sec show" id="catalog">
+    <div class="orn ornbg" aria-hidden="true"></div>
+    <div class="wrap">
+      <div class="sh rv"><div class="ornline" aria-hidden="true"><i></i></div><h2>Каталог грилей</h2><p>Нажмите на фото или «Подробнее», чтобы увидеть все характеристики модели.</p></div>
+      <div class="filters rv">
+        <div class="tabs" role="group" aria-label="Тип нагрева">
+          <button class="tab" type="button" data-fuel="" aria-pressed="true">Все</button>
+          <button class="tab" type="button" data-fuel="gas" aria-pressed="false">Газовые</button>
+          <button class="tab" type="button" data-fuel="electric" aria-pressed="false">Электрические</button>
+        </div>
+        <label class="sortsel">Цена
+          <select id="sort">
+            <option value="default">по каталогу</option>
+            <option value="asc">сначала дешевле</option>
+            <option value="desc">сначала дороже</option>
+          </select>
+        </label>
+      </div>
+      <div class="chips rv" id="chips" role="group" aria-label="Число горелок или нагревателей"></div>
+      <p class="found" id="found" aria-live="polite"></p>
+      <div class="grid" id="grid"></div>
+      <div class="show-note"><span><b>Цены текущие</b> — обновляются под новую закупку из Китая. Актуальную цену уточните в Telegram или WhatsApp.</span><span>Цена указана на нашем складе в Санкт-Петербурге. Все грили — под заказ. Гарантия 1 год на все модели.</span></div>
+    </div>
   </section>
 
-  <section class="section contacts" id="contacts">
-    <h2>Связаться</h2>
-    <p>Пишите или звоните — ответим простыми словами, поможем с выбором.</p>
-    <div class="cta-row">
-      <a class="btn big wa" data-wa="Здравствуйте! Вопрос по грилю для шаурмы." target="_blank" rel="noopener">💬 WhatsApp</a>
-      <a class="btn big tg" data-tg target="_blank" rel="noopener">✈️ Telegram</a>
-      <a class="btn big call" data-phone-link>📞 <span data-phone></span></a>
-      <a class="btn big ghost" data-mail>✉️ Почта</a>
+  <section class="sec work" id="why">
+    <div class="ornbg" aria-hidden="true"></div>
+    <div class="wrap">
+      <div class="rv">
+        <h2>Почему <span class="acc">ГрильПро</span></h2>
+        <p class="lead">Простые условия и живое общение: напишите нам — подскажем модель под вашу точку и ответим на вопросы.</p>
+        <div class="wl">
+          <div><b>19 моделей</b><span>Газовые от 2 до 6 горелок и электрические грили.</span></div>
+          <div><b>Под заказ</b><span>Срок поставки сообщим при заказе.</span></div>
+          <div><b>Гарантия 1 год</b><span>На все модели.</span></div>
+          <div><b>Склад в СПб</b><span>Цена указана на складе в Санкт-Петербурге. Доставка по России — транспортной компанией за счёт покупателя.</span></div>
+        </div>
+        <div class="cta">
+          <a class="btn btn-tg" data-tg="Здравствуйте! Помогите подобрать гриль для шаурмы." target="_blank" rel="noopener">Подобрать в Telegram</a>
+          <a class="btn btn-wa" data-wa="Здравствуйте! Помогите подобрать гриль для шаурмы." target="_blank" rel="noopener">Подобрать в WhatsApp</a>
+        </div>
+      </div>
+      <div class="why rv">
+        <div><b>Под заказ</b><span>срок сообщим при заказе</span></div>
+        <div><b>1 год</b><span>гарантия на все модели</span></div>
+        <div><b>Склад в СПб</b><span>цена на складе в Санкт-Петербурге</span></div>
+        <div><b>Счёт</b><span>по запросу в Telegram @nikstaran</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec order" id="order">
+    <div class="wrap">
+      <div class="sh rv"><div class="ornline" aria-hidden="true"><i></i></div><h2>Как заказать</h2></div>
+      <ol class="steps">
+        <li class="rv"><span class="n"><span>1</span></span><b>Выберите гриль</b><p>В каталоге или напишите нам — подберём под вашу точку.</p></li>
+        <li class="rv"><span class="n"><span>2</span></span><b>Запросите счёт</b><p>Счёт на оплату выставим по запросу в Telegram @nikstaran.</p></li>
+        <li class="rv"><span class="n"><span>3</span></span><b>Оплатите по счёту</b><p>Безналичная оплата по счёту для ИП и ООО. Пришлите чек в WhatsApp или Telegram.</p></li>
+        <li class="rv"><span class="n"><span>4</span></span><b>Получите гриль</b><p>Отправим транспортной компанией или заберёте сами со склада в СПб.</p></li>
+      </ol>
+      <div class="terms rv"><span>Под заказ — срок сообщим при заказе</span><span>Гарантия 1 год на все модели</span><span>Цена на складе в Санкт-Петербурге</span><span>Доставка ТК по России за счёт покупателя</span><span>Самовывоз со склада бесплатно</span></div>
+    </div>
+  </section>
+
+  <section class="sec req" id="request">
+    <div class="wrap">
+      <div class="sh rv"><div class="ornline" aria-hidden="true"><i></i></div><h2>Ваша заявка</h2><p>Добавьте модели из каталога — заявка откроется готовым сообщением в Telegram или WhatsApp.</p></div>
+      <div class="req-box rv">
+        <ul class="req-list" id="reqList"></ul>
+        <div class="req-foot" id="reqFoot"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec contact" id="contacts">
+    <div class="ornbg" aria-hidden="true"></div>
+    <div class="wrap">
+      <div class="rv"><h2>Поможем выбрать <span class="acc">гриль</span></h2><p>Пишите или звоните в Telegram и WhatsApp — так отвечаем быстрее всего. Счёт на оплату — по запросу в Telegram @nikstaran.</p></div>
+      <div class="cl rv">
+        <a class="tg" data-tg="Здравствуйте! Вопрос по грилю для шаурмы." target="_blank" rel="noopener"><span><small>Telegram · счёт по запросу</small><b>@nikstaran</b></span><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M21.9 4.3 18.7 19.4c-.2 1.1-.9 1.3-1.8.8l-4.9-3.6-2.4 2.3c-.3.3-.5.5-1 .5l.3-5 9.1-8.2c.4-.4-.1-.6-.6-.2L6.2 13 1.4 11.5c-1-.3-1.1-1 .2-1.5L20.5 2.8c.9-.3 1.6.2 1.4 1.5z"/></svg></span></a>
+        <a class="wa" data-wa="Здравствуйте! Вопрос по грилю для шаурмы." target="_blank" rel="noopener"><span><small>WhatsApp</small><b>Написать</b></span><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-2.9-.4-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.4-3c-.3-.4 0-.5.2-.7l.4-.5c.1-.2.2-.3.3-.5s0-.4 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1.1 2.7c.1.2 1.9 2.9 4.6 4 .6.3 1.1.4 1.5.6.6.2 1.2.2 1.7.1.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.2-.2-.5-.3z"/></svg></span></a>
+        <a href="tel:+79643426967" data-goal="phone_click"><span><small>Телефон</small><b class="num">8 (964) 342-69-67</b></span><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg></span></a>
+        <a href="mailto:iptns@mail.ru" data-goal="mail_click"><span><small>Почта</small><b>iptns@mail.ru</b></span><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span></a>
+      </div>
     </div>
   </section>
 </main>
 
-<footer class="footer">
-  <div><b data-brand>ГрильПро</b> · <span data-seller></span></div>
-  <p class="muted small lang-note">Счёт и юридические документы (политика, согласие, условия) — только на русском языке.</p>
-  <div class="foot-links"><a href="privacy.html">Политика ПД</a><a href="consent.html">Согласие на обработку ПД</a><a href="terms.html">Условия</a></div>
-</footer>
+<footer><div class="wrap"><div>ГрильПро · ИП Таран Никита Сергеевич</div><div>Телефон: <a href="tel:+79643426967" data-goal="phone_click">8 (964) 342-69-67</a> · Telegram: <a data-tg="Здравствуйте!" target="_blank" rel="noopener">@nikstaran</a></div><div><a href="https://grillspb.ru/privacy.html">Политика ПД</a> · <a href="https://grillspb.ru/consent.html">Согласие на обработку ПД</a> · <a href="https://grillspb.ru/terms.html">Условия</a></div></div></footer>
 
-<nav class="mobile-bar" aria-label="Связь">
-  <a class="mb wa" data-wa="Здравствуйте! Хочу купить гриль для шаурмы." target="_blank" rel="noopener">💬<span>WhatsApp</span></a>
-  <a class="mb tg" data-tg target="_blank" rel="noopener">✈️<span>Telegram</span></a>
-  <a class="mb call" data-phone-link>📞<span>Звонок</span></a>
-  <button class="mb cart" type="button" id="cartBtnMobile">🛒<span>Заявка <b id="cartCountMobile">0</b></span></button>
-</nav>
+<div class="mbar" aria-label="Связь">
+  <a class="t" data-tg="Здравствуйте! Хочу купить гриль для шаурмы." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M21.9 4.3 18.7 19.4c-.2 1.1-.9 1.3-1.8.8l-4.9-3.6-2.4 2.3c-.3.3-.5.5-1 .5l.3-5 9.1-8.2c.4-.4-.1-.6-.6-.2L6.2 13 1.4 11.5c-1-.3-1.1-1 .2-1.5L20.5 2.8c.9-.3 1.6.2 1.4 1.5z"/></svg>Telegram</a>
+  <a class="w" data-wa="Здравствуйте! Хочу купить гриль для шаурмы." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-2.9-.4-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.4-3c-.3-.4 0-.5.2-.7l.4-.5c.1-.2.2-.3.3-.5s0-.4 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1.1 2.7c.1.2 1.9 2.9 4.6 4 .6.3 1.1.4 1.5.6.6.2 1.2.2 1.7.1.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.2-.2-.5-.3z"/></svg>WhatsApp</a>
+  <a class="c" href="tel:+79643426967" data-goal="phone_click" aria-label="Позвонить 8 (964) 342-69-67"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>Звонок</a>
+</div>
 
-<!-- Карточка товара -->
-<div class="modal" id="productModal" hidden><div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="pmTitle">
-  <button class="modal-x" type="button" data-close aria-label="Закрыть">×</button>
-  <div id="productBody"></div>
-</div></div>
+<div class="modal" id="modal" hidden>
+  <div class="back" data-close></div>
+  <div class="mbox" role="dialog" aria-modal="true" aria-labelledby="mTitle">
+    <button class="mx" type="button" data-close aria-label="Закрыть">×</button>
+    <div id="mBody"></div>
+  </div>
+</div>
 
-<!-- Корзина -->
-<div class="modal" id="cartModal" hidden><div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="cartTitle">
-  <button class="modal-x" type="button" data-close aria-label="Закрыть">×</button>
-  <h2 id="cartTitle">Ваша заявка</h2>
-  <div id="cartBody"></div>
-</div></div>
+<script src="vendor/gsap.min.js" defer></script>
+<script src="vendor/ScrollTrigger.min.js" defer></script>
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+const PRODUCTS = [{"id": "zh91", "model": "ZH91", "fuel": "gas", "sections": 3, "heater": "горелки", "kw": 13.5, "hit": true, "name": "Газовый гриль для шаурмы, 3 горелки, 13,5 кВт", "specs": [["Тип", "газовый"], ["Горелки", "3"], ["Мощность", "13,5 кВт"], ["Габариты аппарата (Ш×Г×В)", "500×650×900 мм"], ["Размер упаковки", "730×570×950 мм"], ["Вес нетто / брутто", "25 / 35 кг"], ["Электропитание", "220–240 В, 50 Гц (привод вертела 50 Вт)"]], "pkg": "730×570×950", "price": 65900, "extra": {"loadKg": "20 (макс. 25)", "gasType": null, "powerKw": 13.5, "voltage": "220–240 В, 50 Гц (привод вертела)", "dimensions": "500×650×900", "weight": "25 / 35 кг (нетто / брутто)", "warranty": "1 год"}}, {"id": "bgb-800", "model": "BGB-800", "fuel": "gas", "sections": 3, "heater": "горелки", "kw": 11.5, "hit": true, "name": "Газовый гриль для шаурмы, 3 горелки, 11,5 кВт", "specs": [["Тип", "газовый"], ["Топливо", "сжиженный газ (LPG, пропан)"], ["Горелки", "3"], ["Мощность", "11,5 кВт"], ["Габариты (Ш×Г×В)", "520×640×950 мм"], ["Вес", "28 кг"]], "price": 65900, "extra": {"loadKg": "до 45 (заявл. поставщиком)", "gasType": "сжиженный газ LPG, низкое давление", "powerKw": 11.5, "voltage": null, "dimensions": "520×640×950", "weight": "28 кг", "warranty": "1 год"}}, {"id": "bgb-25a", "model": "BGB-25A", "fuel": "gas", "sections": 2, "heater": "горелки", "kw": 7.7, "hit": false, "name": "Компактный газовый гриль для шаурмы, 2 горелки, 7,7 кВт", "specs": [["Тип", "газовый"], ["Топливо", "сжиженный газ (LPG, пропан)"], ["Горелки", "2"], ["Мощность", "7,7 кВт"], ["Габариты (Ш×Г×В)", "400×290×500 мм"], ["Вес", "9,5 кг"]], "price": 48900, "extra": {"loadKg": "до 30 (заявл. поставщиком)", "gasType": "сжиженный газ LPG, низкое давление", "powerKw": 7.7, "voltage": null, "dimensions": "400×290×500", "weight": "9,5 кг", "warranty": "1 год"}}, {"id": "bgb-950", "model": "BGB-950", "fuel": "gas", "sections": 4, "heater": "горелки", "kw": 15.4, "hit": false, "name": "Газовый гриль для шаурмы, 4 горелки, 15,4 кВт", "specs": [["Тип", "газовый"], ["Топливо", "сжиженный газ (LPG, пропан)"], ["Горелки", "4"], ["Мощность", "15,4 кВт"], ["Габариты (Ш×Г×В)", "520×640×1040 мм"], ["Вес", "30 кг"]], "price": 78900, "extra": {"loadKg": "до 60 (заявл. поставщиком)", "gasType": "сжиженный газ LPG, низкое давление", "powerKw": 15.4, "voltage": null, "dimensions": "520×640×1040", "weight": "30 кг", "warranty": "1 год"}}, {"id": "zh92m", "model": "ZH92M", "fuel": "gas", "sections": 4, "heater": "горелки", "kw": 18, "hit": false, "name": "Газовый гриль для шаурмы, 4 горелки, 18 кВт, ручной поворот вертела", "specs": [["Тип", "газовый"], ["Горелки", "4"], ["Мощность", "18 кВт"], ["Габариты аппарата (Ш×Г×В)", "550×650×990 мм"], ["Размер упаковки", "673×670×997 мм"], ["Вес нетто / брутто", "20,25 / 39 кг"], ["Электропитание", "ручной вертел, без привода"]], "pkg": "673×670×997", "price": 78900, "extra": {"loadKg": "35 (макс. 45)", "gasType": null, "powerKw": 18, "voltage": null, "dimensions": "550×650×990", "weight": "20,25 / 39 кг (нетто / брутто)", "warranty": "1 год"}}, {"id": "zh90", "model": "ZH90", "fuel": "gas", "sections": 2, "heater": "горелки", "kw": 9, "hit": false, "name": "Газовый гриль для шаурмы, 2 горелки, 9 кВт", "specs": [["Тип", "газовый"], ["Горелки", "2"], ["Мощность", "9 кВт"], ["Габариты аппарата (Ш×Г×В)", "500×650×900 мм"], ["Размер упаковки", "730×570×950 мм"], ["Вес нетто / брутто", "20 / 30 кг"], ["Электропитание", "220–240 В, 50 Гц (привод вертела 50 Вт)"]], "pkg": "730×570×950", "price": 69900, "extra": {"loadKg": "15 (макс. 20)", "gasType": null, "powerKw": 9, "voltage": "220–240 В, 50 Гц (привод вертела)", "dimensions": "500×650×900", "weight": "20 / 30 кг (нетто / брутто)", "warranty": "1 год"}}, {"id": "bgb-1050", "model": "BGB-1050", "fuel": "gas", "sections": 5, "heater": "горелки", "kw": 19.8, "hit": false, "name": "Газовый гриль для шаурмы, 5 горелок, 19,8 кВт", "specs": [["Тип", "газовый"], ["Топливо", "сжиженный газ (LPG, пропан)"], ["Горелки", "5"], ["Мощность", "19,8 кВт"], ["Габариты (Ш×Г×В)", "520×640×1200 мм"], ["Вес", "32 кг"]], "price": 78900, "extra": {"loadKg": "до 70 (заявл. поставщиком)", "gasType": "сжиженный газ LPG, низкое давление", "powerKw": 19.8, "voltage": null, "dimensions": "520×640×1200", "weight": "32 кг", "warranty": "1 год"}}, {"id": "zh92", "model": "ZH92", "fuel": "gas", "sections": 4, "heater": "горелки", "kw": 18, "hit": false, "name": "Газовый гриль для шаурмы, 4 горелки, 18 кВт", "specs": [["Тип", "газовый"], ["Горелки", "4"], ["Мощность", "18 кВт"], ["Габариты аппарата (Ш×Г×В)", "500×650×1080 мм"], ["Размер упаковки", "730×570×1140 мм"], ["Вес нетто / брутто", "28,5 / 45,5 кг"], ["Электропитание", "220–240 В, 50 Гц (привод вертела 50 Вт)"]], "pkg": "730×570×1140", "price": 80900, "extra": {"loadKg": "35 (макс. 45)", "gasType": null, "powerKw": 18, "voltage": "220–240 В, 50 Гц (привод вертела)", "dimensions": "500×650×1080", "weight": "28,5 / 45,5 кг (нетто / брутто)", "warranty": "1 год"}}, {"id": "zh91a", "model": "ZH91A", "fuel": "gas", "sections": 4, "heater": "горелки", "kw": 18, "hit": false, "name": "Газовый гриль для шаурмы, 4 горелки, 18 кВт, с дверцей", "specs": [["Тип", "газовый"], ["Горелки", "4"], ["Мощность", "18 кВт"], ["Габариты аппарата (Ш×Г×В)", "500×650×1080 мм"], ["Размер упаковки", "730×570×1140 мм"], ["Вес нетто / брутто", "30,5 / 40 кг"], ["Электропитание", "220–240 В, 50 Гц (привод вертела 50 Вт)"]], "pkg": "730×570×1140", "price": 84900, "extra": {"loadKg": "35 (макс. 45)", "gasType": null, "powerKw": 18, "voltage": "220–240 В, 50 Гц (привод вертела)", "dimensions": "500×650×1080", "weight": "30,5 / 40 кг (нетто / брутто)", "warranty": "1 год"}}, {"id": "bgb-1150", "model": "BGB-1150", "fuel": "gas", "sections": 6, "heater": "горелки", "kw": 24, "hit": false, "name": "Газовый гриль для шаурмы, 6 горелок, 24 кВт", "specs": [["Тип", "газовый"], ["Топливо", "сжиженный газ (LPG, пропан)"], ["Горелки", "6"], ["Мощность", "24 кВт"], ["Габариты (Ш×Г×В)", "520×640×1380 мм"], ["Вес", "36 кг"]], "price": 88900, "extra": {"loadKg": "до 80 (заявл. поставщиком)", "gasType": "сжиженный газ LPG, низкое давление", "powerKw": 24, "voltage": null, "dimensions": "520×640×1380", "weight": "36 кг", "warranty": "1 год"}}, {"id": "zh95", "model": "ZH95", "fuel": "gas", "sections": 5, "heater": "горелки", "kw": 22.5, "hit": false, "name": "Газовый гриль для шаурмы, 5 горелок, 22,5 кВт", "specs": [["Тип", "газовый"], ["Горелки", "5"], ["Мощность", "22,5 кВт"], ["Габариты аппарата (Ш×Г×В)", "500×650×1340 мм"], ["Размер упаковки", "730×570×1400 мм"], ["Вес нетто / брутто", "35 / 45 кг"], ["Электропитание", "220–240 В, 50 Гц (привод вертела 50 Вт)"]], "pkg": "730×570×1400", "price": 97900, "extra": {"loadKg": "40 (макс. 50)", "gasType": null, "powerKw": 22.5, "voltage": "220–240 В, 50 Гц (привод вертела)", "dimensions": "500×650×1340", "weight": "35 / 45 кг (нетто / брутто)", "warranty": "1 год"}}, {"id": "zh96", "model": "ZH96", "fuel": "gas", "sections": 6, "heater": "горелки", "kw": 27, "hit": false, "name": "Газовый гриль для шаурмы, 6 горелок, 27 кВт", "specs": [["Тип", "газовый"], ["Горелки", "6"], ["Мощность", "27 кВт"], ["Габариты аппарата (Ш×Г×В)", "500×650×1430 мм"], ["Размер упаковки", "730×570×1500 мм"], ["Вес нетто / брутто", "37 / 48 кг"], ["Электропитание", "220–240 В, 50 Гц (привод вертела 50 Вт)"]], "pkg": "730×570×1500", "price": 106900, "extra": {"loadKg": "45 (макс. 55)", "gasType": null, "powerKw": 27, "voltage": "220–240 В, 50 Гц (привод вертела)", "dimensions": "500×650×1430", "weight": "37 / 48 кг (нетто / брутто)", "warranty": "1 год"}}, {"id": "zh890", "model": "ZH890", "fuel": "electric", "sections": null, "heater": "ТЭН", "kw": 8.1, "hit": false, "name": "Электрический гриль для шаурмы на ТЭНах, 8,1 кВт", "specs": [["Тип", "электрический"], ["Нагрев", "ТЭН"], ["Мощность", "8,1 кВт"], ["Габариты аппарата (Ш×Г×В)", "500×650×900 мм"], ["Размер упаковки", "730×570×950 мм"], ["Вес нетто / брутто", "25,5 / 27 кг"], ["Электропитание", "220–240 В, 50 Гц"]], "pkg": "730×570×950", "price": 73900, "extra": {"loadKg": "20 (макс. 25)", "gasType": null, "powerKw": 8.1, "voltage": "220–240 В, 50 Гц", "dimensions": "500×650×900", "weight": "25,5 / 27 кг (нетто / брутто)", "warranty": "1 год"}}, {"id": "zh891", "model": "ZH891", "fuel": "electric", "sections": null, "heater": "ТЭН", "kw": 10.8, "hit": false, "name": "Электрический гриль для шаурмы на ТЭНах, 10,8 кВт", "specs": [["Тип", "электрический"], ["Нагрев", "ТЭН"], ["Мощность", "10,8 кВт"], ["Габариты аппарата (Ш×Г×В)", "500×650×1050 мм"], ["Размер упаковки", "730×570×1150 мм"], ["Вес нетто / брутто", "31,5 / 35 кг"], ["Электропитание", "380 В, 50 Гц"]], "pkg": "730×570×1150", "price": 86900, "extra": {"loadKg": "25 (макс. 35)", "gasType": null, "powerKw": 10.8, "voltage": "380 В, 50 Гц", "dimensions": "500×650×1050", "weight": "31,5 / 35 кг (нетто / брутто)", "warranty": "1 год"}}, {"id": "zh884", "model": "ZH884", "fuel": "electric", "sections": 4, "heater": "панели", "kw": 8, "hit": false, "name": "Электрический гриль для шаурмы, 4 панели, 8 кВт", "specs": [["Тип", "электрический"], ["Нагревательные панели", "4"], ["Мощность", "8 кВт"], ["Габариты аппарата (Ш×Г×В)", "600×700×1085 мм"], ["Размер упаковки", "670×780×1150 мм"], ["Вес нетто / брутто", "32,4 / 43 кг"], ["Электропитание", "380 В, 50 Гц"]], "pkg": "670×780×1150", "price": 107900, "extra": {"loadKg": "35 (макс. 45)", "gasType": null, "powerKw": 8, "voltage": "380 В, 50 Гц", "dimensions": "600×700×1085", "weight": "32,4 / 43 кг (нетто / брутто)", "warranty": "1 год"}}, {"id": "zh894", "model": "ZH894", "fuel": "electric", "sections": 4, "heater": "панели", "kw": 8, "hit": false, "name": "Электрический гриль для шаурмы, 4 панели, 8 кВт", "specs": [["Тип", "электрический"], ["Нагревательные панели", "4"], ["Мощность", "8 кВт"], ["Габариты аппарата (Ш×Г×В)", "570×635×1245 мм"], ["Размер упаковки", "670×780×1305 мм"], ["Вес нетто / брутто", "31,1 / 42 кг"], ["Электропитание", "380 В, 50 Гц"]], "pkg": "670×780×1305", "price": 112900, "extra": {"loadKg": "35 (макс. 45)", "gasType": null, "powerKw": 8, "voltage": "380 В, 50 Гц", "dimensions": "570×635×1245", "weight": "31,1 / 42 кг (нетто / брутто)", "warranty": "1 год"}}, {"id": "zh885", "model": "ZH885", "fuel": "electric", "sections": 5, "heater": "панели", "kw": 10, "hit": false, "name": "Электрический гриль для шаурмы, 5 панелей, 10 кВт", "specs": [["Тип", "электрический"], ["Нагревательные панели", "5"], ["Мощность", "10 кВт"], ["Габариты аппарата (Ш×Г×В)", "600×700×1350 мм"], ["Размер упаковки", "670×780×1410 мм"], ["Вес нетто / брутто", "35 / 45 кг"], ["Электропитание", "380 В, 50 Гц"]], "pkg": "670×780×1410", "price": 120900, "extra": {"loadKg": "40 (макс. 50)", "gasType": null, "powerKw": 10, "voltage": "380 В, 50 Гц", "dimensions": "600×700×1350", "weight": "35 / 45 кг (нетто / брутто)", "warranty": "1 год"}}, {"id": "zh895", "model": "ZH895", "fuel": "electric", "sections": 5, "heater": "панели", "kw": 10, "hit": false, "name": "Электрический гриль для шаурмы, 5 панелей, 10 кВт", "specs": [["Тип", "электрический"], ["Нагревательные панели", "5"], ["Мощность", "10 кВт"], ["Габариты аппарата (Ш×Г×В)", "570×635×1510 мм"], ["Размер упаковки", "670×780×1570 мм"], ["Вес нетто / брутто", "34 / 44 кг"], ["Электропитание", "380 В, 50 Гц"]], "pkg": "670×780×1570", "price": 129900, "extra": {"loadKg": "40 (макс. 50)", "gasType": null, "powerKw": 10, "voltage": "380 В, 50 Гц", "dimensions": "570×635×1510", "weight": "34 / 44 кг (нетто / брутто)", "warranty": "1 год"}}, {"id": "beb-808", "model": "BEB-808", "fuel": "electric", "sections": null, "heater": null, "kw": 9, "hit": false, "name": "Электрический гриль для шаурмы, 9 кВт", "specs": [["Тип", "электрический"], ["Питание", "200 В / 3N~380 В"], ["Мощность", "9 кВт"], ["Габариты (Ш×Г×В)", "520×640×1040 мм"], ["Вес", "30 кг"]], "price": null, "extra": {"loadKg": null, "gasType": null, "powerKw": null, "voltage": null, "dimensions": null, "weight": null, "warranty": "1 год"}}];
+const IMG = {"zh91": "img/zh91.webp", "bgb-800": "img/bgb-800.webp", "bgb-25a": "img/bgb-25a.webp", "bgb-950": "img/bgb-950.webp", "zh92m": "img/zh92m.webp", "zh90": "img/zh90.webp", "bgb-1050": "img/bgb-1050.webp", "zh92": "img/zh92.webp", "zh91a": "img/zh91a.webp", "bgb-1150": "img/bgb-1150.webp", "zh95": "img/zh95.webp", "zh96": "img/zh96.webp", "zh890": "img/zh890.webp", "zh891": "img/zh891.webp", "zh884": "img/zh884.webp", "zh894": "img/zh894.webp", "zh885": "img/zh885.webp", "zh895": "img/zh895.webp", "beb-808": "img/beb-808.webp"};
+const TG = "https://t.me/nikstaran", WA = "https://wa.me/79643426967";
+const $ = (s, r) => (r || document).querySelector(s);
+const $$ = (s, r) => Array.from((r || document).querySelectorAll(s));
+const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+const fmt = n => n.toLocaleString("ru-RU").replace(/\u00a0/g, " ") + " ₽";
+const byId = id => PRODUCTS.find(p => p.id === id);
+const priceText = p => p.price ? fmt(p.price) : "Цена по запросу";
+function goal(name, params){ try { if (typeof ym === "function") ym(114317415, "reachGoal", name, params); } catch (e) {} }
 
-<!-- Оформление -->
-<div class="modal" id="checkoutModal" hidden><div class="modal-box wide" role="dialog" aria-modal="true" aria-labelledby="coTitle">
-  <button class="modal-x" type="button" data-close aria-label="Закрыть">×</button>
-  <h2 id="coTitle">Оформление заявки</h2>
-  <div id="coSummary"></div>
-  <form id="orderForm" novalidate>
-    <h3>Ваши данные</h3>
-    <div class="form-grid">
-      <label>Имя *<input name="name" required autocomplete="name"></label>
-      <label>Телефон (WhatsApp / Telegram) *<input name="phone" type="tel" required autocomplete="tel" placeholder="+7 ..."></label>
-      <label>Почта<input name="email" type="email" autocomplete="email"></label>
-      <label>Название точки / компании<input name="company" autocomplete="organization"></label>
-    </div>
-    <h3>Доставка</h3>
-    <div class="opts" id="dlvOptions"></div>
-    <div class="form-grid">
-      <label id="dlvCityL">Город *<input name="dlvCity" autocomplete="address-level2"></label>
-      <label id="dlvAddrL">Адрес доставки<input name="dlvAddress" autocomplete="street-address"></label>
-    </div>
-    <label>Комментарий<textarea name="comment" rows="2" placeholder="Например: нужен гриль до конца месяца, есть баллонный газ"></textarea></label>
-    <div class="consents">
-      <label class="chk"><input type="checkbox" data-consent="pd" required> Даю <a href="consent.html" target="_blank">согласие на обработку персональных данных</a> и ознакомлен(а) с <a href="privacy.html" target="_blank">Политикой</a> *</label>
-      <label class="chk"><input type="checkbox" data-consent="terms" required> Согласен(на) с <a href="terms.html" target="_blank">условиями оплаты и доставки</a> *</label>
-    </div>
-    <p class="muted small lang-note">Счёт и юридические документы (политика, согласие, условия) — только на русском языке.</p>
-    <div class="err" id="orderErr" role="alert"></div>
-    <div class="co-total" id="coTotal"></div>
-    <button class="btn big primary" id="orderSubmit" type="submit">Отправить заявку</button>
-    <p class="muted small" id="submitHint"></p>
-  </form>
-</div></div>
+function bindLinks(root){
+  $$("[data-tg]", root).forEach(a => { a.href = TG + "?text=" + encodeURIComponent(a.dataset.tg); a.dataset.goal = a.dataset.goal || "tg_click"; });
+  $$("[data-wa]", root).forEach(a => { a.href = WA + "?text=" + encodeURIComponent(a.dataset.wa); a.dataset.goal = a.dataset.goal || "wa_click"; });
+  $$("[data-img]", root).forEach(i => { if (!i.src || i.src === location.href) i.src = IMG[i.dataset.img]; });
+}
+bindLinks(document);
+document.addEventListener("click", e => {
+  const g = e.target.closest("[data-goal]");
+  if (g) goal(g.dataset.goal, g.dataset.model ? {model: g.dataset.model} : undefined);
+});
+$("#demoClose").addEventListener("click", () => $("#demoBar").remove());
 
-<!-- Результат -->
-<div class="modal" id="doneModal" hidden><div class="modal-box" role="dialog" aria-modal="true">
-  <button class="modal-x" type="button" data-close aria-label="Закрыть">×</button>
-  <div id="doneBody"></div>
-</div></div>
+/* ---------- helpers for product text ---------- */
+function plural(n, a, b, c){ const m = n % 10, k = n % 100; return (m === 1 && k !== 11) ? a : (m >= 2 && m <= 4 && (k < 10 || k >= 20)) ? b : c; }
+function modelsWord(n){ return n + " " + plural(n, "модель", "модели", "моделей"); }
+function heaterLabel(p){
+  if (p.fuel === "gas") return p.sections + " " + plural(p.sections, "горелка", "горелки", "горелок");
+  if (p.heater === "ТЭН") return "на ТЭНах";
+  if (p.sections) return p.sections + " " + plural(p.sections, "панель", "панели", "панелей");
+  return "электрический";
+}
+function kwText(p){ return String(p.kw).replace(".", ",") + " кВт"; }
+function specVal(p, keys){ for (const k of keys) { const s = p.specs.find(x => x[0] === k); if (s) return s[1]; } return null; }
+function fuelName(p){ return p.fuel === "gas" ? "Газовый" : "Электрический"; }
 
-<div class="toast" id="toast" role="status" aria-live="polite"></div>
+/* fuel tiles counts and min price */
+(function(){
+  const g = PRODUCTS.filter(p => p.fuel === "gas"), e = PRODUCTS.filter(p => p.fuel === "electric");
+  $("#gasCnt").textContent = modelsWord(g.length); $("#elCnt").textContent = modelsWord(e.length);
+  const gp = g.filter(p => p.price).map(p => p.price), ep = e.filter(p => p.price).map(p => p.price);
+  $("#gasFrom").textContent = "от " + fmt(Math.min(...gp));
+  $("#elFrom").textContent = "от " + fmt(Math.min(...ep));
+})();
 
-<script src="config.js?v=202612180400"></script>
-<script src="catalog-data.js?v=202612180400"></script>
-<script src="products.js?v=202612180400"></script>
-<script src="reservations.js?v=202612180400"></script>
-<script src="i18n.js?v=202612180400"></script>
-<script src="app.js?v=202612180400"></script>
+/* ---------- catalog ---------- */
+let fuel = "", chip = "", sort = "default";
+const grid = $("#grid");
+const TGICON = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M21.9 4.3 18.7 19.4c-.2 1.1-.9 1.3-1.8.8l-4.9-3.6-2.4 2.3c-.3.3-.5.5-1 .5l.3-5 9.1-8.2c.4-.4-.1-.6-.6-.2L6.2 13 1.4 11.5c-1-.3-1.1-1 .2-1.5L20.5 2.8c.9-.3 1.6.2 1.4 1.5z"/></svg>';
+const WAICON = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-2.9-.4-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.4-3c-.3-.4 0-.5.2-.7l.4-.5c.1-.2.2-.3.3-.5s0-.4 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1.1 2.7c.1.2 1.9 2.9 4.6 4 .6.3 1.1.4 1.5.6.6.2 1.2.2 1.7.1.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.2-.2-.5-.3z"/></svg>';
+
+function chipKey(p){
+  if (p.fuel === "gas") return "g" + p.sections;
+  if (p.heater === "ТЭН") return "ten";
+  if (p.sections) return "p" + p.sections;
+  return "other";
+}
+function renderChips(){
+  const box = $("#chips");
+  let items = [];
+  if (fuel === "gas" || fuel === "") {
+    const secs = [...new Set(PRODUCTS.filter(p => p.fuel === "gas").map(p => p.sections))].sort((a, b) => a - b);
+    items = items.concat(secs.map(s => ["g" + s, s + " " + plural(s, "горелка", "горелки", "горелок")]));
+  }
+  if (fuel === "electric" || fuel === "") {
+    if (PRODUCTS.some(p => p.fuel === "electric" && p.heater === "ТЭН")) items.push(["ten", "ТЭН"]);
+    const ps = [...new Set(PRODUCTS.filter(p => p.fuel === "electric" && p.sections).map(p => p.sections))].sort((a, b) => a - b);
+    items = items.concat(ps.map(s => ["p" + s, s + " " + plural(s, "панель", "панели", "панелей")]));
+  }
+  if (chip && !items.some(i => i[0] === chip)) chip = "";
+  box.innerHTML = items.map(([k, l]) => '<button type="button" data-chip="' + k + '" aria-pressed="' + (chip === k) + '">' + l + '</button>').join("");
+}
+function msgFor(p){ return "Здравствуйте! Интересует гриль " + p.model + " (" + fuelName(p).toLowerCase() + ", " + heaterLabel(p) + ", " + kwText(p) + "). Подскажите актуальную цену и срок."; }
+
+function card(p, i){
+  const dims = specVal(p, ["Габариты аппарата (Ш×Г×В)", "Габариты (Ш×Г×В)"]);
+  const weight = specVal(p, ["Вес", "Вес нетто / брутто"]);
+  const volt = specVal(p, ["Электропитание", "Питание"]);
+  const specs = [heaterLabel(p), kwText(p)];
+  if (dims) specs.push(dims.replace(" мм", "") + " мм");
+  if (p.fuel === "electric" && volt) specs.push(volt.replace(", 50 Гц", ""));
+  else if (weight) specs.push(weight.replace(" кг", "") + " кг");
+  const msg = msgFor(p);
+  return '<article class="p c' + (i % 3) + '" data-id="' + p.id + '">' +
+    '<button class="ph" type="button" data-open="' + p.id + '" aria-label="Подробнее о модели ' + p.model + '">' +
+      (p.hit ? '<span class="hit">Хит</span>' : '') +
+      '<img src="' + IMG[p.id] + '" alt="' + fuelName(p) + ' гриль для шаурмы ' + p.model + '" loading="lazy" decoding="async">' +
+      '<span class="fuel-tag">' + fuelName(p) + '</span>' +
+    '</button>' +
+    '<div class="body">' +
+      '<div class="row1"><span class="m">' + p.model + '</span><span class="order-tag">Под заказ</span></div>' +
+      '<p class="s">' + p.name.replace(/,? ?\(.*\)$/, "") + '</p>' +
+      '<ul class="specs">' + specs.map(s => '<li>' + s + '</li>').join("") + '</ul>' +
+      '<div class="price num"><b>' + priceText(p) + '</b><small>на складе в СПб · гарантия 1 год</small></div>' +
+      '<div class="acts">' +
+        '<a class="btn btn-tg" data-tg="' + msg + '" data-model="' + p.model + '" target="_blank" rel="noopener" aria-label="Написать в Telegram про ' + p.model + '">' + TGICON + 'Telegram</a>' +
+        '<a class="btn btn-wa" data-wa="' + msg + '" data-model="' + p.model + '" target="_blank" rel="noopener" aria-label="Написать в WhatsApp про ' + p.model + '">' + WAICON + 'WhatsApp</a>' +
+        '<button class="btn btn-ghost more" type="button" data-open="' + p.id + '">Подробнее и заявка</button>' +
+      '</div>' +
+    '</div></article>';
+}
+function render(animate){
+  let list = PRODUCTS.filter(p => (!fuel || p.fuel === fuel) && (!chip || chipKey(p) === chip));
+  if (sort === "asc") list = list.slice().sort((a, b) => (a.price || 1e12) - (b.price || 1e12));
+  if (sort === "desc") list = list.slice().sort((a, b) => (b.price || -1) - (a.price || -1));
+  grid.innerHTML = list.map(card).join("");
+  bindLinks(grid);
+  $("#found").textContent = "Показано: " + modelsWord(list.length) + " из " + PRODUCTS.length;
+  if (animate && !reduce && window.gsap) gsap.fromTo(grid.children, {opacity: 0, y: 26}, {opacity: 1, y: 0, duration: .55, stagger: .04, ease: "power2.out", clearProps: "all"});
+  if (window.ScrollTrigger) ScrollTrigger.refresh();
+}
+function setFuel(f, scroll){
+  fuel = f; chip = "";
+  $$(".tab").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.fuel === f)));
+  renderChips(); render(true);
+  if (scroll) $("#catalog").scrollIntoView({behavior: reduce ? "auto" : "smooth"});
+}
+$$(".tab").forEach(b => b.addEventListener("click", () => setFuel(b.dataset.fuel)));
+$$("[data-go]").forEach(a => a.addEventListener("click", () => setFuel(a.dataset.go, true)));
+$("#chips").addEventListener("click", e => { const b = e.target.closest("[data-chip]"); if (!b) return; chip = chip === b.dataset.chip ? "" : b.dataset.chip; renderChips(); render(true); });
+$("#sort").addEventListener("change", e => { sort = e.target.value; render(true); });
+renderChips(); render(false);
+
+/* ---------- request list ---------- */
+let req = {};
+try { req = JSON.parse(localStorage.getItem("grillpro_request") || "{}") || {}; } catch (e) { req = {}; }
+function saveReq(){ try { localStorage.setItem("grillpro_request", JSON.stringify(req)); } catch (e) {} }
+function reqCount(){ return Object.values(req).reduce((a, b) => a + b, 0); }
+function addReq(id){ req[id] = (req[id] || 0) + 1; saveReq(); renderReq(); goal("checkout_open", {model: byId(id).model, action: "add"}); }
+function renderReq(){
+  const ids = Object.keys(req).filter(id => byId(id) && req[id] > 0);
+  const list = $("#reqList"), foot = $("#reqFoot");
+  if (!ids.length) {
+    list.innerHTML = '<li class="req-empty" style="display:block">Заявка пока пустая. Нажмите «В заявку» в карточке модели — или сразу напишите нам в Telegram или WhatsApp.</li>';
+    foot.innerHTML = '<div class="req-actions"><a class="btn btn-tg" data-tg="Здравствуйте! Хочу заказать гриль для шаурмы." target="_blank" rel="noopener">' + TGICON + 'Написать в Telegram</a><a class="btn btn-wa" data-wa="Здравствуйте! Хочу заказать гриль для шаурмы." target="_blank" rel="noopener">' + WAICON + 'Написать в WhatsApp</a></div>';
+    bindLinks(foot); return;
+  }
+  let total = 0, unknown = false;
+  list.innerHTML = ids.map(id => { const p = byId(id); if (p.price) total += p.price * req[id]; else unknown = true;
+    return '<li><span class="th"><img src="' + IMG[id] + '" alt=""></span><span class="nm"><b>' + p.model + '</b><span>' + fuelName(p) + ', ' + heaterLabel(p) + ', ' + kwText(p) + '</span></span><span class="pr num">' + priceText(p) + '</span>' +
+      '<span class="qty"><button type="button" data-dec="' + id + '" aria-label="Меньше">−</button><b class="num">' + req[id] + '</b><button type="button" data-inc="' + id + '" aria-label="Больше">+</button><button type="button" class="rm" data-rm="' + id + '" aria-label="Убрать ' + p.model + '">×</button></span></li>'; }).join("");
+  const lines = ids.map(id => { const p = byId(id); return p.model + " — " + req[id] + " шт., " + priceText(p); });
+  const text = "Здравствуйте! Заявка с сайта ГрильПро:\n" + lines.join("\n") + (total ? "\nИтого по текущим ценам: " + fmt(total) + (unknown ? " + модели с ценой по запросу" : "") : "") + "\nПрошу подтвердить актуальную цену и срок.";
+  const inv = "Здравствуйте! Прошу выставить счёт на оплату:\n" + lines.join("\n");
+  foot.innerHTML = '<div class="req-total"><span>Итого по текущим ценам' + (unknown ? ' (без моделей «по запросу»)' : '') + '</span><b class="num">' + fmt(total) + '</b></div>' +
+    '<div class="req-actions"><a class="btn btn-tg" data-tg="' + text.replace(/"/g, "&quot;") + '" data-goal="order_submit" target="_blank" rel="noopener">' + TGICON + 'Отправить в Telegram</a><a class="btn btn-wa" data-wa="' + text.replace(/"/g, "&quot;") + '" data-goal="order_submit" target="_blank" rel="noopener">' + WAICON + 'Отправить в WhatsApp</a></div>' +
+    '<div class="req-actions"><a class="btn btn-ghost" data-tg="' + inv.replace(/"/g, "&quot;") + '" data-goal="invoice_tg_click" target="_blank" rel="noopener">Запросить счёт в Telegram</a><a class="btn btn-call" href="tel:+79643426967" data-goal="phone_click">Позвонить 8 (964) 342-69-67</a></div>' +
+    '<p class="hint">Цены текущие и обновляются. Счёт выставляем вручную по запросу в Telegram @nikstaran.</p>';
+  bindLinks(foot);
+}
+$("#reqList").addEventListener("click", e => {
+  const t = e.target.closest("button"); if (!t) return;
+  if (t.dataset.inc) req[t.dataset.inc]++;
+  if (t.dataset.dec) { req[t.dataset.dec]--; if (req[t.dataset.dec] <= 0) delete req[t.dataset.dec]; }
+  if (t.dataset.rm) delete req[t.dataset.rm];
+  saveReq(); renderReq();
+});
+renderReq();
+
+/* ---------- modal ---------- */
+const modal = $("#modal");
+let lastFocus = null;
+function openModal(id){
+  const p = byId(id); if (!p) return;
+  lastFocus = document.activeElement;
+  const rows = p.specs.map(s => '<tr><th scope="row">' + s[0] + '</th><td>' + s[1] + '</td></tr>');
+  if (p.extra && p.extra.loadKg) rows.push('<tr><th scope="row">Загрузка мяса</th><td>' + p.extra.loadKg + ' кг</td></tr>');
+  rows.push('<tr><th scope="row">Гарантия</th><td>1 год</td></tr>');
+  rows.push('<tr><th scope="row">Наличие</th><td>Под заказ — срок сообщим при заказе</td></tr>');
+  const msg = msgFor(p);
+  $("#mBody").innerHTML = '<div class="mgrid"><div class="mph ' + p.fuel + '"><img src="' + IMG[p.id] + '" alt="' + fuelName(p) + ' гриль ' + p.model + '"></div>' +
+    '<div class="minfo"><div class="tags"><span class="chip">' + fuelName(p) + '</span><span class="chip">Под заказ</span>' + (p.hit ? '<span class="chip">Хит</span>' : '') + '</div>' +
+    '<h3 id="mTitle">' + p.model + '</h3><p class="nm">' + p.name + '</p>' +
+    '<div class="mprice num"><b>' + priceText(p) + '</b><small>Цена на складе в Санкт-Петербурге · текущая цена, обновляется</small></div>' +
+    '<table class="stable"><tbody>' + rows.join("") + '</tbody></table>' +
+    '<div class="macts"><a class="btn btn-tg" data-tg="' + msg + '" data-model="' + p.model + '" target="_blank" rel="noopener">' + TGICON + 'Спросить в Telegram</a>' +
+    '<a class="btn btn-wa" data-wa="' + msg + '" data-model="' + p.model + '" target="_blank" rel="noopener">' + WAICON + 'Спросить в WhatsApp</a>' +
+    '<button class="btn btn-terra add" type="button" data-add="' + p.id + '">Добавить в заявку</button></div>' +
+    '<p class="mnote">Пишите или звоните в Telegram и WhatsApp — так отвечаем быстрее всего. Телефон: <a href="tel:+79643426967" data-goal="phone_click" class="num">8 (964) 342-69-67</a>. Доставка по России — транспортной компанией за счёт покупателя.</p>' +
+    '</div></div>';
+  bindLinks($("#mBody"));
+  modal.hidden = false; document.body.classList.add("lock");
+  $(".mx", modal).focus();
+  goal("card_open", {model: p.model});
+  if (!reduce && window.gsap) gsap.fromTo(".mbox", {y: 40, opacity: 0}, {y: 0, opacity: 1, duration: .4, ease: "power3.out", clearProps: "all"});
+}
+function closeModal(){ modal.hidden = true; document.body.classList.remove("lock"); if (lastFocus && lastFocus.focus) lastFocus.focus(); }
+document.addEventListener("click", e => {
+  const o = e.target.closest("[data-open]"); if (o) { openModal(o.dataset.open); return; }
+  if (e.target.closest("[data-close]")) { closeModal(); return; }
+  const a = e.target.closest("[data-add]");
+  if (a) { addReq(a.dataset.add); a.textContent = "Добавлено ✓ — смотрите «Ваша заявка» ниже"; }
+});
+document.addEventListener("keydown", e => {
+  if (modal.hidden) return;
+  if (e.key === "Escape") closeModal();
+  if (e.key === "Tab") {
+    const f = $$('a[href],button:not([disabled])', modal).filter(x => x.offsetParent !== null);
+    if (!f.length) return;
+    const first = f[0], last = f[f.length - 1];
+    if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+    else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+  }
+});
+
+/* ---------- video ---------- */
+const vid = $("#vid"), vbtn = $("#vbtn");
+vid.muted = true;
+const playIcon = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>';
+const pauseIcon = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 5h4v14H7zM13 5h4v14h-4z"/></svg>';
+function syncV(){ const p = vid.paused; vbtn.innerHTML = p ? playIcon : pauseIcon; vbtn.setAttribute("aria-label", p ? "Включить видео" : "Поставить видео на паузу"); }
+if (reduce) vid.pause(); else vid.play().catch(() => {});
+if ("IntersectionObserver" in window) new IntersectionObserver(es => es.forEach(en => { if (en.isIntersecting) { if (!reduce && !vid.dataset.userPaused) vid.play().catch(() => {}); } else vid.pause(); }), {threshold: .15}).observe(vid);
+vbtn.addEventListener("click", () => { if (vid.paused) { vid.dataset.userPaused = ""; vid.play().catch(() => {}); } else { vid.dataset.userPaused = "1"; vid.pause(); } });
+vid.addEventListener("play", syncV); vid.addEventListener("pause", syncV); syncV();
+
+/* ---------- GSAP ---------- */
+if (window.gsap && !reduce) {
+  if (window.ScrollTrigger) gsap.registerPlugin(ScrollTrigger);
+  const tl = gsap.timeline({defaults: {ease: "power3.out"}});
+  tl.from(".hero h1 .ln", {opacity: 0, x: -30, duration: .9, stagger: .12})
+    .from(".hero-sub .chip", {opacity: 0, y: 14, duration: .6, stagger: .08}, "-=.5")
+    .from(".arch .fill, .arch .frame, .arch video", {clipPath: "inset(100% 0% 0% 0% round 999px 999px 28px 28px)", duration: 1.2, stagger: .05}, "-=1.1")
+    .from(".arch .sun", {scale: 0, opacity: 0, duration: .8, ease: "back.out(1.6)"}, "-=.7")
+    .from(".arch .badge", {scale: .5, opacity: 0, rotation: -10, duration: .7, ease: "back.out(1.8)"}, "-=.5")
+    .from(".hero-right > *", {opacity: 0, y: 24, duration: .7, stagger: .08}, "-=.9");
+  if (window.ScrollTrigger) {
+    ScrollTrigger.batch(".rv", {start: "top 88%", once: true, onEnter: els => gsap.fromTo(els, {opacity: 0, y: 34}, {opacity: 1, y: 0, duration: .8, stagger: .1, ease: "power3.out", overwrite: true})});
+    gsap.fromTo(".arch video", {yPercent: 0}, {yPercent: 6, ease: "none", scrollTrigger: {trigger: ".hero", start: "top top", end: "bottom top", scrub: true}});
+    gsap.utils.toArray(".p").length; // noop
+  }
+} 
+});
+</script>
 </body>
 </html>

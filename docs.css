@@ -1,0 +1,21 @@
+@font-face{font-family:"El Messiri";src:url("fonts/elmessiri.woff2") format("woff2");font-weight:400 700;font-display:swap}
+@font-face{font-family:"Manrope";src:url("fonts/manrope.woff2") format("woff2");font-weight:200 800;font-display:swap}
+:root{--sand:#F6EAD3;--cream:#FBF4E6;--terra:#C4512F;--emer:#0F6B5C;--emer2:#0A4E43;--ink:#2E2118;--ink2:#5E4A3A;--line:#E3CFA8}
+*{box-sizing:border-box}
+body{margin:0;background:var(--sand);color:var(--ink);font:500 17px/1.6 "Manrope",system-ui,-apple-system,"Segoe UI",sans-serif}
+a{color:var(--terra)}
+.topbar{display:flex;align-items:center;gap:16px;flex-wrap:wrap;padding:14px clamp(16px,4vw,48px);background:var(--cream);border-bottom:2px solid var(--line)}
+.logo{display:flex;align-items:center;gap:10px;color:var(--emer2);text-decoration:none;font:700 28px/1 "El Messiri",Georgia,serif}
+.logo::before{content:"";width:14px;height:14px;background:var(--terra);transform:rotate(45deg);border-radius:3px}
+.logo-mark{display:none}
+.nav{display:flex;gap:18px;margin-left:auto}.nav a{color:var(--emer2);text-decoration:none;font-weight:700}
+.doc{max-width:860px;margin:24px auto 40px;padding:clamp(18px,4vw,40px);background:var(--cream);border:2px solid var(--line);border-radius:28px 28px 18px 18px}
+.doc h1,.doc h2{font-family:"El Messiri",Georgia,serif;color:var(--emer2);line-height:1.15}
+.doc h1{font-size:clamp(28px,5vw,40px);margin:8px 0 12px}.doc h2{font-size:24px;margin:26px 0 8px}
+.doc-meta,.muted{color:var(--ink2)}
+.doc table{border-collapse:collapse;width:100%;display:block;overflow-x:auto}.doc td,.doc th{border:1px solid var(--line);padding:8px;vertical-align:top}
+.doc-nav{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+.btn{display:inline-flex;align-items:center;justify-content:center;border-radius:12px;padding:8px 14px;min-height:44px;font-weight:700;text-decoration:none}
+.btn.ghost{background:transparent;border:2px solid var(--line);color:var(--ink)}
+.footer{padding:20px clamp(16px,4vw,48px) 30px;background:var(--emer2);color:#FFE7B8;font-size:.9rem}
+.footer a{color:#F6C453}
