@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Купить гриль для шаурмы в СПб — вертикальные грили для шаурмы и донера | ГрильПро</title>
-<meta name="description" content="Купить гриль для шаурмы в СПб: вертикальные грили для шаурмы и донера, газовые и электрические аппараты для шаурмы. Оборудование для шаурмичной с доставкой по России. Гарантия 1 год.">
+<title>Купить гриль для шаурмы и шавермы в СПб — цена, газовые и электрические | ГрильПро</title>
+<meta name="description" content="Купить газовый и электрический гриль для шаурмы и шавермы в СПб: оборудование для шаурмы на 2, 3, 4 горелки и больше, модели с электроприводом вертела. Цены на складе в Санкт-Петербурге, доставка по России. Гарантия 1 год.">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta name="theme-color" content="#F6EAD3">
 <link rel="preload" href="fonts/elmessiri.woff2" as="font" type="font/woff2" crossorigin>
@@ -46,7 +46,7 @@ header .wrap{display:flex;align-items:center;gap:22px;height:78px}
 .logo i{width:34px;height:34px;border-radius:50% 50% 8px 8px;background:var(--terra);display:block;position:relative;flex:none}
 .logo i::after{content:"";position:absolute;inset:7px 7px 0;border-radius:50% 50% 4px 4px;background:var(--saf)}
 .nav{display:flex;gap:26px;margin-left:auto}
-.nav a{text-decoration:none;font-size:15px;font-weight:700;color:var(--ink2);position:relative;padding:4px 0}
+.nav a{white-space:nowrap;text-decoration:none;font-size:15px;font-weight:700;color:var(--ink2);position:relative;padding:4px 0}
 .nav a::after{content:"";position:absolute;left:50%;right:50%;bottom:-2px;height:3px;border-radius:3px;background:var(--terra);transition:left .4s var(--ease),right .4s var(--ease)}
 .nav a:hover{color:var(--ink)}
 .nav a:hover::after{left:0;right:0}
@@ -242,6 +242,9 @@ h1 .acc{color:var(--terra)}
 .req-total b{font-size:28px;color:var(--terra2);font-weight:800}
 .req-actions{display:grid;grid-template-columns:1fr 1fr;gap:12px}
 .req-actions .btn{min-height:60px}
+.req-actions .btn{white-space:normal;text-align:center;line-height:1.2;padding-top:8px;padding-bottom:8px;overflow-wrap:anywhere}
+.req-total span{min-width:0}
+.req-box,.req-foot{min-width:0}
 .req .hint{text-align:center}
 
 /* contacts */
@@ -404,17 +407,38 @@ body.lock{overflow:hidden}
 .fq[open] .fq-ic{transform:rotate(45deg);background:var(--emer)}
 .fq-a{padding:0 28px 24px;color:var(--ink2);font-size:16.5px;line-height:1.6;max-width:780px}
 @media (max-width:600px){.fq{border-radius:20px}.fq summary{padding:18px 16px 18px 20px;gap:12px}.fq-ic{width:36px;height:36px}.fq-a{padding:0 20px 20px;font-size:15.5px}}
+/* language switcher */
+@media (min-width:861px){.langbtn{height:42px;border-radius:999px;padding:0 14px;font-size:14px}}
+.langsw{position:relative;flex:none;display:flex;align-items:center}
+.langseg{display:flex;gap:2px;padding:3px;border-radius:999px;background:var(--cream);border:1.5px solid rgba(46,33,24,.18)}
+.langseg button{border:0;background:none;cursor:pointer;font:800 12.5px/1 var(--sans);letter-spacing:.04em;color:var(--ink2);padding:8px 9px;border-radius:999px;min-width:36px;transition:background .2s,color .2s}
+.langseg button:hover{color:var(--terra2);background:rgba(196,81,47,.1)}
+.langseg button[aria-pressed="true"]{background:var(--emer);color:#FBEFD8}
+.langseg[hidden]{display:none}.langbtn{display:flex;align-items:center;gap:5px;height:44px;padding:0 10px;border-radius:12px;border:1.5px solid rgba(46,33,24,.28);background:var(--cream);cursor:pointer;font:800 13.5px/1 var(--sans);letter-spacing:.03em;color:var(--emer2)}
+.langbtn svg{width:17px;height:17px;flex:none}
+.langbtn i{width:0;height:0;border-left:4px solid transparent;border-right:4px solid transparent;border-top:5px solid currentColor;opacity:.7}
+.langbtn[aria-expanded="true"]{border-color:var(--emer);box-shadow:0 0 0 3px rgba(15,107,92,.15)}
+.langmenu{position:absolute;top:calc(100% + 8px);right:0;z-index:60;display:grid;gap:3px;min-width:112px;padding:6px;border-radius:16px;background:var(--cream);border:1.5px solid rgba(46,33,24,.16);box-shadow:0 14px 34px rgba(46,33,24,.22)}
+.langmenu[hidden]{display:none}
+.langmenu button{border:0;background:none;cursor:pointer;text-align:left;font:800 14px/1 var(--sans);letter-spacing:.04em;color:var(--ink);padding:12px 14px;border-radius:11px;min-height:44px}
+.langmenu button:hover{background:rgba(196,81,47,.1)}
+.langmenu button[aria-selected="true"]{background:var(--emer);color:#FBEFD8}
+@media (max-width:1180px){.langsw{margin-left:auto}.hcontact{margin-left:0}}
+
+@media (max-width:360px){.langbtn{padding:0 8px;gap:4px}.langbtn svg{display:none}}
 </style>
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="ГрильПро">
-<meta property="og:title" content="Купить гриль для шаурмы в СПб — вертикальные грили для шаурмы и донера | ГрильПро">
-<meta property="og:description" content="Вертикальные грили для шаурмы и донера: газовые и электрические аппараты для шаурмы. Оборудование для шаурмичной со склада в Санкт-Петербурге, доставка по России. Гарантия 1 год.">
+<meta property="og:title" content="Купить гриль для шаурмы и шавермы в СПб — цена, газовые и электрические | ГрильПро">
+<meta property="og:description" content="Газовые и электрические грили для шаурмы и шавермы, аппараты на 2, 3, 4 и больше горелок. Оборудование для шаурмы со склада в Санкт-Петербурге, доставка по России. Гарантия 1 год.">
 <meta property="og:url" content="https://grillspb.ru/">
 <meta property="og:image" content="https://grillspb.ru/media/og-image.jpg">
 <meta property="og:locale" content="ru_RU">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="https://grillspb.ru/">
-<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon.svg?v=4" type="image/svg+xml">
+<link rel="icon" href="favicon.ico?v=4" sizes="16x16 32x32 48x48">
+<link rel="apple-touch-icon" href="apple-touch-icon.png?v=4">
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -909,10 +933,18 @@ body.lock{overflow:hidden}
    "mainEntity": [
     {
      "@type": "Question",
-     "name": "Как заказать газовый или электрический гриль для шаурмы в Санкт-Петербурге?",
+     "name": "Как купить газовый или электрический гриль для шаурмы (шавермы) в Санкт-Петербурге?",
      "acceptedAnswer": {
       "@type": "Answer",
       "text": "Выберите модель в каталоге и напишите нам в Telegram @nikstaran или WhatsApp по номеру 8 (964) 342-69-67 — можно сразу отправить заявку с выбранными грилями с сайта. Мы поможем подобрать газовый или электрический аппарат для шаурмы, согласуем заказ и выставим счёт. Все грили поставляются под заказ, срок сообщим при заказе."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Сколько стоит гриль для шаурмы и от чего зависит цена?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Цены на все модели указаны в каталоге — это цена на складе в Санкт-Петербурге. Стоимость зависит от типа нагрева и размера аппарата: газовые грили бывают на 2, 3, 4, 5 и 6 горелок, электрические — на ТЭНах или на 4–5 нагревательных панелей. Цены текущие и обновляются, поэтому актуальную цену на нужную модель уточните в Telegram @nikstaran или WhatsApp."
      }
     },
     {
@@ -936,7 +968,15 @@ body.lock{overflow:hidden}
      "name": "Какой гриль выбрать для небольшой точки и для точки с высокой проходимостью?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Для небольшой шаурмичной обычно подходят компактные модели на 2–3 горелки, например BGB-25A, ZH90, ZH91 или BGB-800. Для точки с высокой проходимостью берут грили на 4–6 горелок: BGB-950, ZH92, BGB-1050, ZH95, BGB-1150 или ZH96, а также электрические модели на 4–5 нагревательных панелей. Напишите, сколько шаурмы планируете продавать и есть ли у вас газ или только электричество, — подскажем подходящую модель."
+      "text": "Для небольшой шаурмичной обычно подходят компактные грили для шаурмы на 2 или 3 горелки, например BGB-25A, ZH90, ZH91 или BGB-800. Для точки с высокой проходимостью берут грили на 4–6 горелок: BGB-950, ZH92, BGB-1050, ZH95, BGB-1150 или ZH96, а также электрические модели на 4–5 нагревательных панелей. Напишите, сколько шаурмы планируете продавать и есть ли у вас газ или только электричество, — подскажем подходящую модель."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Есть ли грили для шаурмы с электроприводом вертела?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Да. У газовых грилей ZH90, ZH91, ZH91A, ZH92, ZH95 и ZH96 вертел вращает электропривод — в характеристиках модели указано электропитание 220–240 В для привода вертела. У ZH92M вертел поворачивают вручную. Привод нужной модели можно посмотреть в её карточке по кнопке «Подробнее» или уточнить у нас в Telegram или WhatsApp."
      }
     },
     {
@@ -979,6 +1019,7 @@ ym(114317415, "init", {clickmap:true, trackLinks:true, accurateTrackBounce:true,
   <div class="wrap">
     <a class="logo" href="#top"><i aria-hidden="true"></i>ГрильПро</a>
     <nav class="nav" aria-label="Разделы"><a href="#catalog">Каталог</a><a href="#why">Почему мы</a><a href="#order">Как заказать</a><a href="#request">Заявка</a><a href="#contacts">Контакты</a></nav>
+    <div class="langsw no-i18n-btns"><div class="langseg" role="group" aria-label="Язык сайта" hidden><button type="button" data-lang="ru" lang="ru" aria-pressed="false">RU</button><button type="button" data-lang="uz" lang="uz" aria-pressed="false">UZ</button><button type="button" data-lang="tj" lang="tg" aria-pressed="false">TJ</button><button type="button" data-lang="kg" lang="ky" aria-pressed="false">KG</button><button type="button" data-lang="en" lang="en" aria-pressed="false">EN</button></div><button type="button" class="langbtn" id="langBtn" aria-haspopup="listbox" aria-expanded="false" aria-label="Язык сайта"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.6 3.8 5.6 3.8 9s-1.2 6.4-3.8 9c-2.6-2.6-3.8-5.6-3.8-9S9.4 5.6 12 3z"/></svg><span id="langCur">RU</span><i aria-hidden="true"></i></button><div class="langmenu" id="langMenu" role="listbox" aria-label="Язык сайта" hidden><button type="button" role="option" data-lang="ru" lang="ru" aria-selected="false">RU</button><button type="button" role="option" data-lang="uz" lang="uz" aria-selected="false">UZ</button><button type="button" role="option" data-lang="tj" lang="tg" aria-selected="false">TJ</button><button type="button" role="option" data-lang="kg" lang="ky" aria-selected="false">KG</button><button type="button" role="option" data-lang="en" lang="en" aria-selected="false">EN</button></div></div>
     <div class="hcontact">
       <a class="hphone" href="tel:+79643426967" data-goal="phone_click"><small>Телефон</small><b class="num">8 (964) 342-69-67</b></a>
       <a class="btn btn-sm btn-tg" aria-label="Написать в Telegram" data-tg="Здравствуйте! Хочу узнать про гриль для шаурмы." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M21.9 4.3 18.7 19.4c-.2 1.1-.9 1.3-1.8.8l-4.9-3.6-2.4 2.3c-.3.3-.5.5-1 .5l.3-5 9.1-8.2c.4-.4-.1-.6-.6-.2L6.2 13 1.4 11.5c-1-.3-1.1-1 .2-1.5L20.5 2.8c.9-.3 1.6.2 1.4 1.5z"/></svg><span>Telegram</span></a>
@@ -1005,7 +1046,7 @@ ym(114317415, "init", {clickmap:true, trackLinks:true, accurateTrackBounce:true,
         <div class="badge"><div><b>Гарантия<br>1 год</b><small>на все модели</small></div></div>
       </div>
       <div class="hero-right">
-        <p class="hero-lead">Газовые и электрические вертикальные грили для шаурмичной, кафе и точки у дороги. Поможем выбрать, выставим счёт, отправим по России.</p>
+        <p class="hero-lead">Газовые и электрические вертикальные грили для шаурмы и шавермы — оборудование для шаурмичной, кафе и точки у дороги. Поможем выбрать, выставим счёт, отправим по России.</p>
         <div class="hero-cta">
           <a class="btn btn-tg" data-tg="Здравствуйте! Хочу подобрать гриль для шаурмы." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M21.9 4.3 18.7 19.4c-.2 1.1-.9 1.3-1.8.8l-4.9-3.6-2.4 2.3c-.3.3-.5.5-1 .5l.3-5 9.1-8.2c.4-.4-.1-.6-.6-.2L6.2 13 1.4 11.5c-1-.3-1.1-1 .2-1.5L20.5 2.8c.9-.3 1.6.2 1.4 1.5z"/></svg>Telegram</a>
           <a class="btn btn-wa" data-wa="Здравствуйте! Хочу подобрать гриль для шаурмы." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-2.9-.4-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.4-3c-.3-.4 0-.5.2-.7l.4-.5c.1-.2.2-.3.3-.5s0-.4 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1.1 2.7c.1.2 1.9 2.9 4.6 4 .6.3 1.1.4 1.5.6.6.2 1.2.2 1.7.1.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.2-.2-.5-.3z"/></svg>WhatsApp</a>
@@ -1024,7 +1065,7 @@ ym(114317415, "init", {clickmap:true, trackLinks:true, accurateTrackBounce:true,
 
   <section class="sec fuel" id="fuel">
     <div class="wrap">
-      <div class="sh rv"><div class="ornline" aria-hidden="true"><i></i></div><h2>Газовые и электрические аппараты для шаурмы</h2><p>Выберите тип нагрева — покажем только подходящие модели.</p></div>
+      <div class="sh rv"><div class="ornline" aria-hidden="true"><i></i></div><h2>Газовые и электрические аппараты для шаурмы и шавермы</h2><p>Выберите тип нагрева — покажем только подходящие модели.</p></div>
       <div class="fuel-grid">
         <button class="fl fl-gas rv" type="button" data-go="gas">
           <div class="top"><h3>Газовые грили</h3><span class="cnt" id="gasCnt">12 моделей</span><div class="from num" id="gasFrom"></div></div>
@@ -1043,7 +1084,7 @@ ym(114317415, "init", {clickmap:true, trackLinks:true, accurateTrackBounce:true,
   <section class="sec show" id="catalog">
     <div class="orn ornbg" aria-hidden="true"></div>
     <div class="wrap">
-      <div class="sh rv"><div class="ornline" aria-hidden="true"><i></i></div><h2>Каталог вертикальных грилей для шаурмы и донера</h2><p>Нажмите на фото или «Подробнее», чтобы увидеть все характеристики модели.</p></div>
+      <div class="sh rv"><div class="ornline" aria-hidden="true"><i></i></div><h2>Каталог вертикальных грилей для шаурмы и донера</h2><p>Цены на газовые и электрические грили для шаурмы. Нажмите на фото или «Подробнее», чтобы увидеть все характеристики модели.</p></div>
       <div class="filters rv">
         <div class="tabs" role="group" aria-label="Тип нагрева">
           <button class="tab" type="button" data-fuel="" aria-pressed="true">Все</button>
@@ -1118,10 +1159,12 @@ ym(114317415, "init", {clickmap:true, trackLinks:true, accurateTrackBounce:true,
     <div class="wrap">
       <div class="sh rv"><div class="ornline" aria-hidden="true"><i></i></div><h2>Частые вопросы</h2><p>О заказе, доставке, гарантии и выборе гриля для шаурмы. Не нашли ответ — напишите в Telegram или WhatsApp.</p></div>
       <div class="faq-list rv">
-        <details class="fq"><summary>Как заказать газовый или электрический гриль для шаурмы в Санкт-Петербурге?<span class="fq-ic" aria-hidden="true"></span></summary><div class="fq-a"><p>Выберите модель в каталоге и напишите нам в Telegram @nikstaran или WhatsApp по номеру 8 (964) 342-69-67 — можно сразу отправить заявку с выбранными грилями с сайта. Мы поможем подобрать газовый или электрический аппарат для шаурмы, согласуем заказ и выставим счёт. Все грили поставляются под заказ, срок сообщим при заказе.</p></div></details>
+        <details class="fq"><summary>Как купить газовый или электрический гриль для шаурмы (шавермы) в Санкт-Петербурге?<span class="fq-ic" aria-hidden="true"></span></summary><div class="fq-a"><p>Выберите модель в каталоге и напишите нам в Telegram @nikstaran или WhatsApp по номеру 8 (964) 342-69-67 — можно сразу отправить заявку с выбранными грилями с сайта. Мы поможем подобрать газовый или электрический аппарат для шаурмы, согласуем заказ и выставим счёт. Все грили поставляются под заказ, срок сообщим при заказе.</p></div></details>
+        <details class="fq"><summary>Сколько стоит гриль для шаурмы и от чего зависит цена?<span class="fq-ic" aria-hidden="true"></span></summary><div class="fq-a"><p>Цены на все модели указаны в каталоге — это цена на складе в Санкт-Петербурге. Стоимость зависит от типа нагрева и размера аппарата: газовые грили бывают на 2, 3, 4, 5 и 6 горелок, электрические — на ТЭНах или на 4–5 нагревательных панелей. Цены текущие и обновляются, поэтому актуальную цену на нужную модель уточните в Telegram @nikstaran или WhatsApp.</p></div></details>
         <details class="fq"><summary>Доставляете ли вы грили для шаурмы по России?<span class="fq-ic" aria-hidden="true"></span></summary><div class="fq-a"><p>Да. Оборудование для шаурмичной отправляем транспортной компанией по России — до терминала или до двери. Доставка оплачивается покупателем транспортной компании, мы поможем рассчитать её стоимость. Также можно бесплатно забрать гриль самому со склада в Санкт-Петербурге после поступления товара.</p></div></details>
         <details class="fq"><summary>Какая гарантия на вертикальные грили?<span class="fq-ic" aria-hidden="true"></span></summary><div class="fq-a"><p>Гарантия 1 год на все модели — и на газовые, и на электрические грили для шаурмы и донера.</p></div></details>
-        <details class="fq"><summary>Какой гриль выбрать для небольшой точки и для точки с высокой проходимостью?<span class="fq-ic" aria-hidden="true"></span></summary><div class="fq-a"><p>Для небольшой шаурмичной обычно подходят компактные модели на 2–3 горелки, например BGB-25A, ZH90, ZH91 или BGB-800. Для точки с высокой проходимостью берут грили на 4–6 горелок: BGB-950, ZH92, BGB-1050, ZH95, BGB-1150 или ZH96, а также электрические модели на 4–5 нагревательных панелей. Напишите, сколько шаурмы планируете продавать и есть ли у вас газ или только электричество, — подскажем подходящую модель.</p></div></details>
+        <details class="fq"><summary>Какой гриль выбрать для небольшой точки и для точки с высокой проходимостью?<span class="fq-ic" aria-hidden="true"></span></summary><div class="fq-a"><p>Для небольшой шаурмичной обычно подходят компактные грили для шаурмы на 2 или 3 горелки, например BGB-25A, ZH90, ZH91 или BGB-800. Для точки с высокой проходимостью берут грили на 4–6 горелок: BGB-950, ZH92, BGB-1050, ZH95, BGB-1150 или ZH96, а также электрические модели на 4–5 нагревательных панелей. Напишите, сколько шаурмы планируете продавать и есть ли у вас газ или только электричество, — подскажем подходящую модель.</p></div></details>
+        <details class="fq"><summary>Есть ли грили для шаурмы с электроприводом вертела?<span class="fq-ic" aria-hidden="true"></span></summary><div class="fq-a"><p>Да. У газовых грилей ZH90, ZH91, ZH91A, ZH92, ZH95 и ZH96 вертел вращает электропривод — в характеристиках модели указано электропитание 220–240 В для привода вертела. У ZH92M вертел поворачивают вручную. Привод нужной модели можно посмотреть в её карточке по кнопке «Подробнее» или уточнить у нас в Telegram или WhatsApp.</p></div></details>
         <details class="fq"><summary>Чем отличается газовый гриль для шаурмы от электрического?<span class="fq-ic" aria-hidden="true"></span></summary><div class="fq-a"><p>Газовый гриль нагревает мясо горелками и работает на сжиженном газе, поэтому для него нужно место под газовый баллон. Электрический гриль работает от сети на нагревательных элементах (ТЭНах или панелях) — его выбирают там, где газ использовать неудобно или нельзя.</p></div></details>
         <details class="fq"><summary>Как оплатить гриль и получить счёт?<span class="fq-ic" aria-hidden="true"></span></summary><div class="fq-a"><p>Счёт на оплату выставим по запросу в Telegram @nikstaran после согласования заказа; на сайте счёт автоматически не формируется. Оплата — по счёту, безналично, в том числе для ИП и ООО. Реквизиты для счёта предоставим по запросу.</p></div></details>
       </div>
@@ -1396,5 +1439,6 @@ if (window.gsap && !reduce) {
 } 
 });
 </script>
+<script src="i18n.js"></script>
 </body>
 </html>
